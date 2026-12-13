@@ -1089,3 +1089,5 @@ relative_of_merchant_is_found
 bandits_spawned_extra
 g_multiplayer_team_1_faction
 g_multiplayer_team_2_faction
+g_zeppelin
+g_zeppelin_2

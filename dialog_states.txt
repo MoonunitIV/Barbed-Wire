@@ -154,11 +154,11 @@ refugee_meet
 refugee_recruit
 refugee_recruit_2
 wb_smith_requested
-workbench_lasersight_0
 workbench_scope_0
 wb_smith_requested_repair_1
 wb_armorer_requested_repair_1
 workbench_craft_1
+workbench_lasersight_0
 workbench_add_lasersight_1
 workbench_remove_lasersight_1
 workbench_add_lasersight_2
