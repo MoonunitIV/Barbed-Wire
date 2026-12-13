@@ -2903,7 +2903,7 @@ scene_props = [
             (spawn_scene_prop, "spr_cover_enemy"),
         (try_end),])]),
 ("prop_bridge_steel_a", 0, "bridge_steel_a", "bo_bridge_steel_a", []),
-("prop_chop"            ,0,"chop","0",[]),
+("prop_zepp"            ,0,"zepp","0",[]),
 ("prop_city_asphalt_big",0,"city_asphalt_big","bo_city_asphalt_big",[]),
 ("prop_city_ground_1",0,"city_ground_1","bo_city_ground_1",[]),
 ("prop_cot", sokf_moveable, "cot", "bo_cot", [
@@ -5013,7 +5013,7 @@ scene_props = [
       (agent_set_slot, reg0, slot_agent_rides_x, reg4),
       (agent_set_slot, reg4, slot_agent_horse_prop, ":instance"),
     ]),]),
-("vehicle_chopper_1", sokf_destructible|sokf_moveable, "zeppelin_red", "bo_chopper", [
+("zeppelin", sokf_destructible|sokf_moveable, "zeppelin_red", "bo_zeppelin", [
     (ti_on_scene_prop_init,[
       (set_fixed_point_multiplier, 100),
       (store_trigger_param_1, ":instance"),
@@ -5115,7 +5115,7 @@ scene_props = [
 		# #(particle_system_burst, "psys_village_fire_smoke_big", pos12, 100),
     ]),
 	]),
-("vehicle_chopper_2",sokf_destructible|sokf_moveable, "zeppelin", "bo_chopper", [
+("zeppelin_2",sokf_destructible|sokf_moveable, "zeppelin", "bo_zeppelin", [
      (ti_on_scene_prop_init,[
       (set_fixed_point_multiplier, 100),
       (store_trigger_param_1, ":instance"),

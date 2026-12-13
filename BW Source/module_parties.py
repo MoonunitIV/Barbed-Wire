@@ -185,9 +185,9 @@ parties = [
   ("castle_24","Mit_Ka",icon_castle_a|pf_castle, no_menu, pt_none, fac_neutral,0,ai_bhvr_hold,0,(-110.35, 201.61),[],300),
 
 #Bashide
-  ("castle_22","Bashide_Stronghold",icon_castle_a|pf_castle, no_menu, pt_none, fac_neutral,0,ai_bhvr_hold,0,(47.69, -383.4),[],300),
-  ("castle_25","Bashide_Stronghold",icon_castle_a|pf_castle, no_menu, pt_none, fac_neutral,0,ai_bhvr_hold,0,(-25.55, -412.63),[],300),
-  ("castle_26","Bashide_Stronghold",icon_castle_a|pf_castle, no_menu, pt_none, fac_neutral,0,ai_bhvr_hold,0,(9.55, -331.63),[],300),
+  ("castle_22","Bad_Ghale",icon_castle_a|pf_castle, no_menu, pt_none, fac_neutral,0,ai_bhvr_hold,0,(47.69, -383.4),[],300),
+  ("castle_25","Ghabar_Ghale",icon_castle_a|pf_castle, no_menu, pt_none, fac_neutral,0,ai_bhvr_hold,0,(-25.55, -412.63),[],300),
+  ("castle_26","Shen_Ghale",icon_castle_a|pf_castle, no_menu, pt_none, fac_neutral,0,ai_bhvr_hold,0,(9.55, -331.63),[],300),
 
 #irregulars
   ("castle_19","Uprising_Fort",icon_castle_a|pf_castle, no_menu, pt_none, fac_neutral,0,ai_bhvr_hold,0,(-2.02, 61.2),[],300),

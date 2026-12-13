@@ -6122,67 +6122,168 @@ scripts = [
     #(call_script, "script_initialize_aristocracy"),
 	("initialize_aristocracy",
 	[
-    #Barbed Wire Manual Families#
+    #
+#AI Assisted!
+    # Barbed Wire Manual Families #
     #slot_troop_spouse
     #slot_troop_father
     #slot_troop_mother
     #slot_troop_guardian
     #slot_troop_betrothed
     
-    ##Entenaii Empire
-    #Emperor Qillian's mother = Empress-Dowager Genavia
-    (troop_set_slot, "trp_kingdom_1_lord", slot_troop_mother, "trp_kingdom_1_lady_1"),
-    #Empress-Kin Henriette's mother = Empress-Dowager Genavia
-    (troop_set_slot, "trp_knight_1_lady_3", slot_troop_mother, "trp_kingdom_1_lady_1"),
-    #Emperor Qillian's wife = Empress-Consort Rachetta
+    ## Entenaii Empire
     (troop_set_slot, "trp_kingdom_1_lord", slot_troop_spouse, "trp_kingdom_1_lady_2"),
+    (troop_set_slot, "trp_kingdom_1_lord", slot_troop_father, -1),
+    (troop_set_slot, "trp_kingdom_1_lord", slot_troop_mother, "trp_kingdom_1_lady_1"),
+    (troop_set_slot, "trp_kingdom_1_lord", slot_troop_guardian, -1),
+    (troop_set_slot, "trp_kingdom_1_lord", slot_troop_betrothed, -1),
     
-    ##
+    (troop_set_slot, "trp_kingdom_1_lady_1", slot_troop_spouse, -1),
+    (troop_set_slot, "trp_kingdom_1_lady_1", slot_troop_father, -1),
+    (troop_set_slot, "trp_kingdom_1_lady_1", slot_troop_mother, -1),
+    (troop_set_slot, "trp_kingdom_1_lady_1", slot_troop_guardian, -1),
+    (troop_set_slot, "trp_kingdom_1_lady_1", slot_troop_betrothed, -1),
     
-    ##Entenaii Dominion
-    #Governor-General Rosthaim's mother = Matriarch Beatrice
-    (troop_set_slot, "trp_kingdom_2_lord", slot_troop_mother, "trp_kingdom_2_lady_1"),
-    #Governor-General Rosthaim's wife = Governeress Catherine
+    (troop_set_slot, "trp_kingdom_1_lady_2", slot_troop_spouse, "trp_kingdom_1_lord"),
+    (troop_set_slot, "trp_kingdom_1_lady_2", slot_troop_father, -1),
+    (troop_set_slot, "trp_kingdom_1_lady_2", slot_troop_mother, -1),
+    (troop_set_slot, "trp_kingdom_1_lady_2", slot_troop_guardian, -1),
+    (troop_set_slot, "trp_kingdom_1_lady_2", slot_troop_betrothed, -1),
+    
+    (troop_set_slot, "trp_kingdom_1_lady_3", slot_troop_spouse, -1),
+    (troop_set_slot, "trp_kingdom_1_lady_3", slot_troop_father, -1),
+    (troop_set_slot, "trp_kingdom_1_lady_3", slot_troop_mother, "trp_kingdom_1_lady_1"),
+    (troop_set_slot, "trp_kingdom_1_lady_3", slot_troop_guardian, -1),
+    (troop_set_slot, "trp_kingdom_1_lady_3", slot_troop_betrothed, -1),
+    
+
+    ## Entenaii Dominion
     (troop_set_slot, "trp_kingdom_2_lord", slot_troop_spouse, "trp_kingdom_2_lady_2"),
-    #Psu-Neliss Margery = Governor-General Rosthaim's Daughter
+    (troop_set_slot, "trp_kingdom_2_lord", slot_troop_father, -1),
+    (troop_set_slot, "trp_kingdom_2_lord", slot_troop_mother, "trp_kingdom_2_lady_1"),
+    (troop_set_slot, "trp_kingdom_2_lord", slot_troop_guardian, -1),
+    (troop_set_slot, "trp_kingdom_2_lord", slot_troop_betrothed, -1),
+    
+    (troop_set_slot, "trp_kingdom_2_lady_1", slot_troop_spouse, -1),
+    (troop_set_slot, "trp_kingdom_2_lady_1", slot_troop_father, -1),
+    (troop_set_slot, "trp_kingdom_2_lady_1", slot_troop_mother, -1),
+    (troop_set_slot, "trp_kingdom_2_lady_1", slot_troop_guardian, -1),
+    (troop_set_slot, "trp_kingdom_2_lady_1", slot_troop_betrothed, -1),
+    
+    (troop_set_slot, "trp_kingdom_2_lady_2", slot_troop_spouse, "trp_kingdom_2_lord"),
+    (troop_set_slot, "trp_kingdom_2_lady_2", slot_troop_father, -1),
+    (troop_set_slot, "trp_kingdom_2_lady_2", slot_troop_mother, -1),
+    (troop_set_slot, "trp_kingdom_2_lady_2", slot_troop_guardian, -1),
+    (troop_set_slot, "trp_kingdom_2_lady_2", slot_troop_betrothed, -1),
+    
+    (troop_set_slot, "trp_kingdom_2_lady_3", slot_troop_spouse, -1),
     (troop_set_slot, "trp_kingdom_2_lady_3", slot_troop_father, "trp_kingdom_2_lord"),
     (troop_set_slot, "trp_kingdom_2_lady_3", slot_troop_mother, "trp_kingdom_2_lady_2"),
+    (troop_set_slot, "trp_kingdom_2_lady_3", slot_troop_guardian, -1),
+    (troop_set_slot, "trp_kingdom_2_lady_3", slot_troop_betrothed, -1),
+    #
     
+    ## Kingdom of Galvae
     
-    ##Kingdom of Galvae
-    #King Seafra O Ceanndubhain's mother = Queen-Mother Ainnir Mhic Niocaill
-    (troop_set_slot, "trp_kingdom_3_lord", slot_troop_mother, "trp_kingdom_3_lady_1"),
-    #King Seafra O Ceanndubhain's wife = Queen-Consort Eavnat Nic Colla
     (troop_set_slot, "trp_kingdom_3_lord", slot_troop_spouse, "trp_kingdom_3_lady_2"),
-    #Princess Fionnghuala O Ceanndubhain = King Seafra O Ceanndubhain's Daughter
+    (troop_set_slot, "trp_kingdom_3_lord", slot_troop_father, -1),
+    (troop_set_slot, "trp_kingdom_3_lord", slot_troop_mother, "trp_kingdom_3_lady_1"),
+    (troop_set_slot, "trp_kingdom_3_lord", slot_troop_guardian, -1),
+    (troop_set_slot, "trp_kingdom_3_lord", slot_troop_betrothed, -1),
+    
+    (troop_set_slot, "trp_kingdom_3_lady_1", slot_troop_spouse, -1),
+    (troop_set_slot, "trp_kingdom_3_lady_1", slot_troop_father, -1),
+    (troop_set_slot, "trp_kingdom_3_lady_1", slot_troop_mother, -1),
+    (troop_set_slot, "trp_kingdom_3_lady_1", slot_troop_guardian, -1),
+    (troop_set_slot, "trp_kingdom_3_lady_1", slot_troop_betrothed, -1),
+    
+    (troop_set_slot, "trp_kingdom_3_lady_2", slot_troop_spouse, "trp_kingdom_3_lord"),
+    (troop_set_slot, "trp_kingdom_3_lady_2", slot_troop_father, -1),
+    (troop_set_slot, "trp_kingdom_3_lady_2", slot_troop_mother, -1),
+    (troop_set_slot, "trp_kingdom_3_lady_2", slot_troop_guardian, -1),
+    (troop_set_slot, "trp_kingdom_3_lady_2", slot_troop_betrothed, -1),
+    
+    (troop_set_slot, "trp_kingdom_3_lady_3", slot_troop_spouse, -1),
     (troop_set_slot, "trp_kingdom_3_lady_3", slot_troop_father, "trp_kingdom_3_lord"),
     (troop_set_slot, "trp_kingdom_3_lady_3", slot_troop_mother, "trp_kingdom_3_lady_2"),
-    #Prince Ardghal O Ceanndubhain = King Seafra O Ceanndubhain's Son
+    (troop_set_slot, "trp_kingdom_3_lady_3", slot_troop_guardian, -1),
+    (troop_set_slot, "trp_kingdom_3_lady_3", slot_troop_betrothed, -1),
+    
+    (troop_set_slot, "trp_knight_3_1", slot_troop_spouse, -1),
     (troop_set_slot, "trp_knight_3_1", slot_troop_father, "trp_kingdom_3_lord"),
     (troop_set_slot, "trp_knight_3_1", slot_troop_mother, "trp_kingdom_3_lady_2"),
+    (troop_set_slot, "trp_knight_3_1", slot_troop_guardian, -1),
+    (troop_set_slot, "trp_knight_3_1", slot_troop_betrothed, -1),
+    #
     
-    ##Molvat-Berchav Union
-    #Tzar Molvat's mother = Tzarkar Olga
-    (troop_set_slot, "trp_kingdom_4_lord", slot_troop_mother, "trp_kingdom_4_lady_1"),
-    #Tzar Molvat's wife = Tzarina Vojislava
+    ## Molvat-Berchav Union
     (troop_set_slot, "trp_kingdom_4_lord", slot_troop_spouse, "trp_kingdom_4_lady_2"),
-    #Tzarevich Srecko Pejakovski = Tzar Molvat's Son
-    (troop_set_slot, "trp_knight_4_1", slot_troop_father, "trp_kingdom_4_lord"),
-    (troop_set_slot, "trp_knight_4_1", slot_troop_mother, "trp_kingdom_4_lady_2"),
-    #Tsarevna Miljana = Tzar Molvat's Daughter
+    (troop_set_slot, "trp_kingdom_4_lord", slot_troop_father, -1),
+    (troop_set_slot, "trp_kingdom_4_lord", slot_troop_mother, "trp_kingdom_4_lady_1"),
+    (troop_set_slot, "trp_kingdom_4_lord", slot_troop_guardian, -1),
+    (troop_set_slot, "trp_kingdom_4_lord", slot_troop_betrothed, -1),
+    
+    (troop_set_slot, "trp_kingdom_4_lady_1", slot_troop_spouse, -1),
+    (troop_set_slot, "trp_kingdom_4_lady_1", slot_troop_father, -1),
+    (troop_set_slot, "trp_kingdom_4_lady_1", slot_troop_mother, -1),
+    (troop_set_slot, "trp_kingdom_4_lady_1", slot_troop_guardian, -1),
+    (troop_set_slot, "trp_kingdom_4_lady_1", slot_troop_betrothed, -1),
+    
+    (troop_set_slot, "trp_kingdom_4_lady_2", slot_troop_spouse, "trp_kingdom_4_lord"),
+    (troop_set_slot, "trp_kingdom_4_lady_2", slot_troop_father, -1),
+    (troop_set_slot, "trp_kingdom_4_lady_2", slot_troop_mother, -1),
+    (troop_set_slot, "trp_kingdom_4_lady_2", slot_troop_guardian, -1),
+    (troop_set_slot, "trp_kingdom_4_lady_2", slot_troop_betrothed, -1),
+    
+    (troop_set_slot, "trp_kingdom_4_lady_3", slot_troop_spouse, -1),
     (troop_set_slot, "trp_kingdom_4_lady_3", slot_troop_father, "trp_kingdom_4_lord"),
     (troop_set_slot, "trp_kingdom_4_lady_3", slot_troop_mother, "trp_kingdom_4_lady_2"),
+    (troop_set_slot, "trp_kingdom_4_lady_3", slot_troop_guardian, -1),
+    (troop_set_slot, "trp_kingdom_4_lady_3", slot_troop_betrothed, -1),
     
-    ##Vitzland Territories
-    #Kasier der Furst Laich Ustabier = Kaiser Von Ustabier's Son
+    (troop_set_slot, "trp_knight_4_1", slot_troop_spouse, -1),
+    (troop_set_slot, "trp_knight_4_1", slot_troop_father, "trp_kingdom_4_lord"),
+    (troop_set_slot, "trp_knight_4_1", slot_troop_mother, "trp_kingdom_4_lady_2"),
+    (troop_set_slot, "trp_knight_4_1", slot_troop_guardian, -1),
+    (troop_set_slot, "trp_knight_4_1", slot_troop_betrothed, -1),
+    #
+    
+    ## Vitzland Territories
+    (troop_set_slot, "trp_kingdom_5_lord", slot_troop_spouse, -1),
+    (troop_set_slot, "trp_kingdom_5_lord", slot_troop_father, -1),
+    (troop_set_slot, "trp_kingdom_5_lord", slot_troop_mother, -1),
+    (troop_set_slot, "trp_kingdom_5_lord", slot_troop_guardian, -1),
+    (troop_set_slot, "trp_kingdom_5_lord", slot_troop_betrothed, -1),
+    
+    (troop_set_slot, "trp_knight_5_2", slot_troop_spouse, -1),
     (troop_set_slot, "trp_knight_5_2", slot_troop_father, "trp_kingdom_5_lord"),
+    (troop_set_slot, "trp_knight_5_2", slot_troop_mother, -1),
+    (troop_set_slot, "trp_knight_5_2", slot_troop_guardian, -1),
+    (troop_set_slot, "trp_knight_5_2", slot_troop_betrothed, -1),
     
-    
-    ##Trezzo Republic
-    #Doge Volsoron's mother = Cauncili-materno Imelda
+    ## Trezzo Republic
+    (troop_set_slot, "trp_kingdom_6_lord", slot_troop_spouse, -1),
+    (troop_set_slot, "trp_kingdom_6_lord", slot_troop_father, -1),
     (troop_set_slot, "trp_kingdom_6_lord", slot_troop_mother, "trp_kingdom_6_lady_1"),
+    (troop_set_slot, "trp_kingdom_6_lord", slot_troop_guardian, -1),
+    (troop_set_slot, "trp_kingdom_6_lord", slot_troop_betrothed, -1),
+    
+    (troop_set_slot, "trp_kingdom_6_lady_1", slot_troop_spouse, -1),
+    (troop_set_slot, "trp_kingdom_6_lady_1", slot_troop_father, -1),
+    (troop_set_slot, "trp_kingdom_6_lady_1", slot_troop_mother, -1),
+    (troop_set_slot, "trp_kingdom_6_lady_1", slot_troop_guardian, -1),
+    (troop_set_slot, "trp_kingdom_6_lady_1", slot_troop_betrothed, -1),
 
-    ##
+#AI assisted
+    ## Mark manual troops whose entries are all -1 (they can't be detected by value)
+    (troop_set_slot, "trp_kingdom_1_lady_1", slot_troop_manual_family, 1),
+    (troop_set_slot, "trp_kingdom_2_lady_1", slot_troop_manual_family, 1),
+    (troop_set_slot, "trp_kingdom_3_lady_1", slot_troop_manual_family, 1),
+    (troop_set_slot, "trp_kingdom_4_lady_1", slot_troop_manual_family, 1),
+    (troop_set_slot, "trp_kingdom_5_lord",   slot_troop_manual_family, 1),
+    (troop_set_slot, "trp_kingdom_6_lady_1", slot_troop_manual_family, 1),
+#AI assisted
+
 	  #LORD OCCUPATIONS, BLOOD RELATIONSHIPS, RENOWN AND REPUTATIONS
 
 	  #Warlord ages
@@ -6190,94 +6291,83 @@ scripts = [
 		(troop_set_slot, ":cur_troop", slot_troop_occupation, slto_kingdom_hero),
 		(store_random_in_range, ":age", 50, 60),
 		(troop_set_slot, ":cur_troop", slot_troop_age, ":age"),
-		##diplomacy start+
 	  (try_end),
-	  ##diplomacy end+
-
-	  #The first thing - family structure
-	  #lords 1 to 8 are patriarchs with one live-at-home son and one daughter. They come from one of six possible ancestors, thus making it likely that there will be two sets of siblings
-	  #lords 9 to 12 are unmarried landowners with sisters
-	  #lords 13 to 20 are sons who still live in their fathers' houses
-	  #For the sake of simplicity, we can assume that all male aristocrats in prior generations either married commoners or procured their brides from the Old Country, thus discounting intermarriage
+	  (troop_set_slot, "trp_kingdom_5_lord", slot_troop_age, 47),
 
 	  (try_for_range, ":cur_troop", kingdom_ladies_begin, kingdom_ladies_end),
 		(troop_set_slot, ":cur_troop", slot_troop_occupation, slto_kingdom_lady),
 	  (try_end),
 
-	  (assign, ":cur_lady", "trp_kingdom_1_lady_1"),
+	  ##FACTION FIX: the global :cur_lady counter is gone, ladies are looked up per faction
 
 	  (try_for_range, ":cur_troop", lords_begin, lords_end),
 		(troop_set_slot, ":cur_troop", slot_troop_occupation, slto_kingdom_hero),
 
+		##MANUAL FIX: is this lord manually assigned?
+		(call_script, "script_troop_has_manual_family", ":cur_troop"),
+		(assign, ":is_manual", reg0),
+
+		##FACTION FIX: this lord's faction
+		(store_troop_faction, ":cur_faction", ":cur_troop"),
+
 		(store_random_in_range, ":father_age_at_birth", 23, 26),
-#		(store_random_in_range, ":mother_age_at_birth", 19, 22),
 
 		(try_begin),
-			(is_between, ":cur_troop", "trp_knight_1_6", "trp_knight_2_1"),
-			(store_sub, ":npc_seed", ":cur_troop", "trp_knight_1_6"),
+			(is_between, ":cur_troop", "trp_knight_1_1", "trp_knight_2_1"),
+			(store_sub, ":npc_seed", ":cur_troop", "trp_knight_1_1"),
 			(assign, ":ancestor_seed", 1),
-
 		(else_try),
-			(is_between, ":cur_troop", "trp_knight_2_6", "trp_knight_3_1"),
-			(store_sub, ":npc_seed", ":cur_troop", "trp_knight_2_6"),
+			(is_between, ":cur_troop", "trp_knight_2_1", "trp_knight_3_1"),
+			(store_sub, ":npc_seed", ":cur_troop", "trp_knight_2_1"),
 			(assign, ":ancestor_seed", 7),
-
 		(else_try),
-			(is_between, ":cur_troop", "trp_knight_3_6", "trp_knight_4_1"),
-			(store_sub, ":npc_seed", ":cur_troop", "trp_knight_3_6"),
+			(is_between, ":cur_troop", "trp_knight_3_1", "trp_knight_4_1"),
+			(store_sub, ":npc_seed", ":cur_troop", "trp_knight_3_1"),
 			(assign, ":ancestor_seed", 13),
-
 		(else_try),
-			(is_between, ":cur_troop", "trp_knight_4_6", "trp_knight_5_1"),
-			(store_sub, ":npc_seed", ":cur_troop", "trp_knight_4_6"),
+			(is_between, ":cur_troop", "trp_knight_4_1", "trp_knight_5_1"),
+			(store_sub, ":npc_seed", ":cur_troop", "trp_knight_4_1"),
 			(assign, ":ancestor_seed", 19),
-
 		(else_try),
-			(is_between, ":cur_troop", "trp_knight_5_6", "trp_knight_6_1"),
-			(store_sub, ":npc_seed", ":cur_troop", "trp_knight_5_6"),
+			(is_between, ":cur_troop", "trp_knight_5_1", "trp_knight_6_1"),
+			(store_sub, ":npc_seed", ":cur_troop", "trp_knight_5_1"),
 			(assign, ":ancestor_seed", 25),
-
 		(else_try),
-			(is_between, ":cur_troop", "trp_knight_6_6", kingdom_ladies_begin),
-			(store_sub, ":npc_seed", ":cur_troop", "trp_knight_6_6"),
+			(is_between, ":cur_troop", "trp_knight_6_1", kingdom_ladies_begin),
+			(store_sub, ":npc_seed", ":cur_troop", "trp_knight_6_1"),
 			(assign, ":ancestor_seed", 31),
-
 		(try_end),
-
 
 		(try_begin),
 			(lt, ":npc_seed", 8), #NPC seed is the order in the faction
-			##diplomacy start+ do not overwrite reputation if it was already set explicitly
 			(troop_get_slot, ":reputation", ":cur_troop", slot_lord_reputation_type),
 			(try_begin),
 				(lt, ":reputation", 1),
-				#Original behavior:
 				(assign, ":reputation", ":npc_seed"),
 			(try_end),
-			##diplomacy end+
 			(store_random_in_range, ":age", 45, 64),
 
-			##diplomacy start+ only set father if not already set
-			(try_begin),#<- dplmc+ added
-				(troop_slot_eq, ":cur_troop", slot_troop_father, -1),#<- dplmc+ added
+			#father (virtual ancestor, ancestor_seed ranges are already separate per faction)
+			(try_begin),
+				(eq, ":is_manual", 0), ##MANUAL FIX
+				(troop_slot_eq, ":cur_troop", slot_troop_father, -1),
 				(store_random_in_range, ":father", 0, 6), #six possible fathers
 				(val_add, ":father", ":ancestor_seed"),
 				(troop_set_slot, ":cur_troop", slot_troop_father, ":father"),
-			(try_end),#<- dplmc+ added
-			##diplomacy end+
+			(try_end),
 
 			#wife
-			##diplomacy start+ do not rebind an already-set wife
 			(try_begin),
+				(eq, ":is_manual", 0), ##MANUAL FIX
 				(troop_slot_eq, ":cur_troop", slot_troop_spouse, -1),
-				#There may be a better solution, but to avoid oddities disable automatic spouses if there is a gender mismatch.
-				#Mods that add additional races may want to tweak this (for example if some races shouldn't intermarry).
+				##FACTION FIX: wife must come from this lord's own faction
+				(call_script, "script_find_free_lady_for_faction", ":cur_faction"),
+				(assign, ":cur_lady", reg0),
+				(ge, ":cur_lady", 0),
 				(call_script, "script_dplmc_store_is_female_troop_1_troop_2", ":cur_troop", ":cur_lady"),
-				#Types are stored to reg0 and reg1.
-				(neq, reg0, reg1),#lord and lady aren't both female or both non-female
+				(neq, reg0, reg1),
 				(val_mul, reg0, reg1),
-				(eq, reg0, 0),#at least one of lord or lady is non-female
-			##diplomacy end+
+				(eq, reg0, 0),
 				(troop_set_slot, ":cur_troop", slot_troop_spouse, ":cur_lady"),
 				(troop_set_slot, ":cur_lady", slot_troop_spouse, ":cur_troop"),
 				(store_random_in_range, ":wife_reputation", 20, 26),
@@ -6286,37 +6376,29 @@ scripts = [
 					(assign, ":wife_reputation", lrep_conventional),
 				(try_end),
 				(troop_set_slot, ":cur_lady", slot_lord_reputation_type, ":wife_reputation"),
-
-
 				(call_script, "script_init_troop_age", ":cur_lady", 49),
-				# (call_script, "script_add_lady_items", ":cur_lady"),
-
-				(val_add, ":cur_lady", 1),
-			##diplomacy start+
 			(try_end),
-			##diplomacy end+
 
 			#daughter
-			##diplomacy start+
 			(try_begin),
-			##diplomacy end+
+				(eq, ":is_manual", 0), ##MANUAL FIX
+				##FACTION FIX: daughter must come from this lord's own faction
+				(call_script, "script_find_free_lady_for_faction", ":cur_faction"),
+				(assign, ":cur_lady", reg0),
+				(ge, ":cur_lady", 0),
 				(troop_set_slot, ":cur_lady", slot_troop_father, ":cur_troop"),
-				(store_sub, ":mother", ":cur_lady", 1),
+				##FACTION FIX: mother is the lord's actual wife, not "the previous lady in the list"
+				(troop_get_slot, ":mother", ":cur_troop", slot_troop_spouse),
 				(call_script, "script_init_troop_age", ":cur_lady", 19),
-			##diplomacy start+
-				#fix native bug (daughters are their own mothers)
-        # Note: this bug was fixed in native version 1.158
-				#(troop_set_slot, ":cur_lady", slot_troop_mother, ":cur_lady"),
 				(troop_set_slot, ":cur_lady", slot_troop_mother, ":mother"),
 				(try_begin),
-					#swap father and mother slots if the lord was female (do nothing if both were female)
+					(gt, ":mother", 0),
 					(call_script, "script_dplmc_store_is_female_troop_1_troop_2", ":cur_troop", ":mother"),
-					(neq, reg0, 0),#:cur_troop is female
-					(eq, reg1, 0),#:mother is not female
+					(neq, reg0, 0),
+					(eq, reg1, 0),
 					(troop_set_slot, ":cur_lady", slot_troop_mother, ":cur_troop"),
 					(troop_set_slot, ":cur_lady", slot_troop_father, ":mother"),
 				(try_end),
-			##diplomacy end+
 				(store_random_in_range, ":lady_reputation", lrep_conventional, 34), #33% chance of father-derived
 				(try_begin),
 					(le, ":lady_reputation", 25),
@@ -6353,72 +6435,70 @@ scripts = [
 						(troop_set_slot, ":cur_lady", slot_lord_reputation_type, lrep_moralist),
 					(try_end),
 				(try_end),
-
-				# (call_script, "script_add_lady_items", ":cur_lady"),
-				(val_add, ":cur_lady", 1),
-			##diplomacy start+
 			(try_end),
-			##diplomacy end+
-			#high renown
 
 		(else_try),	#Older unmarried lords
 			(is_between, ":npc_seed", 8, 12),
 
 			(store_random_in_range, ":age", 25, 36),
-			##diplomacy start+ do not overwrite reputation if it was already set explicitly
 			(troop_get_slot, ":reputation", ":cur_troop", slot_lord_reputation_type),
 			(try_begin),
 				(lt, ":reputation", 1),
-				#Original behavior:
 				(store_random_in_range, ":reputation", 0, 8),
 			(try_end),
-			##diplomacy end+
 
-			(store_random_in_range, ":sister_reputation", 20, 26),
+			##MANUAL FIX + FACTION FIX: sister only for non-manual lords, from the same faction
 			(try_begin),
-				(eq, ":sister_reputation", 20),
-				(assign, ":sister_reputation", lrep_conventional),
-			(try_end),
-			(troop_set_slot, ":cur_lady", slot_lord_reputation_type, ":sister_reputation"),
+				(eq, ":is_manual", 0),
+				(call_script, "script_find_free_lady_for_faction", ":cur_faction"),
+				(assign, ":cur_lady", reg0),
+				(ge, ":cur_lady", 0),
 
-			(troop_set_slot, ":cur_lady", slot_troop_guardian, ":cur_troop"),
-			##diplomacy start+
-			#Initialize parents
-			(try_begin),
-				(troop_slot_eq, ":cur_troop", slot_troop_father, -1),
-				(store_mul, ":new_index", ":cur_troop", DPLMC_VIRTUAL_RELATIVE_MULTIPLIER),#defined in module_constants.py
-				(val_add, ":new_index", DPLMC_VIRTUAL_RELATIVE_FATHER_OFFSET),#defined in module_constants.py
-				(troop_set_slot, ":cur_troop", slot_troop_father, ":new_index"),
-				(troop_slot_eq, ":cur_lady", slot_troop_father, -1),
-				(troop_set_slot, ":cur_lady", slot_troop_father, ":new_index"),
-			(try_end),
-			(try_begin),
-				(troop_slot_eq, ":cur_troop", slot_troop_mother, -1),
-				(store_mul, ":new_index", ":cur_troop", DPLMC_VIRTUAL_RELATIVE_MULTIPLIER),#defined in module_constants.py
-				(val_add, ":new_index", DPLMC_VIRTUAL_RELATIVE_MOTHER_OFFSET),#defined in module_constants.py
-				(troop_set_slot, ":cur_troop", slot_troop_mother, ":new_index"),
-				(troop_slot_eq, ":cur_lady", slot_troop_mother, -1),
-				(troop_set_slot, ":cur_lady", slot_troop_mother, ":new_index"),
-			(try_end),
-			##diplomacy end+
+				(store_random_in_range, ":sister_reputation", 20, 26),
+				(try_begin),
+					(eq, ":sister_reputation", 20),
+					(assign, ":sister_reputation", lrep_conventional),
+				(try_end),
+				(troop_set_slot, ":cur_lady", slot_lord_reputation_type, ":sister_reputation"),
 
-			(call_script, "script_init_troop_age", ":cur_lady", 21),
-			# (call_script, "script_add_lady_items", ":cur_lady"),
+				(troop_set_slot, ":cur_lady", slot_troop_guardian, ":cur_troop"),
+				(try_begin),
+					(troop_slot_eq, ":cur_troop", slot_troop_father, -1),
+					(store_mul, ":new_index", ":cur_troop", DPLMC_VIRTUAL_RELATIVE_MULTIPLIER),
+					(val_add, ":new_index", DPLMC_VIRTUAL_RELATIVE_FATHER_OFFSET),
+					(troop_set_slot, ":cur_troop", slot_troop_father, ":new_index"),
+					(troop_slot_eq, ":cur_lady", slot_troop_father, -1),
+					(troop_set_slot, ":cur_lady", slot_troop_father, ":new_index"),
+				(try_end),
+				(try_begin),
+					(troop_slot_eq, ":cur_troop", slot_troop_mother, -1),
+					(store_mul, ":new_index", ":cur_troop", DPLMC_VIRTUAL_RELATIVE_MULTIPLIER),
+					(val_add, ":new_index", DPLMC_VIRTUAL_RELATIVE_MOTHER_OFFSET),
+					(troop_set_slot, ":cur_troop", slot_troop_mother, ":new_index"),
+					(troop_slot_eq, ":cur_lady", slot_troop_mother, -1),
+					(troop_set_slot, ":cur_lady", slot_troop_mother, ":new_index"),
+				(try_end),
 
-			(val_add, ":cur_lady", 1),
+				(call_script, "script_init_troop_age", ":cur_lady", 21),
+			(try_end),
 
 		(else_try),	#Younger unmarried lords
 			#age is father's minus 20 to 25
 			(store_sub, ":father", ":cur_troop", 12),
-			##diplomacy start+
-			#Some submods don't pay attention to this aspect of the troop list, and
-			#so initialization produces absurd or impossible results.  Prevent such
-			#things from appearing in the game.
+
+			##MANUAL FIX 2: is the would-be parent a manually assigned troop?
+			(call_script, "script_troop_has_manual_family", ":father"),
+			(assign, ":father_is_manual", reg0),
+
+			##FACTION FIX: is the would-be parent in this lord's faction?
+			(store_troop_faction, ":father_faction", ":father"),
+
 			(try_begin),
-				#"father" can be father or mother
-				#(troop_get_type, ":parent_type", ":father"),
+				(eq, ":is_manual", 0),
+				(eq, ":father_is_manual", 0),
+				(eq, ":father_faction", ":cur_faction"), ##FACTION FIX
+
 				(try_begin),
-					#(eq, ":parent_type", tf_woman),
 					(call_script, "script_cf_dplmc_troop_is_female", ":father"),
 					(assign, ":parent_slot", slot_troop_mother),
 					(assign, ":other_parent_slot", slot_troop_father),
@@ -6430,9 +6510,7 @@ scripts = [
 				(troop_slot_eq, ":cur_troop", ":parent_slot", -1),
 				(store_add, ":logical_minimum_age", ":father_age_at_birth", 16),
 				(troop_slot_ge, ":father", slot_troop_age, ":logical_minimum_age"),
-				#Passed test
 				(troop_set_slot, ":cur_troop", ":parent_slot", ":father"),
-				#Set mother if not already specified
 				(try_begin),
 					(troop_slot_eq, ":cur_troop", ":other_parent_slot", -1),
 					(troop_get_slot, ":mother", ":father", slot_troop_spouse),
@@ -6444,23 +6522,17 @@ scripts = [
 
 				(troop_get_slot, ":reputation", ":cur_troop", slot_lord_reputation_type),
 				(try_begin),
-					#Don't change reputation if it already has been set
 					(lt, ":reputation", 1),
-					#50% chance of having father's rep
 					(store_random_in_range, ":reputation", 0, 16),
-
 					(gt, ":reputation", 7),
 					(troop_get_slot, ":reputation", ":father", slot_lord_reputation_type),
 				(try_end),
 			(else_try),
-				#Average age is [45,63] minus [23,25], so [22, 38]
 				(store_random_in_range, ":age", 22, 39),
 				(troop_get_slot, ":reputation", ":cur_troop", slot_lord_reputation_type),
-				#Don't change reputation if it already has been set
 				(lt, ":reputation", 1),
 				(store_random_in_range, ":reputation", 0, 8),
 			(try_end),
-			#diplomacy end+
 		(try_end),
 
 		(try_begin),
@@ -6468,8 +6540,7 @@ scripts = [
 			(assign, ":reputation", 1),
 		(try_end),
 
-        (troop_set_slot, ":cur_troop", slot_lord_reputation_type, ":reputation"),
-
+		(troop_set_slot, ":cur_troop", slot_lord_reputation_type, ":reputation"),
 		(call_script, "script_init_troop_age", ":cur_troop", ":age"),
 	  (try_end),
 
@@ -6477,27 +6548,12 @@ scripts = [
 	    (eq, "$cheat_mode", 1),
 	    (assign, reg3, "$cheat_mode"),
 	    (display_message, "@{!}DEBUG -- Assigned lord reputation and relations"),
-
-#	    (display_message, "str_assigned_lord_reputation_and_relations_cheat_mode_reg3"), #This string can be removed
 	  (try_end),
-
-	  # (try_for_range, ":cur_troop", pretenders_begin, pretenders_end),
-		# (troop_set_slot, ":cur_troop", slot_troop_occupation, slto_inactive_pretender),
-		# (store_random_in_range, ":age", 25, 30),
-		# (troop_set_slot, ":cur_troop", slot_troop_age, ":age"),
-        # #SB : remove from loop
-		# # (eq, ":cur_troop", "trp_kingdom_5_pretender"),
-		# # (troop_set_slot, ":cur_troop", slot_troop_age, 45),
-	  # (try_end),
-	  # (troop_set_slot, "trp_kingdom_5_pretender", slot_troop_age, 45),
 	]),
+#AI Assisted!
 
 
-
-
-
-
-
+################################
 	("initialize_trade_routes",
 	[
     (try_for_range, ":town_no", towns_begin, towns_end),
@@ -9719,11 +9775,11 @@ scripts = [
 		(else_try),
 			(eq, ":cur_good", "itm_iron"), 	 #Demand = 5, one supplies three smithies
 			(party_get_slot, ":base_production", ":center_no", slot_center_iron_deposits),
-			(val_mul, ":base_production", 10),
+			(val_mul, ":base_production", 30),
 		(else_try),
 			(eq, ":cur_good", "itm_tools"), 	 #Demand = 560 across Acron
 			(party_get_slot, ":base_production", ":center_no", slot_center_smithies),
-			(val_mul, ":base_production", 3),
+			(val_mul, ":base_production", 10),
 
 		#Other artisanal goods
 		(else_try),
@@ -64303,6 +64359,63 @@ Born at {s43}^Contact in {s44} of the {s45}.^\
     (try_end),
   (try_end),
 ]),
+#AI Assisted!
+  # script_troop_has_manual_family
+  # Input: arg1 = troop_no
+  # Output: reg0 = 1 if the troop has any manually assigned relationship, else 0
+  ("troop_has_manual_family",
+   [
+    (store_script_param_1, ":troop_no"),
+    (assign, reg0, 0),
+    (try_begin),
+      (troop_slot_eq, ":troop_no", slot_troop_manual_family, 1),
+      (assign, reg0, 1),
+    (else_try),
+      (troop_get_slot, ":v", ":troop_no", slot_troop_spouse),
+      (gt, ":v", 0),
+      (assign, reg0, 1),
+    (else_try),
+      (troop_get_slot, ":v", ":troop_no", slot_troop_father),
+      (gt, ":v", 0),
+      (assign, reg0, 1),
+    (else_try),
+      (troop_get_slot, ":v", ":troop_no", slot_troop_mother),
+      (gt, ":v", 0),
+      (assign, reg0, 1),
+    (else_try),
+      (troop_get_slot, ":v", ":troop_no", slot_troop_guardian),
+      (gt, ":v", 0),
+      (assign, reg0, 1),
+    (else_try),
+      (troop_get_slot, ":v", ":troop_no", slot_troop_betrothed),
+      (gt, ":v", 0),
+      (assign, reg0, 1),
+    (try_end),
+   ]),
+   
+  # script_find_free_lady_for_faction
+  # Input: arg1 = faction_no
+  # Output: reg0 = first lady of that faction with no relationships, or -1 if none
+  ("find_free_lady_for_faction",
+   [
+    (store_script_param_1, ":faction_no"),
+    (assign, ":result", -1),
+    (try_for_range, ":lady", kingdom_ladies_begin, kingdom_ladies_end),
+      (eq, ":result", -1),
+      (store_troop_faction, ":lady_faction", ":lady"),
+      (eq, ":lady_faction", ":faction_no"),
+      (call_script, "script_troop_has_manual_family", ":lady"),
+      (eq, reg0, 0),
+      (assign, ":result", ":lady"),
+    (try_end),
+    (assign, reg0, ":result"),
+   ]),
+   
+   
+#AI Assisted!
+
+
+
 
 ##DrTomas Cannon script
 	##script: script_brute_rotation_check

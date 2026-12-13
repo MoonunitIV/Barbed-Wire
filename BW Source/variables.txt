@@ -431,8 +431,8 @@ g_vehicle_car_m1
 g_vehicle_car_m2
 g_vehicle_car_m3
 g_vehicle_car_raider
-g_vehicle_chopper_1
-g_vehicle_chopper_2
+g_zeppelin
+g_zeppelin_2
 g_vehicle_bus_1
 g_vehicle_bus_2
 g_vehicle_bus_3

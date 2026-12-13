@@ -897,6 +897,9 @@ tocan_common_triggers = [ #tocan: all missions
 
           (assign,"$g_covers_active",1),
         (try_end),
+        
+        #(store_current_scene, reg1),
+        #(display_message, "@MISSION START scene {reg1}", 0x00FFFF),
 
 		(assign, "$player_fallen_so_allies_seek_cover", 0),
 		(assign, "$g_autocover_ai", 1),
@@ -996,6 +999,32 @@ tocan_common_triggers = [ #tocan: all missions
         (mission_cam_animate_to_screen_color, 0x00008000, 1500),
         ]),
 
+        # remove any extra agent using the player troop that isn't the controlled player
+    (0.5, 0, 0, [
+        (neg|conversation_screen_is_active),
+        (get_player_agent_no, ":real_player"),
+        (gt, ":real_player", -1),
+        (assign, ":found_dupe", 0),
+        (try_for_agents, ":cur_agent"),
+          (neq, ":cur_agent", ":real_player"),
+          (agent_is_human, ":cur_agent"),
+          (agent_get_troop_id, ":cur_troop", ":cur_agent"),
+          (eq, ":cur_troop", "trp_player"),
+          (assign, ":found_dupe", 1),
+        (try_end),
+        (eq, ":found_dupe", 1),
+    ], [
+        (get_player_agent_no, ":real_player"),
+        (try_for_agents, ":cur_agent"),
+          (neq, ":cur_agent", ":real_player"),
+          (agent_is_human, ":cur_agent"),
+          (agent_get_troop_id, ":cur_troop", ":cur_agent"),
+          (eq, ":cur_troop", "trp_player"),
+          (agent_set_visibility, ":cur_agent", 0),
+          (remove_agent, ":cur_agent"),
+        (try_end),
+    ]),
+    
     (ti_on_agent_spawn, 0, 0, [], [	#3
         (store_trigger_param_1, ":agent_id"),
 
@@ -3746,6 +3775,9 @@ tocan_common_triggers = [ #tocan: all missions
                 (agent_set_speed_modifier, "$g_player", ":speed_modifier"),
 
                 (try_begin),
+                  (this_or_next|eq, ":equipped", "itm_flamethrower_bashide"),
+                  (this_or_next|eq, ":equipped", "itm_flamethrower_union"),
+                  (this_or_next|eq, ":equipped", "itm_flamethrower_ashmaker"),
                   (eq, ":equipped", "itm_flamethrower"),
                   (play_sound, "snd_flamer_idle"),
                 (else_try),
@@ -3831,6 +3863,9 @@ tocan_common_triggers = [ #tocan: all missions
               (agent_set_speed_modifier, "$g_player", ":speed_modifier"),
 
               (try_begin),
+                (this_or_next|eq, ":equipped", "itm_flamethrower_bashide"),
+                (this_or_next|eq, ":equipped", "itm_flamethrower_union"),
+                (this_or_next|eq, ":equipped", "itm_flamethrower_ashmaker"),                
                 (eq, ":equipped", "itm_flamethrower"),
                 (play_sound, "snd_flamer_idle"),
               (try_end),
@@ -4177,6 +4212,9 @@ tocan_common_triggers = [ #tocan: all missions
                   (try_end),
 
                   (try_begin),
+                    (this_or_next|eq, ":equipped", "itm_flamethrower_bashide"),
+                    (this_or_next|eq, ":equipped", "itm_flamethrower_union"),
+                    (this_or_next|eq, ":equipped", "itm_flamethrower_ashmaker"), 
                     (eq, ":equipped", "itm_flamethrower"),
                     # (assign, ":one_msecond_check", "$g_one_hundredth_second_timer"),
                     # (val_mod, ":one_msecond_check", 10),
@@ -5673,8 +5711,8 @@ tocan_vehicles =	[
       (assign, "$g_vehicle_car_m2", 0),
       (assign, "$g_vehicle_car_m3", 0),
       (assign, "$g_vehicle_car_raider", 0),
-      (assign, "$g_vehicle_chopper_1", 0),
-      (assign, "$g_vehicle_chopper_2", 0),
+      (assign, "$g_zeppelin", 0),
+      (assign, "$g_zeppelin_2", 0),
       (assign, "$g_vehicle_bus_1", 0),
       (assign, "$g_vehicle_bus_2", 0),
       (assign, "$g_vehicle_bus_3", 0),
@@ -8720,6 +8758,25 @@ mission_templates = [
      ], tocan_ambience+tocan_common_triggers+tocan_autofire+tocan_flashlight+x_companion+tocan_walkers+bodyguard_triggers+tocan_center_attack+ #common_first_time+
     [
 
+    # (ti_on_agent_spawn, 0, 0, [], [
+        # (store_trigger_param_1, ":agent_id"),
+        # (agent_is_human, ":agent_id"),
+        # (agent_get_troop_id, ":troop_id", ":agent_id"),
+        # (agent_get_entry_no, ":entry", ":agent_id"),
+        # (agent_get_team, ":team", ":agent_id"),
+        # (str_store_troop_name, s1, ":troop_id"),
+        # (assign, reg1, ":agent_id"),
+        # (assign, reg2, ":troop_id"),
+        # (assign, reg3, ":entry"),
+        # (assign, reg4, ":team"),
+        # (try_begin),
+          # (agent_is_non_player, ":agent_id"),
+          # (assign, reg5, 1),
+        # (else_try),
+          # (assign, reg5, 0),
+        # (try_end),
+        # (display_message, "@SPAWN agent {reg1} troop {reg2} ({s1}) entry {reg3} team {reg4} nonplayer {reg5}", 0xFFFF00),
+    # ]),
     # common_position,
     common_agent_label,
     common_torch_at_night,

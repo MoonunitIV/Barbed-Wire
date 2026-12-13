@@ -1508,7 +1508,7 @@ itp_type_polearm|itp_unique|itp_wooden_parry|itp_primary, itcf_carry_spear|itc_p
 6500, weapon_length(95)|weight(50)|accuracy(70)|spd_rtng(25)|shoot_speed(160)|max_ammo(500)|hit_points(130)|body_armor(5)|abundance(8)|food_quality(snd_autorifle_fire)|thrust_damage(30, pierce), imodbits_gun, [ranged_weapon_triggers,scope_add]],
 
 #mg_tyrant
-["mg_tyrant","HMG_tyrant", [("mg_gatling_cannon", 0)], itp_type_musket|itp_two_handed|itp_primary|itp_has_bayonet|itp_unique|itp_no_pick_up_from_ground, itcf_reload_musket,
+["mg_tyrant","HMG_tyrant", [("dummy_mesh", 0)], itp_type_musket|itp_two_handed|itp_primary|itp_has_bayonet|itp_unique|itp_no_pick_up_from_ground, itcf_reload_musket,
 10000, weapon_length(20)|weight(40)|accuracy(60)|spd_rtng(35)|shoot_speed(160)|max_ammo(500)|hit_points(100)|body_armor(20)|food_quality(snd_autorifle_fire)|thrust_damage(40, pierce), imodbits_gun, [ranged_weapon_triggers,scope_add]],
 
 # Auto Cannon
@@ -1665,7 +1665,7 @@ itp_type_polearm|itp_unique|itp_wooden_parry|itp_primary, itcf_carry_spear|itc_p
 #
 
 # mech_weapons
-["cannon_tyrant","Tyrant-class_Artillery_Cannon", [("mg_auto_cannon", 0)], itp_type_musket|itp_two_handed|itp_primary|itp_unique|itp_no_pick_up_from_ground, itcf_reload_musket,
+["cannon_tyrant","Tyrant-class_Artillery_Cannon", [("dummy_mesh", 0)], itp_type_musket|itp_two_handed|itp_primary|itp_unique|itp_no_pick_up_from_ground, itcf_reload_musket,
 9500, weapon_length(20)|weight(50)|accuracy(40)|spd_rtng(50)|shoot_speed(100)|max_ammo(1)|hit_points(8000)|body_armor(100)|food_quality(snd_rpgshot)|thrust_damage(100, pierce), imodbits_none, [ranged_weapon_triggers,scope_add]],
 
 #
@@ -1798,6 +1798,7 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
     (ti_on_missile_hit, [
       (store_trigger_param_1,":agent"),
       (assign,"$flashbang_thrown", 1),
+      
       (call_script,"script_flash_bang", pos1,":agent", 1000, 1),
     ]),]],
 
@@ -2188,7 +2189,7 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
 ["camel_2", "Camel", [("camel2",0)], itp_type_horse|itp_merchandise, 0, 
   1810, abundance(15)|hit_points(225)|body_armor(15)|difficulty(3)|horse_speed(38)|horse_maneuver(50)|horse_charge(28)|horse_scale(108), imodbits_horse_good|imodbit_champion],
 ["camel_3", "Gidon Camel", [("camel3",0)], itp_type_horse, 0, 
-  3500, abundance(5)|hit_points(275)|body_armor(20)|difficulty(3)|horse_speed(42)|horse_maneuver(52)|horse_charge(32)|horse_scale(108), imodbits_horse_good|imodbit_champion],
+  3500, abundance(5)|hit_points(275)|body_armor(20)|difficulty(3)|horse_speed(42)|horse_maneuver(52)|horse_charge(32)|horse_scale(120), imodbits_horse_good|imodbit_champion],
 
 
 ##irregular
@@ -2273,6 +2274,15 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
   600,abundance(30)|hit_points(73)|body_armor(10)|difficulty(1)|horse_speed(40)|horse_maneuver(44)|horse_charge(10)|horse_scale(91),imodbits_horse_basic],
 ["foreign_horse_2","Horse", [("foreign_horse_2",0)], itp_type_horse|itp_merchandise, 0, 
   700,abundance(30)|hit_points(73)|body_armor(10)|difficulty(1)|horse_speed(40)|horse_maneuver(44)|horse_charge(10)|horse_scale(91),imodbits_horse_basic],
+#totem
+["wolf_mount","Wolf", [("young_wolf",0)], itp_unique|itp_type_horse|itp_disable_agent_sounds, 0,
+0,hit_points(100)|body_armor(5)|difficulty(2)|horse_speed(30)|horse_maneuver(44)|horse_charge(25)|horse_scale(75),imodbits_horse_basic],
+
+
+#mutant_mounts
+["zombie_elephant_1","Mutated_Elephant", [("zombie_elephant",0)], itp_type_horse|itp_disable_agent_sounds, 0, 
+  10000,abundance(1)|body_armor(50)|hit_points(1000)|difficulty(4)|horse_speed(20)|horse_maneuver(20)|horse_charge(100)|horse_scale(180),imodbits_horse_basic],
+
 
 #not mounts
 ["pack_horse_1","Pack Horse", [("pack_horse_1",0)], itp_type_horse|itp_merchandise, 0, 
@@ -2502,11 +2512,11 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
 ["pistol_ammo_2","Recycled_Hollow-Point_Pistol/SMG_Rounds",
   [("bullet_missile",ixmesh_flying_ammo),("ammo_pistol_2_recycled",ixmesh_inventory),("ammo_pistol_2_recycled",ixmesh_carry)],
   itp_type_bullets|itp_ignore_gravity|itp_default_ammo|itp_merchandise,0,
-  110,weight(3)|abundance(80)|weapon_length(3)|thrust_damage(2,blunt)|max_ammo(60),imodbits_missile,[bullet_impact]],
+  110,weight(3)|abundance(80)|weapon_length(3)|thrust_damage(3,blunt)|max_ammo(60),imodbits_missile,[bullet_impact]],
 ["pistol_ammo_2_pw","Factory_Hollow-Point_Pistol/SMG_Rounds",
   [("bullet_missile",ixmesh_flying_ammo),("ammo_pistol_2",ixmesh_inventory),("ammo_pistol_2",ixmesh_carry)],
   itp_type_bullets|itp_ignore_gravity|itp_merchandise,0,
-  220,weight(3)|abundance(40)|weapon_length(3)|thrust_damage(4,blunt)|max_ammo(50),imodbits_missile,[bullet_impact]],
+  220,weight(3)|abundance(40)|weapon_length(3)|thrust_damage(5,blunt)|max_ammo(50),imodbits_missile,[bullet_impact]],
 
 ["pistol_ammo_3","Recycled_Hollow-Base_Pistol/SMG_Rounds",
   [("bullet_missile",ixmesh_flying_ammo),("ammo_pistol_3_recycled",ixmesh_inventory),("ammo_pistol_3_recycled",ixmesh_carry)],
@@ -2572,38 +2582,38 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
 ["rifle_ammo_3","Recycled_Hollow-Base_Rifle_Rounds",
   [("bullet_missile",ixmesh_flying_ammo),("ammo_rifle_3_recycled",ixmesh_inventory),("ammo_rifle_3_recycled",ixmesh_carry)],
   itp_type_bullets|itp_ignore_gravity|itp_default_ammo|itp_can_penetrate_shield|itp_merchandise,0,
-  220,weight(3)|abundance(90)|weapon_length(5)|thrust_damage(3,cut)|max_ammo(60),imodbits_missile,[bullet_impact]],
+  275,weight(3)|abundance(60)|weapon_length(5)|thrust_damage(4,cut)|max_ammo(60),imodbits_missile,[bullet_impact]],
 ["rifle_ammo_3_pw","Factory_Hollow-Base_Rifle_Rounds",
   [("bullet_missile",ixmesh_flying_ammo),("ammo_rifle_3",ixmesh_inventory),("ammo_rifle_3",ixmesh_carry)],
   itp_type_bullets|itp_ignore_gravity|itp_can_penetrate_shield|itp_merchandise,0,
-  330,weight(3)|abundance(45)|weapon_length(5)|thrust_damage(5,cut)|max_ammo(50),imodbits_missile,[bullet_impact]],
+  375,weight(3)|abundance(25)|weapon_length(5)|thrust_damage(6,cut)|max_ammo(50),imodbits_missile,[bullet_impact]],
 
 ["rifle_ammo_4","Recycled_Low_Powered_Rifle_Rounds",
   [("bullet_missile",ixmesh_flying_ammo),("ammo_rifle_4_recycled",ixmesh_inventory),("ammo_rifle_4_recycled",ixmesh_carry)],
   itp_type_bullets|itp_ignore_gravity|itp_default_ammo|itp_can_penetrate_shield|itp_merchandise,0,
-  100,weight(3)|abundance(90)|weapon_length(3)|thrust_damage(2,cut)|max_ammo(70),imodbits_missile,[bullet_impact]],
+  125,weight(3)|abundance(90)|weapon_length(3)|thrust_damage(1,cut)|max_ammo(70),imodbits_missile,[bullet_impact]],
 ["rifle_ammo_4_pw","Factory_Low_Powered_Rifle_Rounds",
   [("bullet_missile",ixmesh_flying_ammo),("ammo_rifle_4",ixmesh_inventory),("ammo_rifle_4",ixmesh_carry)],
   itp_type_bullets|itp_ignore_gravity|itp_can_penetrate_shield|itp_merchandise,0,
-  250,weight(3)|abundance(45)|weapon_length(3)|thrust_damage(4,cut)|max_ammo(60),imodbits_missile,[bullet_impact]],
+  250,weight(3)|abundance(45)|weapon_length(3)|thrust_damage(3,cut)|max_ammo(60),imodbits_missile,[bullet_impact]],
 
 ["rifle_ammo_5","Recycled_Hollow-Point_Rifle_Rounds",
   [("bullet_missile",ixmesh_flying_ammo),("ammo_rifle_5_recycled",ixmesh_inventory),("ammo_rifle_5_recycled",ixmesh_carry)],
   itp_type_bullets|itp_ignore_gravity|itp_default_ammo|itp_merchandise,0,
-  220,weight(3.75)|abundance(90)|weapon_length(3)|thrust_damage(3,blunt)|max_ammo(60),imodbits_missile,[bullet_impact]],
+  220,weight(3.75)|abundance(90)|weapon_length(3)|thrust_damage(4,blunt)|max_ammo(55),imodbits_missile,[bullet_impact]],
 ["rifle_ammo_5_pw","Factory_Hollow-Point_Rifle_Rounds",
   [("bullet_missile",ixmesh_flying_ammo),("ammo_rifle_5",ixmesh_inventory),("ammo_rifle_5",ixmesh_carry)],
   itp_type_bullets|itp_ignore_gravity|itp_merchandise,0,
-  330,weight(3.75)|abundance(45)|weapon_length(3)|thrust_damage(5,blunt)|max_ammo(50),imodbits_missile,[bullet_impact]],
+  330,weight(3.75)|abundance(45)|weapon_length(3)|thrust_damage(6,blunt)|max_ammo(45),imodbits_missile,[bullet_impact]],
 
 ["rifle_ammo_6","Recycled_Lightened_Rifle_Rounds",
   [("bullet_missile",ixmesh_flying_ammo),("ammo_rifle_6_recycled",ixmesh_inventory),("ammo_rifle_6_recycled",ixmesh_carry)],
   itp_type_bullets|itp_ignore_gravity|itp_default_ammo|itp_can_penetrate_shield|itp_merchandise,0,
-  220,weight(2)|abundance(90)|weapon_length(3)|thrust_damage(3,cut)|max_ammo(60),imodbits_missile,[bullet_impact]],
+  220,weight(1.75)|abundance(90)|weapon_length(3)|thrust_damage(3,cut)|max_ammo(60),imodbits_missile,[bullet_impact]],
 ["rifle_ammo_6_pw","Factory_Lightened_Rifle_Rounds",
   [("bullet_missile",ixmesh_flying_ammo),("ammo_rifle_6",ixmesh_inventory),("ammo_rifle_6",ixmesh_carry)],
   itp_type_bullets|itp_ignore_gravity|itp_can_penetrate_shield|itp_merchandise,0,
-  330,weight(2)|abundance(45)|weapon_length(3)|thrust_damage(5,cut)|max_ammo(50),imodbits_missile,[bullet_impact]],
+  330,weight(1.75)|abundance(45)|weapon_length(3)|thrust_damage(5,cut)|max_ammo(50),imodbits_missile,[bullet_impact]],
 
 #
 #large_caliber_ammo
@@ -2712,7 +2722,7 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
 #
 ["artillery_ammo","Artillery_Shells",
   [("cannonball_3lb",ixmesh_flying_ammo),("cannonball_3lb",ixmesh_inventory),("cannonball_3lb",ixmesh_carry)],
-  itp_type_bullets|itp_ignore_gravity|itp_default_ammo|itp_can_penetrate_shield,0,
+  itp_type_bullets|itp_default_ammo|itp_can_penetrate_shield,0,
   500,weight(40)|weapon_length(3)|thrust_damage(30,cut)|max_ammo(10),imodbits_missile,[
   (ti_on_missile_hit, [
       (store_trigger_param_1,":agent"),
@@ -2721,7 +2731,7 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
 #
 ["rocket_ammo","Rockets",
   [("rocket_missile",ixmesh_flying_ammo),("rockets_1",ixmesh_inventory),("rockets_1",ixmesh_carry)],
-  itp_type_bullets|itp_ignore_gravity|itp_default_ammo|itp_can_penetrate_shield,0,
+  itp_type_bullets|itp_default_ammo|itp_can_penetrate_shield,0,
   500,weight(40)|weapon_length(3)|thrust_damage(30,cut)|max_ammo(3),imodbits_missile,[
   (ti_on_missile_hit, [
       (store_trigger_param_1,":agent"),
@@ -3001,17 +3011,17 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
 ["cloak_emperor", "Emperor Cloak", [("cloak_emperor",0)], itp_type_foot_armor|itp_attach_armature|itp_civilian|itp_unique,0, 
   2000 , weight(2)|head_armor(15)|body_armor(25)|leg_armor(15) ,imodbits_cloth,[], ],
 ["extra_armour_entenaii","Entenaii_Extra_Armour_Plate",[("extra_armour_entenaii",0)],itp_type_foot_armor|itp_attach_armature,0,
-  800,weight(4.5)|body_armor(16),imodbits_armor],
+  800,weight(4.5)|body_armor(26),imodbits_armor],
 #
 ["extra_armour_entenaii_special","Entenaii_Specialist_Extra_Armour_Plate",[("extra_armour_entenaii_special",0)],itp_type_foot_armor|itp_attach_armature,0,
-  1500,weight(2.5)|body_armor(25),imodbits_armor],
+  1500,weight(2.5)|body_armor(35),imodbits_armor],
 
 #
 ##Entenaii Dominion
 ["cloak_fanatic", "Fanatic_Cloak", [("dominion_fanatic_cloak",0)], itp_type_foot_armor|itp_attach_armature|itp_civilian,0, 
   1000 , weight(1)|head_armor(5)|body_armor(10)|leg_armor(5) ,imodbits_cloth,[], ],
 ["extra_armour_dominion","Dominion_Extra_Armour_Plate",[("extra_armour_dominion",0)],itp_type_foot_armor|itp_attach_armature,0,
-  660,weight(4.5)|body_armor(12),imodbits_armor],
+  660,weight(4.5)|body_armor(22),imodbits_armor],
 
 ##Kingdom of Galvae
 ["cloak_royal", "Royal Cloak", [("BL_coat19c",0)], itp_type_foot_armor|itp_attach_armature|itp_civilian,0, 
@@ -3070,54 +3080,54 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
   200,weight(1)|abundance(80)|head_armor(0)|body_armor(5)|leg_armor(5),imodbits_cloth,],
 #
 ["extra_armour_galvae","Galvae_Extra_Armour_Plate",[("extra_armour_galvae",0)],itp_type_foot_armor|itp_attach_armature,0,
-  700,weight(4.5)|body_armor(13),imodbits_armor],
+  700,weight(4.5)|body_armor(23),imodbits_armor],
 
 ##Molvat-Berchav Union
 ["extra_armour_union","Union_Extra_Armour_Plate",[("extra_armour_union",0)],itp_type_foot_armor|itp_attach_armature,0,
-  600,weight(4.5)|body_armor(11),imodbits_armor],
+  600,weight(4.5)|body_armor(21),imodbits_armor],
 
 ##Vitzland Territories
 ["extra_armour_vitzland_1","Vitzland_Extra_Armour_Plate",[("extra_armour_vitzland_1",0)],itp_type_foot_armor|itp_attach_armature,0,
-  600,weight(4.5)|body_armor(14),imodbits_armor],
+  600,weight(4.5)|body_armor(24),imodbits_armor],
 ["extra_armour_vitzland_2","Vitzland_Trench_Raider_Extra_Armour_Plate",[("extra_armour_vitzland_2",0)],itp_type_foot_armor|itp_attach_armature,0,
-  1000,weight(4.5)|body_armor(22),imodbits_armor],
+  1000,weight(4.5)|body_armor(32),imodbits_armor],
 
 ##Trezzo Republic
 ["extra_armour_republican","Republican_Extra_Armour_Plate",[("extra_armour_republican",0)],itp_type_foot_armor|itp_attach_armature,0,
-  600,weight(4.5)|body_armor(20),imodbits_armor],
+  600,weight(4.5)|body_armor(30),imodbits_armor],
 
 ##Itami Castedom
 ["extra_armour_itami","Itami_Extra_Armour_Plate",[("extra_armour_itami",0)],itp_type_foot_armor|itp_attach_armature,0,
-  600,weight(4.5)|body_armor(13),imodbits_armor],
+  600,weight(4.5)|body_armor(23),imodbits_armor],
 ["itami_amura_black_pads","Itami_Amura_Armour_Pads",[("itami_amura_black_pads",0)],itp_type_foot_armor|itp_attach_armature,0,
-  1500,weight(1.5)|body_armor(12),imodbits_armor],
+  1500,weight(1.5)|body_armor(22),imodbits_armor],
 ["itami_amura_red_pads","Itami_Amura_Armour_Pads",[("itami_amura_red_pads",0)],itp_type_foot_armor|itp_attach_armature,0,
-  1000,weight(1.5)|body_armor(10),imodbits_armor],
+  1000,weight(1.5)|body_armor(20),imodbits_armor],
 
 ##Bashide Confederacy
 ["extra_armour_bashide","Bashide_Extra_Armour_Plate",[("extra_armour_bashide",0)],itp_type_foot_armor|itp_attach_armature,0,
-  600,weight(4.5)|body_armor(14),imodbits_armor],
+  600,weight(4.5)|body_armor(24),imodbits_armor],
 
 ##Renegades
 ["capelet_grey", "Grey_Capelet", [("capelet_grey",0)], itp_type_foot_armor|itp_attach_armature|itp_civilian|itp_merchandise,0, 
   210,weight(1)|abundance(80)|head_armor(5)|body_armor(5),imodbits_cloth,],
 ["extra_armour","Extra_Armour_Plate",[("extra_armour",0)],itp_type_foot_armor|itp_attach_armature|itp_merchandise,0,
-  600,weight(4.5)|body_armor(8),imodbits_armor],
+  600,weight(4.5)|body_armor(20),imodbits_armor],
 
 ["bandit_straw_cloak", "Bandit_Straw_Cloak", [("bandit_straw_cloak",0)], itp_type_foot_armor|itp_attach_armature|itp_civilian|itp_merchandise,0, 
   520,weight(2)|abundance(20)|head_armor(8)|body_armor(8),imodbits_cloth,],
 
 ##Theocracy of Throd
 ["extra_armour_throd","Throd_Extra_Armour_Plate",[("extra_armour",0)],itp_type_foot_armor|itp_attach_armature,0,
-  600,weight(4.5)|body_armor(18),imodbits_armor],
+  600,weight(4.5)|body_armor(28),imodbits_armor],
 
 #other
 ["boar_cloak", "Boar_Cloak", [("BL_boar_fur",0)], itp_type_foot_armor|itp_attach_armature|itp_civilian,0, 
-  300 , weight(1.5)|abundance(10)|head_armor(0)|body_armor(15)|leg_armor(0)|difficulty(4) ,imodbits_cloth,[],],
+  300 , weight(1.5)|abundance(10)|head_armor(0)|body_armor(10)|leg_armor(0)|difficulty(4) ,imodbits_cloth,[],],
 ["jackal_cloak", "Jackal_Cloak", [("jackal_cloak",0)], itp_type_foot_armor|itp_attach_armature|itp_civilian,0, 
-  300 , weight(1.5)|abundance(10)|head_armor(0)|body_armor(15)|leg_armor(0)|difficulty(4) ,imodbits_cloth,[],],
+  300 , weight(1.5)|abundance(10)|head_armor(0)|body_armor(10)|leg_armor(0)|difficulty(4) ,imodbits_cloth,[],],
 ["wolf_cloak", "Wolf_Cloak", [("wolf_cloak",0)], itp_type_foot_armor|itp_attach_armature|itp_civilian,0, 
-  300 , weight(1.5)|abundance(10)|head_armor(0)|body_armor(15)|leg_armor(0)|difficulty(4) ,imodbits_cloth,[],],
+  300 , weight(1.5)|abundance(10)|head_armor(0)|body_armor(10)|leg_armor(0)|difficulty(4) ,imodbits_cloth,[],],
 
 ["white_fur_collar", "White_Fur_Collar", [("white_fur_collar",0)], itp_type_foot_armor|itp_attach_armature|itp_civilian|itp_merchandise,0, 
   100 , weight(0.5)|abundance(40)|head_armor(0)|body_armor(5)|leg_armor(0)|difficulty(4) ,imodbits_cloth,[],],
@@ -3127,22 +3137,19 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
 ["leather_capelet", "Leather_Capelet", [("leather_capelet",0)], itp_type_foot_armor|itp_attach_armature|itp_civilian|itp_merchandise,0, 
   210,weight(1)|abundance(80)|head_armor(5)|body_armor(5),imodbits_cloth,],
 ["extra_armour_cult","Cultist_Extra_Armour_Plate",[("extra_armour_cult",0)],itp_type_foot_armor|itp_attach_armature,0,
-  600,weight(4.5)|body_armor(15),imodbits_armor],
+  600,weight(4.5)|body_armor(25),imodbits_armor],
 
-
-#auxillary
 ["aux_armour_1","Knees and Elbow Pads",[("metal_knee_and_elbow_pads",0)],itp_type_foot_armor|itp_attach_armature|itp_merchandise,0,
   125,weight(2.5)|body_armor(15),imodbits_armor],
 ["medic_pack","Medic_Pack",[("medic_pack",0)],itp_type_foot_armor|itp_attach_armature|itp_merchandise,0,
   125,weight(2.5)|body_armor(1),imodbits_armor],
 
-
-["extra_armour_outlaw_1","Extra_Armour_Plate",[("extra_armour_outlaw_1",0)],itp_type_foot_armor|itp_attach_armature,0,
-  600,weight(4.5)|body_armor(13),imodbits_armor],
-["extra_armour_outlaw_2","Extra_Armour_Plate",[("extra_armour_outlaw_2",0)],itp_type_foot_armor|itp_attach_armature,0,
-  600,weight(4.5)|body_armor(14),imodbits_armor],
-["extra_armour_outlaw_3","Extra_Armour_Plate",[("extra_armour_outlaw_3",0)],itp_type_foot_armor|itp_attach_armature,0,
-  600,weight(4.5)|body_armor(15),imodbits_armor],
+["extra_armour_outlaw_1","Extra_Armour_Plate",[("extra_armour_outlaw_1",0)],itp_type_foot_armor|itp_attach_armature|itp_merchandise,0,
+  600,weight(4.5)|body_armor(20),imodbits_armor],
+["extra_armour_outlaw_2","Extra_Armour_Plate",[("extra_armour_outlaw_2",0)],itp_type_foot_armor|itp_attach_armature|itp_merchandise,0,
+  600,weight(4.5)|body_armor(21),imodbits_armor],
+["extra_armour_outlaw_3","Extra_Armour_Plate",[("extra_armour_outlaw_3",0)],itp_type_foot_armor|itp_attach_armature|itp_merchandise,0,
+  600,weight(4.5)|body_armor(22),imodbits_armor],
 
 #ammo_belts
 ["ammo_belt_1","Ammo Belt",[("bandolier_neck_1",0)],itp_type_foot_armor|itp_attach_armature|itp_merchandise,0,
@@ -3164,6 +3171,10 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
   350,weight(5)|body_armor(10),imodbits_armor],
 ["flamethrower_backpack_union","Union_Flamethrower_Backpack",[("roks_backpack",0),("roks_backpack",ixmesh_inventory)],itp_type_foot_armor|itp_attach_armature,0,
   350,weight(5)|body_armor(10),imodbits_armor],
+
+["flamethrower_backpack_ashmaker","Flamethrower_Backpack",[("ashmaker_backpack",0),("ashmaker_backpack",ixmesh_inventory)],itp_type_foot_armor|itp_attach_armature,0,
+  750,weight(6.5)|body_armor(15),imodbits_armor],
+
 #
 ###################################################################################
 ##BODYSLOT##
@@ -3437,14 +3448,14 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
 ["robe_6","Robe",[("robe_6",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0,
   250,weight(2.5)|body_armor(10)|leg_armor(10),imodbits_cloth],
 ["robe_armoured_rusty_1","Scrap Breastplate Robe",[("robe_armoured_rusty_1",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0,
-  650,weight(14.5)|body_armor(30)|leg_armor(12),imodbits_armor],
+  650,weight(14.5)|body_armor(33)|leg_armor(22),imodbits_armor],
 ["robe_armoured_1","Metal Breastplate Robe",[("robe_armoured_1",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0,
-  1950,weight(12.5)|body_armor(40)|leg_armor(15),imodbits_armor],
+  1950,weight(12.5)|body_armor(46)|leg_armor(25),imodbits_armor],
   
 ["robe_armoured_heavy_white","White Robe with Heavy Armor", [("robe_armoured_heavy_white", 0)], itp_type_body_armor|itp_covers_legs, 0,
-  4200, weight(13)|abundance(10)|body_armor(40)|leg_armor(20), imodbits_armor],
+  4200, weight(13)|abundance(10)|body_armor(48)|leg_armor(28), imodbits_armor],
 ["robe_armoured_heavy_red","Red Robe with Heavy Armor", [("robe_armoured_heavy_red", 0)], itp_type_body_armor|itp_covers_legs, 0,
-  4200, weight(13)|abundance(10)|body_armor(40)|leg_armor(20), imodbits_armor],
+  4200, weight(13)|abundance(10)|body_armor(48)|leg_armor(28), imodbits_armor],
 ["robe_armoured_heavy_purple","Purple Robe with Heavy Armor", [("robe_armoured_heavy_purple", 0)], itp_type_body_armor|itp_covers_legs, 0,
   12200, weight(13)|abundance(1)|body_armor(50)|leg_armor(30), imodbits_armor],
 
@@ -3692,11 +3703,11 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
   2000,weight(18)|abundance(20)|body_armor(45)|leg_armor(15)|difficulty(8),imodbits_armor,[]],
 
 ["entenaii_armour","Entenaii Empire Armour",[("entenaii_full_plate",0)],itp_type_body_armor|itp_covers_legs,0,
-  10000,weight(30)|abundance(10)|body_armor(52)|leg_armor(45)|difficulty(12),imodbits_armor,[]],
+  10000,weight(30)|abundance(10)|body_armor(58)|leg_armor(52)|difficulty(12),imodbits_armor,[]],
 ["entenaii_armour_officer","Entenaii Empire Officer Armour",[("entenaii_full_plate_2",0)],itp_type_body_armor|itp_covers_legs,0,
-  14000,weight(30)|abundance(10)|body_armor(62)|leg_armor(50)|difficulty(15),imodbits_armor,[]],
+  14000,weight(30)|abundance(10)|body_armor(65)|leg_armor(60)|difficulty(15),imodbits_armor,[]],
 ["entenaii_sun_armour","Entenaii Empire Sun Armour",[("sun_armour",0)],itp_type_body_armor|itp_covers_legs,0,
-  20000,weight(30)|abundance(10)|body_armor(65)|leg_armor(65)|difficulty(18),imodbits_armor,[]],
+  20000,weight(30)|abundance(10)|body_armor(75)|leg_armor(75)|difficulty(18),imodbits_armor,[]],
 
 ["entenaii_uniform_parade","Entenaii Empire Parade Uniform",[("entenaii_parade_uniform",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0,
   1000,weight(12)|abundance(10)|body_armor(20)|leg_armor(15)|difficulty(4),imodbits_cloth,[]],
@@ -3704,9 +3715,9 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
   3850,weight(14)|body_armor(24)|leg_armor(18),imodbits_cloth,[]],
 #
 ["entenaii_automaton_body","Soldier_Automaton",[("s_automaton",0)],itp_type_body_armor|itp_covers_legs|itp_covers_head|itp_civilian|itp_unique,0,
-  10000,weight(40)|head_armor(45)|body_armor(50)|leg_armor(45)|difficulty(15),imodbits_armor,[]],
+  10000,weight(40)|head_armor(65)|body_armor(65)|leg_armor(65)|difficulty(15),imodbits_armor,[]],
 ["entenaii_automaton_heavy_body","Heavy_Soldier_Automaton",[("h_automaton",0)],itp_type_body_armor|itp_covers_legs|itp_covers_head|itp_civilian|itp_unique,0,
-  40000,weight(50)|head_armor(65)|body_armor(65)|leg_armor(65)|difficulty(20),imodbits_armor,[]],
+  40000,weight(50)|head_armor(85)|body_armor(85)|leg_armor(85)|difficulty(20),imodbits_armor,[]],
 
 #
 ["entenaii_uniform_yeneral","Entenaii_Empire_Yeneral_Uniform",[("entenaii_uniform_yeneral",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0,
@@ -3715,7 +3726,7 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
 ["entenaii_uniform_emperor","Emperor_Uniform",[("entenaii_uniform_emperor",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_unique,0,
   14500,weight(9)|body_armor(38)|leg_armor(32),imodbits_cloth,[]],
 ["entenaii_armour_emperor","Emperor_Armour",[("entenaii_armour_emperor",0)],itp_type_body_armor|itp_covers_legs|itp_unique,0,
-  20000,weight(31)|body_armor(55)|leg_armor(55)|difficulty(15),imodbits_armor,[]],
+  100000,weight(31)|body_armor(85)|leg_armor(85)|difficulty(15),imodbits_armor,[]],
   
 ##Entenaii Dominion
 ["dominion_uniform_levy","Dominion_Militia_Levy_Uniform",[("dominion_uniform_levy",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0,
@@ -3750,9 +3761,9 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
   5000,weight(18)|abundance(20)|body_armor(51)|leg_armor(36)|difficulty(10),imodbits_armor,[]],
 #
 ["dominion_armour","Dominion_Militia_Armour",[("dominion_armour",0)],itp_type_body_armor|itp_covers_legs,0,
-  10000,weight(26)|abundance(10)|body_armor(45)|leg_armor(45)|difficulty(12),imodbits_armor,[]],
+  10000,weight(26)|abundance(10)|body_armor(48)|leg_armor(48)|difficulty(12),imodbits_armor,[]],
 ["dominion_armour_officer","Dominion_Officer_Armour",[("dominion_armour_officer",0)],itp_type_body_armor|itp_covers_legs,0,
-  15000,weight(28)|abundance(10)|body_armor(52)|leg_armor(37)|difficulty(15),imodbits_armor,[]],
+  15000,weight(28)|abundance(10)|body_armor(56)|leg_armor(56)|difficulty(15),imodbits_armor,[]],
 #
 ["dominion_uniform_fanatic","Dominion Fanatic Uniform",[("dominion_uniform_fanatic",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0,
   700,weight(10)|abundance(50)|body_armor(30)|leg_armor(30),imodbits_cloth,[]],
@@ -3767,7 +3778,7 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
 ["dominion_uniform_governer_general", "Governer_General_Uniform", [("dominion_uniform_fanatic_noble",0)], itp_type_body_armor|itp_covers_legs|itp_civilian|itp_unique,0,
   11000 , weight(7)|abundance(1)|body_armor(30)|leg_armor(20),imodbits_cloth,[]],
 ["dominion_armour_governer_general","Governer_General_Armour",[("dominion_armour_governer_general",0)],itp_type_body_armor|itp_covers_legs|itp_unique,0,
-  20000,weight(30)|abundance(10)|body_armor(55)|leg_armor(55)|difficulty(15),imodbits_armor,[]],
+  80000,weight(30)|body_armor(75)|leg_armor(75)|difficulty(15),imodbits_armor,[]],
 #
 
 ##Kingdom of Galvae
@@ -3789,26 +3800,26 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
   3000,weight(18)|abundance(20)|body_armor(35)|leg_armor(17)|difficulty(8),imodbits_armor,[]],
 #
 ["galvae_armour","Galvae Armour",[("galvae_armour",0)],itp_type_body_armor|itp_covers_legs,0,
-  10000,weight(30)|abundance(10)|body_armor(45)|leg_armor(45)|difficulty(12),imodbits_armor,[]],
+  10000,weight(30)|abundance(10)|body_armor(55)|leg_armor(55)|difficulty(12),imodbits_armor,[]],
 ["galvae_armour_officer","Galvae Officer Armour",[("galvae_armour_officer",0)],itp_type_body_armor|itp_covers_legs,0,
-  10000,weight(30)|abundance(10)|body_armor(50)|leg_armor(50)|difficulty(15),imodbits_armor,[]],
+  10000,weight(30)|abundance(10)|body_armor(58)|leg_armor(58)|difficulty(15),imodbits_armor,[]],
 ["galvae_armour_cavalry","Galvae Cavalry Cuirass",[("galvae_cuirass_cavalry",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0,
-  7000,weight(18)|abundance(50)|body_armor(35)|leg_armor(20)|difficulty(8),imodbits_armor,[]],
+  7000,weight(18)|abundance(50)|body_armor(38)|leg_armor(25)|difficulty(8),imodbits_armor,[]],
 #
 ["galvae_aux_armour","Galvae_Anrahaar_Armour",[("galvae_aux_armour",0)],itp_type_body_armor|itp_covers_legs,0,
-  12000,weight(22)|abundance(10)|body_armor(50)|leg_armor(48)|difficulty(13),imodbits_armor,[]],
+  28500,weight(22)|abundance(10)|body_armor(63)|leg_armor(60)|difficulty(13),imodbits_armor,[]],
 ["galvae_aux_armour_2","Galvae_Hoadea_Armour",[("galvae_aux_armour_2",0)],itp_type_body_armor|itp_covers_legs,0,
-  15000,weight(24)|abundance(10)|body_armor(58)|leg_armor(54)|difficulty(13),imodbits_armor,[]],
+  36400,weight(24)|abundance(10)|body_armor(70)|leg_armor(68)|difficulty(14),imodbits_armor,[]],
 #
 ["galvae_ossi","Galvae Ossi", [("ossi", 0)], itp_type_body_armor|itp_covers_legs|itp_covers_head|itp_doesnt_cover_hair|itp_civilian|itp_unique, 0,
-  0, weight(1)|head_armor(55)|body_armor(75)|leg_armor(55), imodbits_armor, []],
+  0, weight(1)|head_armor(75)|body_armor(75)|leg_armor(75), imodbits_armor, []],
 ["galvae_tuatannsi","Galvae Tuatann-si", [("ossi_elite", 0)], itp_type_body_armor|itp_covers_legs|itp_covers_head|itp_doesnt_cover_hair|itp_civilian|itp_unique, 0,
-  0, weight(1)|head_armor(85)|body_armor(95)|leg_armor(85), imodbits_armor, []],
+  0, weight(1)|head_armor(85)|body_armor(85)|leg_armor(85), imodbits_armor, []],
 #
 ["galvae_uniform_royal","Royal_Uniform",[("galvae_uniform_royal",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_unique,0,
   13500,weight(12)|abundance(20)|body_armor(30)|leg_armor(25),imodbits_cloth,[]],
 ["galvae_armour_royal","Royal_Armour",[("galvae_armour_royal",0)],itp_type_body_armor|itp_covers_legs|itp_unique,0,
-  10000,weight(30)|abundance(10)|body_armor(55)|leg_armor(55)|difficulty(15),imodbits_armor,[]],
+  70000,weight(30)|abundance(10)|body_armor(68)|leg_armor(68)|difficulty(15),imodbits_armor,[]],
 
 
 ##Molvat-Berchav Union
@@ -3842,27 +3853,29 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
 
 #
 ["union_armour","Union Armour",[("union_armour",0)],itp_type_body_armor|itp_covers_legs,0,
-  7000,weight(30)|abundance(10)|body_armor(52)|leg_armor(42)|difficulty(12),imodbits_armor,[]],
+  7000,weight(30)|abundance(10)|body_armor(56)|leg_armor(56)|difficulty(12),imodbits_armor,[]],
 ["union_armour_brotherhood","Union Brotherhood Armour",[("union_armour_brotherhood",0)],itp_type_body_armor|itp_covers_legs,0,
-  8000,weight(30)|abundance(10)|body_armor(54)|leg_armor(43)|difficulty(12),imodbits_armor,[]],
+  8000,weight(30)|abundance(10)|body_armor(60)|leg_armor(60)|difficulty(12),imodbits_armor,[]],
 ["union_armour_officer","Union Hetman Armour",[("union_armour_officer",0)],itp_type_body_armor|itp_covers_legs,0,
-  10000,weight(30)|abundance(10)|body_armor(55)|leg_armor(47)|difficulty(15),imodbits_armor,[]],
+  10000,weight(30)|abundance(10)|body_armor(64)|leg_armor(64)|difficulty(15),imodbits_armor,[]],
 #
 ["union_uniform_marine","Union_Marine_Uniform",[("marine_uniform",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0,
   800,weight(10)|abundance(20)|body_armor(28)|leg_armor(22),imodbits_cloth,[]],
 ["union_uniform_marine_cuirass","Union_Marine_Cuirass",[("marine_uniform_cuirass",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0,
   2500,weight(16)|abundance(10)|body_armor(43)|leg_armor(26)|difficulty(8),imodbits_armor,[]],
 ["union_diver_suit","Union_Diver_Suit",[("diving_suit",0)],itp_type_body_armor|itp_covers_legs,0,
-  9000,weight(16)|abundance(10)|body_armor(85)|leg_armor(85)|difficulty(15),imodbits_armor,[]],
+  9000,weight(50)|abundance(10)|body_armor(74)|leg_armor(74)|difficulty(20),imodbits_armor,[]],
 
 #
 ["union_ravga_armour","Union Ravga Uniform",[("union_uniform_stormtrooper",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_unique,0,
-  500,weight(12)|abundance(50)|body_armor(39)|leg_armor(35),imodbits_cloth,[]],
+  500,weight(12)|abundance(50)|body_armor(55)|leg_armor(55),imodbits_cloth,[]],
+["union_ravga_culsar_armour","Union Ravga Culsar Uniform",[("union_uniform_stormtrooper",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_unique,0,
+  500,weight(14)|abundance(50)|body_armor(63)|leg_armor(63),imodbits_cloth,[]],
 #
 ["union_uniform_tzar","Tzar_Uniform",[("union_uniform_officer",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_unique,0,
   13500,weight(12)|abundance(20)|body_armor(30)|leg_armor(25),imodbits_cloth,[]],
 ["union_armour_tzar","Tzar_Armour",[("union_armour_tzar",0)],itp_type_body_armor|itp_covers_legs|itp_unique,0,
-  20000,weight(30)|abundance(10)|body_armor(61)|leg_armor(58)|difficulty(15),imodbits_armor,[]],
+  71000,weight(30)|abundance(10)|body_armor(78)|leg_armor(78)|difficulty(15),imodbits_armor,[]],
 
 ##Vitzland Territories
 ["vitzland_uniform_levy","Vitzland Levy Uniform",[("vitzland_uniform_levy",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0,
@@ -3888,18 +3901,18 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
   4230,weight(18)|abundance(20)|body_armor(51)|leg_armor(18)|difficulty(8),imodbits_armor,[]],
 #
 ["vitzland_armour","Vitzland Armour",[("vitzland_armour",0)],itp_type_body_armor|itp_covers_legs,0,
-  7400,weight(30)|abundance(10)|body_armor(52)|leg_armor(45)|difficulty(12),imodbits_armor,[]],
+  9400,weight(30)|abundance(10)|body_armor(58)|leg_armor(58)|difficulty(12),imodbits_armor,[]],
 ["vitzland_armour_officer","Vitzland Officer Armour",[("vitzland_armour_noble",0)],itp_type_body_armor|itp_covers_legs,0,
-  8400,weight(30)|abundance(10)|body_armor(57)|leg_armor(51)|difficulty(15),imodbits_armor,[]],
+  12000,weight(30)|abundance(10)|body_armor(67)|leg_armor(67)|difficulty(15),imodbits_armor,[]],
 ["vitzland_armour_cavalry","Vitzland Cavalry Armour",[("vitzland_armour_cav",0)],itp_type_body_armor|itp_covers_legs,0,
-  7900,weight(30)|abundance(10)|body_armor(53)|leg_armor(46)|difficulty(12),imodbits_armor,[]],
+  10400,weight(30)|abundance(10)|body_armor(66)|leg_armor(66)|difficulty(12),imodbits_armor,[]],
 #
 ["vitzland_landansquet_1","Vitzland_Landansquet_Cuirass",[("vitzland_landansquet_1",0)],itp_type_body_armor|itp_covers_legs,0,
-  10000,weight(21)|abundance(2)|body_armor(50)|leg_armor(38)|difficulty(10),imodbits_armor,[]],
+  10000,weight(21)|abundance(2)|body_armor(55)|leg_armor(55)|difficulty(10),imodbits_armor,[]],
 ["vitzland_landansquet_2","Vitzland_Landansquet_Light_Armour",[("vitzland_landansquet_2",0)],itp_type_body_armor|itp_covers_legs,0,
-  12000,weight(23)|abundance(3)|body_armor(53)|leg_armor(42)|difficulty(11),imodbits_armor,[]],
+  12000,weight(23)|abundance(3)|body_armor(64)|leg_armor(64)|difficulty(11),imodbits_armor,[]],
 ["vitzland_landansquet_3","Vitzland_Landansquet_Heavy_Armour",[("vitzland_landansquet_3",0)],itp_type_body_armor|itp_covers_legs,0,
-  15000,weight(25)|abundance(4)|body_armor(55)|leg_armor(45)|difficulty(12),imodbits_armor,[]],
+  15000,weight(25)|abundance(4)|body_armor(75)|leg_armor(75)|difficulty(12),imodbits_armor,[]],
 #
 ["vitzland_nactman_armour","Nactman_Armour", [("nactman_armour", 0)], itp_type_body_armor|itp_unique|itp_covers_legs|itp_civilian|itp_unique, 0,
   0, weight(1)|head_armor(40)|body_armor(48)|leg_armor(38), imodbits_armor, []],
@@ -3907,7 +3920,7 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
 ["vitzland_uniform_kaiser","Kaiser_Uniform",[("vitzland_kaiser_outfit",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_unique,0,
   13500,weight(12)|abundance(20)|body_armor(30)|leg_armor(25)|difficulty(5),imodbits_cloth,[]],
 ["vitzland_armour_kaiser","Kaiser_Armour",[("vitzland_armour_kaiser",0)],itp_type_body_armor|itp_covers_legs|itp_unique,0,
-  20000,weight(30)|abundance(10)|body_armor(62)|leg_armor(58)|difficulty(15),imodbits_armor,[]],
+  100000,weight(30)|abundance(10)|body_armor(80)|leg_armor(80)|difficulty(15),imodbits_armor,[]],
 
 ##Trezzo Republic
 ["republican_uniform_levy","Republican Levy Uniform",[("republican_uniform_levy",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0,
@@ -3939,9 +3952,9 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
 ["republican_uniform_officer_cuirass","Republican Officer Cuirass",[("republican_uniform_cuirass_officer",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0,
   7720,weight(18)|abundance(20)|body_armor(55)|leg_armor(29)|difficulty(8),imodbits_armor,[]],
 ["republican_armour","Republican Armour",[("republican_armour",0)],itp_type_body_armor|itp_covers_legs,0,
-  10000,weight(30)|abundance(10)|body_armor(60)|leg_armor(45)|difficulty(12),imodbits_armor,[]],
+  11000,weight(30)|abundance(10)|body_armor(68)|leg_armor(68)|difficulty(12),imodbits_armor,[]],
 ["republican_armour_officer","Republican Officer Armour",[("republican_armour_officer",0)],itp_type_body_armor|itp_covers_legs,0,
-  11000,weight(30)|abundance(10)|body_armor(65)|leg_armor(51)|difficulty(15),imodbits_armor,[]],
+  15000,weight(30)|abundance(10)|body_armor(70)|leg_armor(70)|difficulty(15),imodbits_armor,[]],
 #
 ["republican_vencudi_uniform_1","Republican_Vencudi_Diti_Uniform",[("republican_vencudi_uniform_1",0)],itp_type_body_armor|itp_covers_legs,0,
   18000,weight(14)|body_armor(48)|leg_armor(46)|difficulty(8),imodbits_armor,[]],
@@ -3951,12 +3964,12 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
   27000,weight(20)|body_armor(65)|leg_armor(55)|difficulty(10),imodbits_armor,[]],
 #
 ["republican_servo_spider_uniform","Republican Spider Cavalry Uniform",[("republican_spider_uniform",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0,
-  9650,weight(16)|body_armor(58)|leg_armor(48)|difficulty(10),imodbits_armor,[]],
+  9650,weight(16)|body_armor(64)|leg_armor(62)|difficulty(10),imodbits_armor,[]],
 #
 ["republican_uniform_doge","Doge_Uniform",[("republican_uniform_officer",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_unique,0,
   13500,weight(12)|abundance(20)|body_armor(32)|leg_armor(25)|difficulty(5),imodbits_cloth,[]],
 ["republican_armour_doge","Doge_Armour",[("republican_armour_doge",0)],itp_type_body_armor|itp_covers_legs|itp_unique,0,
-  50000,weight(32)|body_armor(75)|leg_armor(60)|difficulty(18),imodbits_armor,[]],
+  150000,weight(32)|body_armor(85)|leg_armor(85)|difficulty(18),imodbits_armor,[]],
 
 ##Itami Castedom
 ["itami_uniform_levy","Itami Levy Uniform",[("itami_infantry_tosa",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0,
@@ -3979,12 +3992,12 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
 ["itami_uniform_guard_hall","Itami Hall Guard Cuirass",[("itami_uniform_cuirass_guard_hall",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0,
   10000,weight(18)|abundance(20)|body_armor(42)|leg_armor(27)|difficulty(8),imodbits_armor,[]],
 #
-["itami_uniform_officer_cuirass","Itami Officer Cuirass",[("itami_uniform_cuirass_guard_castle",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0,
+["itami_uniform_officer_cuirass","Itami Officer Cuirass",[("itami_uniform_officer_cuirass",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0,
   5000,weight(18)|abundance(20)|body_armor(36)|leg_armor(22)|difficulty(8),imodbits_armor,[]],
 ["itami_armour","Itami Armour",[("itami_armour",0)],itp_type_body_armor|itp_covers_legs,0,
-  10000,weight(30)|abundance(10)|body_armor(46)|leg_armor(42)|difficulty(12),imodbits_armor,[]],
-["itami_armour_officer","Itami Officer Armour",[("itami_uniform_cuirass_guard_hall",0)],itp_type_body_armor|itp_covers_legs,0,
-  10000,weight(30)|abundance(10)|body_armor(51)|leg_armor(47)|difficulty(15),imodbits_armor,[]],
+  11000,weight(30)|abundance(10)|body_armor(56)|leg_armor(52)|difficulty(12),imodbits_armor,[]],
+["itami_armour_officer","Itami Officer Armour",[("itami_armour_officer",0)],itp_type_body_armor|itp_covers_legs,0,
+  14000,weight(30)|abundance(10)|body_armor(67)|leg_armor(57)|difficulty(15),imodbits_armor,[]],
 #
 ["itami_amura_bloodblade","Itami_Bloodblade_Armour",[("itami_amura_bloodblade",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0,
   8000,weight(25)|body_armor(50)|leg_armor(45)|difficulty(11),imodbits_armor,[]],
@@ -4003,7 +4016,7 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
 ["itami_uniform_kytra","Kytra_Uniform",[("itami_general",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_unique,0,
   13500,weight(12)|abundance(20)|body_armor(30)|leg_armor(25)|difficulty(5),imodbits_cloth,[]],
 ["itami_armour_kytra","Kytra_Armour",[("itami_armour_kytra",0)],itp_type_body_armor|itp_covers_legs|itp_unique,0,
-  50000,weight(32)|body_armor(75)|leg_armor(60)|difficulty(18),imodbits_armor,[]],
+  130000,weight(32)|body_armor(75)|leg_armor(70)|difficulty(18),imodbits_armor,[]],
 
 ##Bashide Confederacy
 ["bashide_uniform_levy","Bashide Levy Uniform",[("bashide_militia_3",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0,
@@ -4031,9 +4044,9 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
 ["bashide_uniform_cavalry_cuirass","Bashide Cavalry Cuirass",[("bashide_lancer_uniform",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0,
   5000,weight(18)|abundance(20)|body_armor(30)|leg_armor(15)|difficulty(8),imodbits_armor,[]],
 ["bashide_armour","Bashide Armour",[("bashide_armour",0)],itp_type_body_armor|itp_covers_legs,0,
-  10000,weight(30)|abundance(10)|body_armor(45)|leg_armor(45)|difficulty(12),imodbits_armor,[]],
+  10900,weight(30)|abundance(10)|body_armor(55)|leg_armor(55)|difficulty(12),imodbits_armor,[]],
 ["bashide_armour_officer","Bashide Officer Armour",[("bashide_armour_officer",0)],itp_type_body_armor|itp_covers_legs,0,
-  10000,weight(30)|abundance(10)|body_armor(50)|leg_armor(50)|difficulty(15),imodbits_armor,[]],
+  13000,weight(30)|abundance(10)|body_armor(60)|leg_armor(60)|difficulty(15),imodbits_armor,[]],
 #
 ["bashide_uniform_gidon_1","Gidon Uniform",[("bashide_uniform_gidon_1",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0,
   1600,weight(8)|body_armor(55)|leg_armor(45)|difficulty(7),imodbits_cloth,[]],
@@ -4043,13 +4056,15 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
   2000,weight(8)|body_armor(62)|leg_armor(50)|difficulty(7),imodbits_cloth,[]],
 #
 ["bashide_ifrit","Ifrit", [("ifrit", 0)], itp_type_body_armor|itp_unique|itp_covers_legs|itp_civilian|itp_unique, 0,
-  0, weight(1)|head_armor(50)|body_armor(50)|leg_armor(50), imodbits_none, []],
+  0, weight(1)|head_armor(70)|body_armor(70)|leg_armor(70), imodbits_none, []],
+["bashide_daeva","Daeva", [("ifrit", 0)], itp_type_body_armor|itp_unique|itp_covers_legs|itp_civilian|itp_unique, 0,
+  0, weight(1)|head_armor(80)|body_armor(80)|leg_armor(80), imodbits_none, []],
 
 #
 ["bashide_uniform_alran","Alran_Uniform",[("bashide_general",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_unique,0,
   13500,weight(12)|abundance(20)|body_armor(30)|leg_armor(25)|difficulty(5),imodbits_cloth,[]],
 ["bashide_armour_alran","Alran_Armour",[("bashide_armour_alran",0)],itp_type_body_armor|itp_covers_legs|itp_unique,0,
-  50000,weight(32)|body_armor(75)|leg_armor(60)|difficulty(18),imodbits_armor,[]],
+  110000,weight(32)|body_armor(78)|leg_armor(75)|difficulty(18),imodbits_armor,[]],
 #
 
 ##Renegade
@@ -4069,27 +4084,28 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
   2500,weight(18)|abundance(20)|body_armor(34)|leg_armor(22)|difficulty(8),imodbits_armor,[]],
 ["renegade_uniform_cuirass","Renegade Cuirass",[("renegade_uniform_cuirass",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0,
   2780,weight(18)|abundance(20)|body_armor(38)|leg_armor(26)|difficulty(8),imodbits_armor,[]],
+#
 ["renegade_armour","Renegade Armour",[("renegade_armour",0)],itp_type_body_armor|itp_covers_legs|itp_merchandise,0,
-  8000,weight(30)|abundance(10)|body_armor(49)|leg_armor(49)|difficulty(12),imodbits_armor,[]],
+  8000,weight(30)|abundance(10)|body_armor(59)|leg_armor(59)|difficulty(12),imodbits_armor,[]],
 ["renegade_armour_officer","Renegade Officer Armour",[("renegade_armour_officer",0)],itp_type_body_armor|itp_covers_legs|itp_merchandise,0,
-  8940,weight(30)|abundance(10)|body_armor(53)|leg_armor(52)|difficulty(15),imodbits_armor,[]],
+  8940,weight(30)|abundance(10)|body_armor(63)|leg_armor(62)|difficulty(15),imodbits_armor,[]],
 ["renegade_armour_cavalry","Renegade Cavalry Armour",[("renegade_armour_cavalry",0)],itp_type_body_armor|itp_covers_legs|itp_merchandise,0,
-  8600,weight(30)|abundance(10)|body_armor(52)|leg_armor(51)|difficulty(12),imodbits_armor,[]],
+  8600,weight(30)|abundance(10)|body_armor(62)|leg_armor(61)|difficulty(12),imodbits_armor,[]],
 #
 ["renegade_beastling_armour","Beastling_Armour", [("beastling_2_body", 0)], itp_type_body_armor|itp_covers_legs|itp_civilian|itp_unique, 0,
-  0, weight(1)|head_armor(50)|body_armor(50)|leg_armor(50),imodbits_none, []],
+  0, weight(1)|head_armor(75)|body_armor(75)|leg_armor(75),imodbits_none, []],
 #
-["renegade_uniform_leader","Leader_Uniform",[("renegade_uniform_officer",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0,
+["renegade_uniform_leader","Leader_Uniform",[("renegade_uniform_officer",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0,
   12000,weight(12)|abundance(20)|body_armor(28)|leg_armor(22)|difficulty(5),imodbits_cloth,[]],
-["renegade_armour_leader","Leader_Armour",[("renegade_armour_officer",0)],itp_type_body_armor|itp_covers_legs,0,
-  18000,weight(30)|abundance(10)|body_armor(70)|leg_armor(65)|difficulty(15),imodbits_armor,[]],
+["renegade_armour_leader","Leader_Armour",[("renegade_armour_officer",0)],itp_type_body_armor|itp_covers_legs|itp_merchandise,0,
+  100000,weight(30)|abundance(10)|body_armor(75)|leg_armor(75)|difficulty(15),imodbits_armor,[]],
 #
 ["renegade_uniform_guerilla","Renegade Guerilla Uniform",[("renegade_uniform_guerilla",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0,
-  6500,weight(8)|abundance(10)|body_armor(30)|leg_armor(25)|difficulty(5),imodbits_cloth,[]],
+  6500,weight(8)|abundance(10)|body_armor(40)|leg_armor(36)|difficulty(5),imodbits_cloth,[]],
 ["renegade_uniform_guerilla_2","Renegade Guerilla Uniform",[("renegade_uniform_guerilla_2",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0,
-  8500,weight(9)|abundance(5)|body_armor(35)|leg_armor(30)|difficulty(5),imodbits_cloth,[]],
+  8500,weight(9)|abundance(5)|body_armor(45)|leg_armor(42)|difficulty(5),imodbits_cloth,[]],
 ["renegade_uniform_guerilla_3","Renegade Guerilla Uniform",[("renegade_uniform_guerilla_3",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0,
-  9500,weight(12)|abundance(5)|body_armor(40)|leg_armor(40)|difficulty(9),imodbits_cloth,[]],
+  11500,weight(12)|abundance(5)|body_armor(50)|leg_armor(50)|difficulty(9),imodbits_cloth,[]],
 
 
 #Theocracy
@@ -4147,18 +4163,18 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
 ##Entenaii Dominion
 ["dominion_civilian_clothes_1", "Dominion_Civilian_Clothes", [("Kaftan_new",0)], itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0, 
   110 , weight(2)|abundance(70)|body_armor(5)|leg_armor(5),imodbits_cloth,[]],
-["dominion_civilian_clothes_2", "Dominion_Civilian_Clothes", [("Kaftan",0)], itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0, 
+["dominion_civilian_clothes_2", "Dominion_Civilian_Clothes", [("Kaftan",0)], itp_type_body_armor|itp_covers_legs|itp_civilian,0, 
   110 , weight(2)|abundance(70)|body_armor(5)|leg_armor(5),imodbits_cloth,[]],
-["dominion_civilian_clothes_3", "Dominion_Civilian_Clothes", [("Kaftan4",0)], itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0, 
+["dominion_civilian_clothes_3", "Dominion_Civilian_Clothes", [("Kaftan4",0)], itp_type_body_armor|itp_covers_legs|itp_civilian,0, 
   110 , weight(2)|abundance(70)|body_armor(5)|leg_armor(5),imodbits_cloth,[]],
-["dominion_civilian_clothes_4", "Dominion_Civilian_Clothes", [("kaftanh",0)], itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0, 
+["dominion_civilian_clothes_4", "Dominion_Civilian_Clothes", [("kaftanh",0)], itp_type_body_armor|itp_covers_legs|itp_civilian,0, 
   110 , weight(2)|abundance(70)|body_armor(5)|leg_armor(5),imodbits_cloth,[]],
-["dominion_civilian_clothes_5", "Dominion_Civilian_Clothes", [("kaftani",0)], itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0, 
+["dominion_civilian_clothes_5", "Dominion_Civilian_Clothes", [("kaftani",0)], itp_type_body_armor|itp_covers_legs|itp_civilian,0, 
   110 , weight(2)|abundance(70)|body_armor(5)|leg_armor(5),imodbits_cloth,[]],
 
 ["dominion_simple_robe", "Dominion_Civilian_Robe", [("dominion_simple_robe",0)], itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0, 
   130 , weight(2)|abundance(70)|body_armor(8)|leg_armor(6),imodbits_cloth,[]],
-["dominion_simple_robe_2", "Dominion_Civilian_Robe", [("dominion_simple_robe_2",0)], itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0, 
+["dominion_simple_robe_2", "Dominion_Civilian_Robe", [("dominion_simple_robe_2",0)], itp_type_body_armor|itp_covers_legs|itp_civilian,0, 
   130 , weight(2)|abundance(70)|body_armor(8)|leg_armor(6),imodbits_cloth,[]],
 
 ["dominion_dress_1", "Dominion_Dress", [("dominion_dress_1",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0, 
@@ -4166,29 +4182,29 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
   (ti_on_init_item, [
   (str_store_string, s11,"@boots_1"),
   (cur_item_add_mesh, s11),]),]],
-["dominion_dress_2", "Dominion_Dress", [("dominion_dress_2",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0, 
+["dominion_dress_2", "Dominion_Dress", [("dominion_dress_2",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0, 
   500 , weight(3)|abundance(100)|head_armor(0)|body_armor(10)|leg_armor(10)|difficulty(0) ,imodbits_cloth,[
   (ti_on_init_item, [
   (str_store_string, s11,"@boots_1"),
   (cur_item_add_mesh, s11),]),]],
-["dominion_dress_3", "Dominion_Dress", [("dominion_dress_3",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0, 
+["dominion_dress_3", "Dominion_Dress", [("dominion_dress_3",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0, 
   500 , weight(3)|abundance(100)|head_armor(0)|body_armor(10)|leg_armor(10)|difficulty(0) ,imodbits_cloth,[
   (ti_on_init_item, [
   (str_store_string, s11,"@boots_1"),
   (cur_item_add_mesh, s11),]),]],
 
 ##Kingdom of Galvae
-["galvae_bilidh_cloak", "Ar-bilidh_Cloak", [("galvae_bilidh_cloak",0)],  itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise ,0, 
+["galvae_bilidh_cloak", "Ar-bilidh_Cloak", [("galvae_bilidh_cloak",0)],  itp_type_body_armor|itp_covers_legs|itp_civilian ,0, 
   240 , weight(3)|abundance(30)|body_armor(15)|leg_armor(10),imodbits_cloth, [
   (ti_on_init_item, [
   (str_store_string, s11,"@galvae_shoes_3"),
   (cur_item_add_mesh, s11),]),]], 
-["galvae_bilidh_cloak_red", "Ar-bilidh_Cloak", [("galvae_bilidh_cloak_red",0)],  itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise ,0, 
+["galvae_bilidh_cloak_red", "Ar-bilidh_Cloak", [("galvae_bilidh_cloak_red",0)],  itp_type_body_armor|itp_covers_legs|itp_civilian ,0, 
   240 , weight(3)|abundance(30)|body_armor(14)|leg_armor(10),imodbits_cloth, [
   (ti_on_init_item, [
   (str_store_string, s11,"@galvae_shoes_3"),
   (cur_item_add_mesh, s11),]),]], 
-["galvae_bilidh_cloak_green", "Ar-bilidh_Cloak", [("galvae_bilidh_cloak_green",0)],  itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise ,0, 
+["galvae_bilidh_cloak_green", "Ar-bilidh_Cloak", [("galvae_bilidh_cloak_green",0)],  itp_type_body_armor|itp_covers_legs|itp_civilian ,0, 
   240 , weight(3)|abundance(30)|body_armor(16)|leg_armor(10),imodbits_cloth, [
   (ti_on_init_item, [
   (str_store_string, s11,"@galvae_shoes_3"),
@@ -4196,13 +4212,13 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
 
 ["gatheredcloaks1", "Gathered_Cloak", [("gatheredcloak1",0)],  itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise ,0, 
   120 , weight(2)|abundance(60)|body_armor(13)|leg_armor(6),imodbits_cloth,[]],
-["gatheredcloaks2", "Gathered_Cloak", [("gatheredcloak2",0)],  itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise ,0, 
+["gatheredcloaks2", "Gathered_Cloak", [("gatheredcloak2",0)],  itp_type_body_armor|itp_covers_legs|itp_civilian ,0, 
   120 , weight(2)|abundance(60)|body_armor(14)|leg_armor(6),imodbits_cloth,[]],
-["gatheredcloaks3", "Gathered_Cloak", [("gatheredcloak3",0)],  itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise ,0, 
+["gatheredcloaks3", "Gathered_Cloak", [("gatheredcloak3",0)],  itp_type_body_armor|itp_covers_legs|itp_civilian ,0, 
   120 , weight(2)|abundance(60)|body_armor(12)|leg_armor(6),imodbits_cloth,[]],
-["gatheredcloaks4", "Gathered_Cloak", [("gatheredcloak4",0)],  itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise ,0, 
+["gatheredcloaks4", "Gathered_Cloak", [("gatheredcloak4",0)],  itp_type_body_armor|itp_covers_legs|itp_civilian ,0, 
   120 , weight(2)|abundance(60)|body_armor(12)|leg_armor(6),imodbits_cloth,[]],
-["gatheredcloaks5", "Gathered_Cloak", [("gatheredcloak5",0)],  itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise ,0, 
+["gatheredcloaks5", "Gathered_Cloak", [("gatheredcloak5",0)],  itp_type_body_armor|itp_covers_legs|itp_civilian ,0, 
   120 , weight(2)|abundance(60)|body_armor(12)|leg_armor(6),imodbits_cloth,[]],
 
 ["tartan_dress_1", "Galvae Dress", [("pictishdressazul",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0, 
@@ -4210,33 +4226,33 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
   (ti_on_init_item, [
   (str_store_string, s11,"@galvae_shoes_1"),
   (cur_item_add_mesh, s11),]),]],
-["tartan_dress_2", "Galvae Dress", [("pictishdress2",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0, 
+["tartan_dress_2", "Galvae Dress", [("pictishdress2",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0, 
   150 , weight(3)|abundance(60)|body_armor(10)|leg_armor(5),imodbits_cloth,[
   (ti_on_init_item, [
   (str_store_string, s11,"@galvae_shoes_1"),
   (cur_item_add_mesh, s11),]),]],
-["tartan_dress_3", "Galvae Dress", [("pictishdress3",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0, 
+["tartan_dress_3", "Galvae Dress", [("pictishdress3",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0, 
   150 , weight(3)|abundance(60)|body_armor(10)|leg_armor(5),imodbits_cloth,[
   (ti_on_init_item, [
   (str_store_string, s11,"@galvae_shoes_1"),
   (cur_item_add_mesh, s11),]),]],
-["tartan_dress_4", "Galvae Dress", [("pictishdress1",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0, 
+["tartan_dress_4", "Galvae Dress", [("pictishdress1",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0, 
   150 , weight(3)|abundance(60)|body_armor(10)|leg_armor(5),imodbits_cloth,[
   (ti_on_init_item, [
   (str_store_string, s11,"@galvae_shoes_1"),
   (cur_item_add_mesh, s11),]),]],
-["tartan_dress_5", "Galvae Dress", [("pictishdressverde",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0, 
+["tartan_dress_5", "Galvae Dress", [("pictishdressverde",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0, 
   150 , weight(3)|abundance(60)|body_armor(10)|leg_armor(5),imodbits_cloth,[
   (ti_on_init_item, [
   (str_store_string, s11,"@galvae_shoes_1"),
   (cur_item_add_mesh, s11),]),]],
-["tartan_dress_6", "Galvae Dress", [("pictishdress",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0, 
+["tartan_dress_6", "Galvae Dress", [("pictishdress",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0, 
   150 , weight(3)|abundance(60)|body_armor(10)|leg_armor(5),imodbits_cloth,[
   (ti_on_init_item, [
   (str_store_string, s11,"@galvae_shoes_1"),
   (cur_item_add_mesh, s11),]),]],
 
-["galvae_royal_dress", "Galvae_Royal_Dress", [("galvae_royal_dress",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0, 
+["galvae_royal_dress", "Galvae_Royal_Dress", [("galvae_royal_dress",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0, 
   150 , weight(3)|abundance(100)|head_armor(0)|body_armor(10)|leg_armor(10)|difficulty(0) ,imodbits_cloth,[
   (ti_on_init_item, [
   (str_store_string, s11,"@galvae_shoes_3"),
@@ -4245,16 +4261,16 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
 ##Molvat-Berchav Union
 ["union_civ_1","Union_Civilian_Clothes", [("union_civ_1",0)], itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0,
   85 , weight(2.5)|body_armor(8)|leg_armor(6), imodbits_none,[]],
-["union_civ_2","Union_Civilian_Clothes", [("union_civ_2",0)], itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0,
+["union_civ_2","Union_Civilian_Clothes", [("union_civ_2",0)], itp_type_body_armor|itp_covers_legs|itp_civilian,0,
   85 , weight(2.5)|body_armor(8)|leg_armor(6), imodbits_none,[]],
-["union_civ_3","Union_Civilian_Clothes", [("union_civ_3",0)], itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0,
+["union_civ_3","Union_Civilian_Clothes", [("union_civ_3",0)], itp_type_body_armor|itp_covers_legs|itp_civilian,0,
   85 , weight(2.5)|body_armor(8)|leg_armor(6), imodbits_none,[]],
-["union_civ_4","Union_Civilian_Clothes", [("union_civ_4",0)], itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0,
+["union_civ_4","Union_Civilian_Clothes", [("union_civ_4",0)], itp_type_body_armor|itp_covers_legs|itp_civilian,0,
   85 , weight(2.5)|body_armor(8)|leg_armor(6), imodbits_none,[]],
 
 ["union_civ_rich_1","Union_Rich_Civilian_Clothes", [("union_civ_rich_1",0)], itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0,
   125 , weight(2.5)|body_armor(9)|leg_armor(7), imodbits_none,[]],
-["union_civ_rich_2","Union_Rich_Civilian_Clothes", [("union_civ_rich_2",0)], itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0,
+["union_civ_rich_2","Union_Rich_Civilian_Clothes", [("union_civ_rich_2",0)], itp_type_body_armor|itp_covers_legs|itp_civilian,0,
   125 , weight(2.5)|body_armor(9)|leg_armor(7), imodbits_none,[]],
 
 ["wool_dress_1", "Union Dress", [("briton_dress",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0, 
@@ -4262,22 +4278,22 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
   (ti_on_init_item, [
   (str_store_string, s11,"@boots_1"),
   (cur_item_add_mesh, s11),]),]],
-["wool_dress_2", "Union Dress", [("briton_dress_b",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0, 
+["wool_dress_2", "Union Dress", [("briton_dress_b",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0, 
   200 , weight(3)|abundance(100)|body_armor(10)|leg_armor(10)|difficulty(0) ,imodbits_cloth,[
   (ti_on_init_item, [
   (str_store_string, s11,"@boots_1"),
   (cur_item_add_mesh, s11),]),]],
-["wool_dress_3", "Union Dress", [("briton_dress_c",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0, 
+["wool_dress_3", "Union Dress", [("briton_dress_c",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0, 
   200 , weight(3)|abundance(100)|body_armor(10)|leg_armor(10)|difficulty(0) ,imodbits_cloth,[
   (ti_on_init_item, [
   (str_store_string, s11,"@boots_1"),
   (cur_item_add_mesh, s11),]),]],
-["wool_dress_4", "Union Dress", [("briton_dress_d",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0, 
+["wool_dress_4", "Union Dress", [("briton_dress_d",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0, 
   200 , weight(3)|abundance(100)|body_armor(10)|leg_armor(10)|difficulty(0) ,imodbits_cloth,[
   (ti_on_init_item, [
   (str_store_string, s11,"@boots_1"),
   (cur_item_add_mesh, s11),]),]],
-["wool_dress_5", "Union Dress", [("briton_dress_e",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0, 
+["wool_dress_5", "Union Dress", [("briton_dress_e",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0, 
   200 , weight(3)|abundance(100)|body_armor(10)|leg_armor(10)|difficulty(0) ,imodbits_cloth,[
   (ti_on_init_item, [
   (str_store_string, s11,"@boots_1"),
@@ -4289,27 +4305,27 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
   (ti_on_init_item, [
   (str_store_string, s11,"@boots_1"),
   (cur_item_add_mesh, s11),]),]],
-["vitzland_dress_2", "Vitzland Dress", [("vitzland_dress_civilian_2",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0, 
+["vitzland_dress_2", "Vitzland Dress", [("vitzland_dress_civilian_2",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0, 
   150 , weight(3)|abundance(100)|head_armor(0)|body_armor(10)|leg_armor(10)|difficulty(0) ,imodbits_cloth,[
   (ti_on_init_item, [
   (str_store_string, s11,"@boots_1"),
   (cur_item_add_mesh, s11),]),]],
-["vitzland_dress_3", "Vitzland Dress", [("vitzland_dress_civilian_3",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0, 
+["vitzland_dress_3", "Vitzland Dress", [("vitzland_dress_civilian_3",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0, 
   150 , weight(3)|abundance(100)|head_armor(0)|body_armor(10)|leg_armor(10)|difficulty(0) ,imodbits_cloth,[
   (ti_on_init_item, [
   (str_store_string, s11,"@boots_1"),
   (cur_item_add_mesh, s11),]),]],
-["vitzland_dress_4", "Vitzland Dress", [("vitzland_dress_civilian_4",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0, 
+["vitzland_dress_4", "Vitzland Dress", [("vitzland_dress_civilian_4",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0, 
   150 , weight(3)|abundance(100)|head_armor(0)|body_armor(10)|leg_armor(10)|difficulty(0) ,imodbits_cloth,[
   (ti_on_init_item, [
   (str_store_string, s11,"@boots_1"),
   (cur_item_add_mesh, s11),]),]],
-["vitzland_dress_5", "Vitzland Dress", [("vitzland_dress_civilian_5",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0, 
+["vitzland_dress_5", "Vitzland Dress", [("vitzland_dress_civilian_5",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0, 
   150 , weight(3)|abundance(100)|head_armor(0)|body_armor(10)|leg_armor(10)|difficulty(0) ,imodbits_cloth,[
   (ti_on_init_item, [
   (str_store_string, s11,"@boots_1"),
   (cur_item_add_mesh, s11),]),]],
-["vitzland_dress_6", "Vitzland Dress", [("vitzland_dress_civilian_6",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0, 
+["vitzland_dress_6", "Vitzland Dress", [("vitzland_dress_civilian_6",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0, 
   150 , weight(3)|abundance(100)|head_armor(0)|body_armor(10)|leg_armor(10)|difficulty(0) ,imodbits_cloth,[
   (ti_on_init_item, [
   (str_store_string, s11,"@boots_1"),
@@ -4347,7 +4363,7 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
   (ti_on_init_item, [
   (str_store_string, s11,"@boots_1"),
   (cur_item_add_mesh, s11),]),]],
-["republican_civ_2","Republican_Civilian_Clothes", [("republican_civ_2",0)], itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0,
+["republican_civ_2","Republican_Civilian_Clothes", [("republican_civ_2",0)], itp_type_body_armor|itp_covers_legs|itp_civilian,0,
   50 , weight(2)|body_armor(5)|leg_armor(5), imodbits_none,[
   (ti_on_init_item, [
   (str_store_string, s11,"@boots_1"),
@@ -4358,7 +4374,7 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
   (ti_on_init_item, [
   (str_store_string, s11,"@boots_1"),
   (cur_item_add_mesh, s11),]),]],
-["white_dress_2", "Republican_Dress", [("tunikwjac1",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0, 
+["white_dress_2", "Republican_Dress", [("tunikwjac1",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0, 
   500 , weight(3)|abundance(100)|head_armor(0)|body_armor(10)|leg_armor(10)|difficulty(0) ,imodbits_cloth,[
   (ti_on_init_item, [
   (str_store_string, s11,"@boots_1"),
@@ -4378,7 +4394,7 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
 ##Itami Castedom
 ["itami_civ_1","Itami_Civilian_Clothes", [("itami_civ_1",0)], itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0,
   50 , weight(2)|body_armor(5)|leg_armor(5), imodbits_none,[]],
-["itami_civ_2","Itami_Civilian_Clothes", [("itami_civ_2",0)], itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0,
+["itami_civ_2","Itami_Civilian_Clothes", [("itami_civ_2",0)], itp_type_body_armor|itp_covers_legs|itp_civilian,0,
   50 , weight(2)|body_armor(5)|leg_armor(5), imodbits_none,[]],
 
 ##Renegade
@@ -4987,48 +5003,48 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
 
 #mercenary
 
-["yanizar_uniform_1","yanizar Uniform",[("yanizar_uniform_1",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0,
+["yanizar_uniform_1","Yanizar Uniform",[("yanizar_uniform_1",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0,
   100,weight(10)|abundance(30)|body_armor(18)|leg_armor(15)|difficulty(4),imodbits_cloth,[
   (ti_on_init_item, [
   (str_store_string, s11,"@boots_1"),
   (cur_item_add_mesh, s11),]),]],
-["yanizar_uniform_2","yanizar Uniform",[("janichareteksiz",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0,
+["yanizar_uniform_2","Yanizar Uniform",[("janichareteksiz",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0,
   300,weight(10)|abundance(20)|body_armor(20)|leg_armor(18)|difficulty(4),imodbits_cloth,[
   (ti_on_init_item, [
   (str_store_string, s11,"@boots_1"),
   (cur_item_add_mesh, s11),]),]],
 
-["mercenary_coat","Mercenary_Coat",[("mercenary_coat",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0,
+["mercenary_coat","Mercenary_Coat",[("mercenary_coat",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0,
   700,weight(7)|body_armor(27)|leg_armor(25),imodbits_cloth,[]],
-["mercenary_coat_1","Mercenary_Coat",[("mercenary_coat_1",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0,
+["mercenary_coat_1","Mercenary_Coat",[("mercenary_coat_1",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0,
   700,weight(7)|body_armor(28)|leg_armor(26),imodbits_cloth,[]],
-["mercenary_coat_2","Mercenary_Coat",[("mercenary_coat_2",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0,
+["mercenary_coat_2","Mercenary_Coat",[("mercenary_coat_2",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0,
   900,weight(7)|body_armor(30)|leg_armor(28),imodbits_cloth,[]],
-["mercenary_coat_3","Mercenary_Coat",[("mercenary_coat_3",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0,
+["mercenary_coat_3","Mercenary_Coat",[("mercenary_coat_3",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0,
   1000,weight(7.5)|body_armor(32)|leg_armor(30),imodbits_cloth,[]],
-["mercenary_coat_4","Mercenary_Coat",[("mercenary_coat_4",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0,
+["mercenary_coat_4","Mercenary_Coat",[("mercenary_coat_4",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0,
   1200,weight(7.5)|body_armor(34)|leg_armor(31),imodbits_cloth,[]],
 
-["mercenary_cuirass","Mercenary_Cuirass",[("mercenary_cuirass",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0,
+["mercenary_cuirass","Mercenary_Cuirass",[("mercenary_cuirass",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0,
   1300,weight(15)|body_armor(36)|leg_armor(35),imodbits_armor,[]],
-["mercenary_cuirass_1","Mercenary_Cuirass",[("mercenary_cuirass_1",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0,
+["mercenary_cuirass_1","Mercenary_Cuirass",[("mercenary_cuirass_1",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0,
   1300,weight(15)|body_armor(38)|leg_armor(36),imodbits_armor,[]],
-["mercenary_cuirass_2","Mercenary_Cuirass",[("mercenary_cuirass_2",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0,
+["mercenary_cuirass_2","Mercenary_Cuirass",[("mercenary_cuirass_2",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0,
   1500,weight(15)|body_armor(42)|leg_armor(38),imodbits_armor,[]],
-["mercenary_cuirass_3","Mercenary_Cuirass",[("mercenary_cuirass_3",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0,
+["mercenary_cuirass_3","Mercenary_Cuirass",[("mercenary_cuirass_3",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0,
   1600,weight(15)|body_armor(45)|leg_armor(40),imodbits_armor,[]],
-["mercenary_cuirass_4","Mercenary_Cuirass",[("mercenary_cuirass_4",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0,
+["mercenary_cuirass_4","Mercenary_Cuirass",[("mercenary_cuirass_4",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0,
   1700,weight(15)|body_armor(46)|leg_armor(41),imodbits_armor,[]],
 
-["mercenary_armour","Mercenary_Armour",[("mercenary_cuirass_heavy",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0,
+["mercenary_armour","Mercenary_Armour",[("mercenary_cuirass_heavy",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0,
   1800,weight(17)|body_armor(47)|leg_armor(43),imodbits_armor,[]],
-["mercenary_armour_1","Mercenary_Armour",[("mercenary_cuirass_heavy_1",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0,
+["mercenary_armour_1","Mercenary_Armour",[("mercenary_cuirass_heavy_1",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0,
   1800,weight(17)|body_armor(48)|leg_armor(44),imodbits_armor,[]],
-["mercenary_armour_2","Mercenary_Armour",[("mercenary_cuirass_heavy_2",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0,
+["mercenary_armour_2","Mercenary_Armour",[("mercenary_cuirass_heavy_2",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0,
   2100,weight(17)|body_armor(50)|leg_armor(48),imodbits_armor,[]],
-["mercenary_armour_3","Mercenary_Armour",[("mercenary_cuirass_heavy_3",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0,
+["mercenary_armour_3","Mercenary_Armour",[("mercenary_cuirass_heavy_3",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0,
   1800,weight(17)|body_armor(52)|leg_armor(50),imodbits_armor,[]],
-["mercenary_armour_4","Mercenary_Armour",[("mercenary_cuirass_heavy_4",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0,
+["mercenary_armour_4","Mercenary_Armour",[("mercenary_cuirass_heavy_4",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0,
   2100,weight(17)|body_armor(55)|leg_armor(51),imodbits_armor,[]],
 
 ## Trench Knights ##
@@ -5069,7 +5085,7 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
 #
 
 #
-["military_police_uniform_1","Military_Police_Uniform_1",[("military_police_uniform_1",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0,
+["military_police_uniform_1","Military_Police_Uniform_1",[("military_police_uniform_1",0)],itp_type_body_armor|itp_covers_legs|itp_civilian|itp_merchandise,0,
   700,weight(10)|body_armor(27)|leg_armor(25),imodbits_cloth,[]],
 ["military_police_uniform_2","Military_Police_Uniform_1",[("military_police_uniform_2",0)],itp_type_body_armor|itp_covers_legs|itp_civilian,0,
   900,weight(11)|body_armor(30)|leg_armor(28),imodbits_cloth,[]],
@@ -5419,8 +5435,8 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
 
 
 #ashmaker
-["ashmaker_robe","Ashmaker_Robe",[("ashmaker_robe",0)],itp_type_body_armor|itp_covers_legs|itp_covers_head,0,
-  4250,weight(10)|head_armor(34)|body_armor(36)|leg_armor(30)|difficulty(8),imodbits_cloth,[
+["ashmaker_robe","Ashmaker_Robe",[("ashmaker_robe",0)],itp_type_body_armor|itp_covers_legs,0,
+  4250,weight(10)|body_armor(36)|leg_armor(30)|difficulty(8),imodbits_cloth,[
   (ti_on_init_item, [
   (str_store_string, s11,"@boots_5"),
   (cur_item_add_mesh, s11),]),]],
@@ -7479,13 +7495,14 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
   1200, weight(4.5)|head_armor(52), imodbits_armor, []],
 ["entenaii_helmet_lord_full","Entenaii_Lord_Helmet", [("entenaii_helmet_lord_full", 0)], itp_type_head_armor, 0,
   1350, weight(5)|head_armor(54), imodbits_armor, []],
-["entenaii_fullhelm","Entenaii_Full_Helmet", [("entenaii_fullhelm", 0)], itp_type_head_armor, 0,
+#
+["entenaii_fullhelm","Entenaii_Hastman_Helmet", [("entenaii_helmet_lord_full", 0)], itp_type_head_armor, 0,
   1300, weight(5)|head_armor(53), imodbits_armor, []],
 
 #
 ["entenaii_gasmask","Entenaii_Gasmask", [("entenaii_gasmask", 0)], itp_type_head_armor|itp_doesnt_cover_hair|itp_covers_beard|itp_merchandise, 0,
   100, weight(2)|head_armor(10), imodbits_cloth, []],
-
+#
 ["entenaii_helmet_gas","Entenaii_Infantry_Helmet_With_Gasmask", [("entenaii_helmet_gas", 0)], itp_type_head_armor|itp_merchandise, 0,
   360, weight(2)|head_armor(39), imodbits_armor, []],
 ["entenaii_helmet_2_gas","Entenaii_Infantry_Helmet_With_Gasmask", [("entenaii_helmet_2_gas", 0)], itp_type_head_armor, 0,
@@ -7550,8 +7567,6 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
 ["dominion_fanatic_noble_mitre","Dominion_Fanatic_Noble_Mitre", [("dominion_fanatic_noble_mitre", 0)], itp_type_head_armor|itp_doesnt_cover_hair, 0,
   2000, weight(2)|head_armor(45), imodbits_cloth, []],
 #
-["beastling_head","Beastling_Head", [("beastling_1_head", 0)], itp_type_head_armor|itp_covers_head|itp_civilian|itp_unique, 0,
-  0, weight(1)|head_armor(20), imodbits_none, []],
 #
 ["dominion_governer_general_helmet","Governer_General_Helmet", [("dominion_fanatic_noble_mitre", 0)], itp_type_head_armor|itp_doesnt_cover_hair, 0,
   5000, weight(5)|head_armor(90), imodbits_cloth, []],
@@ -7932,7 +7947,7 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
   475, weight(2)|head_armor(34), imodbits_armor, []],
 ["union_helmet_sergeant","Union_Sergeant_Helmet", [("union_sergeant_helmet", 0)], itp_type_head_armor, 0,
   595, weight(2)|head_armor(35), imodbits_armor, []],
-["union_helmet_officer","Union_Officer_Helmet", [("union_faceplate_helmet", 0)], itp_type_head_armor, 0,
+["union_helmet_officer","Union_Officer_Helmet", [("union_faceplate_helmet", 0)], itp_type_head_armor|itp_attach_armature, 0,
   785, weight(2)|head_armor(43), imodbits_armor, []],
 ["union_helmet_raider","Union_Raider_Helmet", [("union_raider_helmet", 0)], itp_type_head_armor|itp_attach_armature, 0,
   1200, weight(4)|head_armor(51), imodbits_armor, []],
@@ -8014,6 +8029,9 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
   950, weight(6)|head_armor(42), imodbits_armor, []],
 ["vitzland_salet_3_gasmask","Vitzland_Salet_With_Gasmask", [("vitzland_salet_3_gasmask", 0)], itp_type_head_armor, 0,
   1450, weight(6.25)|head_armor(43), imodbits_armor, []],
+#
+["vitzland_helm_engineer","Vitzland_Engineer_Helm", [("vitzland_engineer_helm", 0)], itp_type_head_armor|itp_attach_armature, 0,
+  900, weight(6.5)|head_armor(40), imodbits_armor, []],
 #
 ["vitzland_salet_ubersto","Vitzland_Ubersto_Helmet", [("vitzland_salet_noble_open_plumed", 0)], itp_type_head_armor|itp_attach_armature, 0,
   1350, weight(4)|head_armor(44), imodbits_armor, []],
@@ -8233,35 +8251,35 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
 
 ## Trench Knights ##
 ["trench_knight_helm","Trench_Knight_Helmet", [("trench_knight_helm", 0)], itp_type_head_armor|itp_merchandise, 0,
-  1200, weight(5)|head_armor(40), imodbits_armor, []],
+  1200, weight(4)|head_armor(40), imodbits_armor, []],
 ["trench_knight_helm_2","Trench_Knight_Helmet", [("trench_knight_helm_2", 0)], itp_type_head_armor|itp_merchandise, 0,
   1300, weight(5.5)|head_armor(41), imodbits_armor, []],
 ["trench_knight_helm_3","Trench_Knight_Helmet", [("trench_knight_helm_3", 0)], itp_type_head_armor|itp_merchandise, 0,
-  1400, weight(5)|head_armor(42), imodbits_armor, []],
+  1450, weight(5.5)|head_armor(45), imodbits_armor, []],
 ["trench_knight_helm_4","Trench_Knight_Helmet", [("trench_knight_helm_4", 0)], itp_type_head_armor|itp_merchandise, 0,
-  1600, weight(5)|head_armor(43), imodbits_armor, []],
+  1700, weight(6)|head_armor(48), imodbits_armor, []],
 ["trench_knight_helm_5","Trench_Knight_Helmet", [("trench_knight_helm_5", 0)], itp_type_head_armor|itp_merchandise, 0,
-  1800, weight(5)|head_armor(45), imodbits_armor, []],
+  1940, weight(6)|head_armor(50), imodbits_armor, []],
 ["trench_knight_helm_6","Trench_Knight_Helmet", [("trench_knight_helm_6", 0)], itp_type_head_armor|itp_attach_armature|itp_merchandise, 0,
-  2000, weight(6)|head_armor(47), imodbits_armor, []],
+  2200, weight(6)|head_armor(54), imodbits_armor, []],
 ["trench_knight_helm_6_c","Trench_Knight_Helmet", [("trench_knight_helm_6_closed", 0)], itp_type_head_armor|itp_attach_armature|itp_merchandise, 0,
-  2000, weight(6)|head_armor(50), imodbits_armor, []],
+  2500, weight(7)|head_armor(58), imodbits_armor, []],
 ["trench_knight_helm_7","Trench_Knight_Helmet", [("trench_knight_helm_7", 0)], itp_type_head_armor|itp_merchandise, 0,
-  2000, weight(6)|head_armor(54), imodbits_armor, []],
+  2800, weight(7)|head_armor(60), imodbits_armor, []],
 
 ## Night Raiders ##
 ["night_raider_helm_1","Night_Raider_Helmet", [("night_raider_helm_1", 0)], itp_type_head_armor|itp_merchandise, 0,
-  1200, weight(5)|head_armor(43), imodbits_armor, []],
+  1200, weight(6)|head_armor(45), imodbits_armor, []],
 ["night_raider_helm_2","Night_Raider_Helmet", [("night_raider_helm_2", 0)], itp_type_head_armor|itp_merchandise, 0,
-  1300, weight(5.5)|head_armor(45), imodbits_armor, []],
+  1300, weight(7)|head_armor(48), imodbits_armor, []],
 ["night_raider_helm_3","Night_Raider_Helmet", [("night_raider_helm_3", 0)], itp_type_head_armor|itp_merchandise, 0,
-  1400, weight(5.5)|head_armor(47), imodbits_armor, []],
+  1400, weight(7)|head_armor(50), imodbits_armor, []],
 ["night_raider_helm_4","Night_Raider_Helmet", [("night_raider_helm_4", 0)], itp_type_head_armor|itp_merchandise, 0,
-  2600, weight(6.5)|head_armor(50), imodbits_armor, []],
-["night_raider_helm_5","Night_Raider_Helmet", [("hell_helmet", 0)], itp_type_head_armor|itp_merchandise, 0,
-  2900, weight(7)|head_armor(54), imodbits_armor, []],  
+  2600, weight(7.5)|head_armor(54), imodbits_armor, []],
+["night_raider_helm_5","Night_Raider_Helmet", [("hell_helmet", 0)], itp_attach_armature|itp_type_head_armor|itp_merchandise, 0,
+  2900, weight(8)|head_armor(59), imodbits_armor, []],  
 ["night_raider_helm_6","Night_Raider_Helmet", [("hell_helmet_2", 0)], itp_type_head_armor|itp_merchandise, 0,
-  3200, weight(7)|head_armor(58), imodbits_armor, []],
+  3200, weight(9)|head_armor(62), imodbits_armor, []],
 
 ##
 ["blackgod_knight_helmet","Blackgod_Helmet", [("blackgod_knight_helmet", 0)], itp_type_head_armor|itp_merchandise, 0,
@@ -8270,7 +8288,7 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
   1800, weight(5)|head_armor(55), imodbits_armor, []],
 #
 
-#shadow_operative
+#shadow_operative...
 ["shadow_operative_regular_helmet","Shadow_Operative_Helmet", [("myrmidon_helmet_4", 0)], itp_type_head_armor|itp_doesnt_cover_hair, 0,
   140, weight(3)|head_armor(15), imodbits_armor, []],
 ["shadow_operative_officer_cap","Shadow_Operative_Cap", [("shadow_operative_volk_cap", 0)], itp_type_head_armor|itp_doesnt_cover_hair, 0,
@@ -8287,7 +8305,7 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
 #fallen_phalanx
 ["phalanx_fresh_helmet","Fallen_Phalanx_Helmet", [("phalanx_helmet_0", 0)], itp_type_head_armor|itp_attach_armature, 0,
   500, weight(3)|head_armor(36), imodbits_armor, []],
-["phalanx_firstblood_helmet","Fallen_Phalanx_Helmet", [("phalanx_helmet_3", 0)], itp_type_head_armor|itp_attach_armature, 0,
+["phalanx_firstblood_helmet","Fallen_Phalanx_Helmet", [("phalanx_helmet_3", 0)], itp_type_head_armor, 0,
   700, weight(3)|head_armor(38), imodbits_armor, []],
 ["phalanx_bloodied_helmet","Fallen_Phalanx_Helmet", [("phalanx_helmet_2", 0)], itp_type_head_armor|itp_attach_armature, 0,
   1100, weight(3.5)|head_armor(40), imodbits_armor, []],
@@ -8308,9 +8326,9 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
   750, weight(1.5)|head_armor(18), imodbits_cloth, []],
 
 #yanizar
-["yanizar_helmet_1","yanizar_Helmet", [("bork1", 0)], itp_type_head_armor|itp_merchandise, 0,
+["yanizar_helmet_1","Yanizar_Helmet", [("bork1", 0)], itp_type_head_armor|itp_merchandise, 0,
   250, weight(2)|head_armor(15), imodbits_armor, []],
-["yanizar_helmet_2","yanizar_Helmet", [("bork2", 0)], itp_type_head_armor|itp_merchandise, 0,
+["yanizar_helmet_2","Yanizar_Helmet", [("bork2", 0)], itp_type_head_armor|itp_merchandise, 0,
   400, weight(2.5)|head_armor(20), imodbits_armor, []],
 
 ["winter_hat_1", "Winter_Hat", [("rus_cap_1",0)],itp_type_head_armor|itp_civilian|itp_merchandise,0,
@@ -8476,6 +8494,10 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
 
 ["bandit_bulwark_helm","Bandit_Bulwark_Helmet", [("bandit_bulwark_helm", 0)], itp_type_head_armor|itp_merchandise, 0,
   2500, weight(5)|abundance(40)|head_armor(43), imodbits_armor, []],
+
+#ashmakers
+["ashmaker_gas_mask","Ashmaker Gas Mask", [("ashmaker_gas_mask", 0)], itp_attach_armature|itp_type_head_armor|itp_covers_head, 0,
+  300, weight(0.5)|head_armor(32), imodbits_cloth, []],
 
 #munition_bandits
 ["munition_bandit_helmet","Munition_Bandit_Helmet", [("munition_bandit_helmet", 0)], itp_attach_armature|itp_type_head_armor, 0,
@@ -8742,21 +8764,21 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
 ["club","Club",[("club_swup",0),("club",imodbit_cracked|imodbit_bent),],itp_type_one_handed_wpn|itp_can_knock_down|itp_primary|itp_wooden_parry|itp_wooden_attack|itp_merchandise,itc_scimitar|itcf_carry_mace_left_hip,
   10,weight(2.5)|spd_rtng(98)|weapon_length(70)|swing_damage(20,blunt),imodbits_polearm],
 
-["mace_1","Spiked_Trench_Club",[("mace_d",0)],itp_type_one_handed_wpn|itp_can_knock_down|itp_primary|itp_wooden_parry,itc_scimitar|itcf_carry_mace_left_hip,
+["mace_1","Spiked_Trench_Club",[("mace_d",0)],itp_type_one_handed_wpn|itp_can_knock_down|itp_primary|itp_wooden_parry,itc_scimitar|itcf_carry_mace_left_hip|itp_merchandise,
   50,weight(2.5)|spd_rtng(98)|weapon_length(70)|swing_damage(20,pierce),imodbits_mace],
-["mace_2","Spiked_Trench_Club",[("club_one",0)],itp_type_one_handed_wpn|itp_can_knock_down|itp_primary|itp_wooden_parry,itc_scimitar|itcf_carry_mace_left_hip,
+["mace_2","Spiked_Trench_Club",[("club_one",0)],itp_type_one_handed_wpn|itp_can_knock_down|itp_primary|itp_wooden_parry,itc_scimitar|itcf_carry_mace_left_hip|itp_merchandise,
   100,weight(2.5)|spd_rtng(98)|weapon_length(70)|swing_damage(23,pierce),imodbits_mace],
 
-["long_spiked_club","Long_Spiked_Trench_Club",[("mace_long_c",0)],itp_type_two_handed_wpn|itp_can_knock_down|itp_primary|itp_wooden_parry,itc_staff|itcf_carry_axe_back,
+["long_spiked_club","Long_Spiked_Trench_Club",[("mace_long_c",0)],itp_type_two_handed_wpn|itp_can_knock_down|itp_primary|itp_wooden_parry,itc_staff|itcf_carry_axe_back|itp_merchandise,
   125,weight(3.5)|spd_rtng(95)|weapon_length(126)|swing_damage(20,pierce)|thrust_damage(20,blunt),imodbits_mace],
 
-["big_club","Big_Club",[("cudgel_new",0)],itp_type_two_handed_wpn|itp_can_knock_down|itp_primary|itp_wooden_parry|itp_wooden_attack,itc_morningstar|itcf_carry_sword_back,
+["big_club","Big_Club",[("cudgel_new",0)],itp_type_two_handed_wpn|itp_can_knock_down|itp_primary|itp_wooden_parry|itp_wooden_attack,itc_morningstar|itcf_carry_sword_back|itp_merchandise,
   50,weight(2.5)|spd_rtng(95)|weapon_length(71)|swing_damage(25,blunt),imodbits_polearm],
 
-["big_spiked_club","Big_Spiked_Club",[("club1",0)],itp_type_two_handed_wpn|itp_wooden_parry|itp_primary|itp_can_knock_down,itc_greatsword|itcf_carry_sword_back,
+["big_spiked_club","Big_Spiked_Club",[("club1",0)],itp_type_two_handed_wpn|itp_wooden_parry|itp_primary|itp_can_knock_down,itc_greatsword|itcf_carry_sword_back|itp_merchandise,
   300,weight(3)|spd_rtng(95)|weapon_length(125)|swing_damage(30,pierce),imodbits_mace,[]],
 
-["spiked_club","Spiked_Bastard_Club",[("spiked_club_swup",0)],itp_type_two_handed_wpn|itp_wooden_parry|itp_primary|itp_can_knock_down,itc_morningstar|itcf_carry_sword_back,
+["spiked_club","Spiked_Bastard_Club",[("spiked_club_swup",0)],itp_type_two_handed_wpn|itp_wooden_parry|itp_primary|itp_can_knock_down,itc_morningstar|itcf_carry_sword_back|itp_merchandise,
   150,weight(3)|spd_rtng(90)|weapon_length(74)|swing_damage(35,pierce),imodbits_mace,[]],
 
 ["baton_1","Baton",[("baton_1",0)],itp_type_one_handed_wpn|itp_primary|itp_can_knock_down,itc_scimitar,
@@ -8808,7 +8830,7 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
 ["makeshift_pipe","Makeshift Pipe",[("makeshift_pipe",0)],itp_type_two_handed_wpn|itp_primary|itp_penalty_with_shield,itc_morningstar|itcf_carry_mace_left_hip,
   100,weight(5)|spd_rtng(85)|weapon_length(70)|swing_damage(35,cut),imodbits_mace,[]],
 
-["iron_staff","Iron_Tube",[("iron_tube",0)],itp_type_two_handed_wpn|itp_offset_lance|itp_primary,itc_staff|itcf_carry_sword_back,
+["iron_staff","Iron_Tube",[("iron_tube",0)],itp_type_two_handed_wpn|itp_offset_lance|itp_primary,itc_staff|itcf_carry_sword_back|itp_merchandise,
   25,weight(3.5)|spd_rtng(95)|weapon_length(92)|swing_damage(25,blunt)|thrust_damage(25,blunt),imodbits_mace],
 
 # Hammers
@@ -8822,7 +8844,7 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
   250,weight(7)|difficulty(12)|spd_rtng(80)|weapon_length(64)|swing_damage(40,blunt),imodbits_mace],
 
 # Axes
-["hatchet","Hatchet",[("hatchet_swup",0)],itp_type_one_handed_wpn|itp_primary|itp_secondary|itp_bonus_against_shield|itp_wooden_parry,itc_scimitar|itcf_carry_axe_left_hip,
+["hatchet","Hatchet",[("hatchet_swup",0)],itp_type_one_handed_wpn|itp_primary|itp_secondary|itp_bonus_against_shield|itp_wooden_parry,itc_scimitar|itcf_carry_axe_left_hip|itp_merchandise,
   25,weight(2)|spd_rtng(99)|weapon_length(43)|swing_damage(25,cut),imodbits_mace],
 ["hatchet_tactical","Tactical_Hatchet",[("hatchet_tactical",0)],itp_type_one_handed_wpn|itp_primary|itp_secondary|itp_bonus_against_shield,itc_scimitar|itcf_carry_axe_left_hip,
   150,weight(2)|spd_rtng(95)|weapon_length(47)|swing_damage(35,cut),imodbits_mace],
@@ -8831,7 +8853,7 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
 ["one_handed_war_axe_a","Battle Axe",[("axe_war",0)],itp_type_two_handed_wpn|itp_primary|itp_secondary|itp_bonus_against_shield|itp_wooden_parry,itc_morningstar|itcf_carry_axe_left_hip,
   100,weight(3.5)|difficulty(9)|spd_rtng(90)|weapon_length(55)|swing_damage(35,cut),imodbits_mace],
 
-["battle_axe","Axe",[("axen",0)],itp_type_two_handed_wpn|itp_two_handed|itp_primary|itp_bonus_against_shield|itp_wooden_parry,itc_nodachi|itcf_carry_axe_back,
+["battle_axe","Axe",[("axen",0)],itp_type_two_handed_wpn|itp_two_handed|itp_primary|itp_bonus_against_shield|itp_wooden_parry,itc_nodachi|itcf_carry_axe_back|itp_merchandise,
   240,weight(5)|difficulty(9)|spd_rtng(90)|weapon_length(77)|swing_damage(40,cut),imodbits_mace],
 ["war_axe","War_Axe",[("axe_big",0)],itp_type_two_handed_wpn|itp_two_handed|itp_primary|itp_bonus_against_shield|itp_wooden_parry,itc_nodachi|itcf_carry_axe_back,
   264,weight(5)|difficulty(10)|spd_rtng(88)|weapon_length(79)|swing_damage(45,cut),imodbits_mace],
@@ -8856,9 +8878,9 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
   25,weight(0.5)|spd_rtng(110)|weapon_length(27)|swing_damage(20,cut)|thrust_damage(25,pierce),imodbits_sword],
 ["butchering_knife","Butchering_Knife",[("butchering_knife_new",0)],itp_type_one_handed_wpn|itp_primary|itp_secondary|itp_no_parry|itp_merchandise,itc_dagger,
   50,weight(0.75)|spd_rtng(100)|weapon_length(36)|swing_damage(25,cut)|thrust_damage(25,pierce),imodbits_sword],
-["bowie_knife","Bowie_Knife",[("tc_bowie",0)],itp_type_one_handed_wpn|itp_primary|itp_secondary|itp_no_parry,itc_dagger,
+["bowie_knife","Bowie_Knife",[("tc_bowie",0)],itp_type_one_handed_wpn|itp_primary|itp_secondary|itp_no_parry,itc_dagger|itp_merchandise,
   150,weight(0.75)|spd_rtng(105)|weapon_length(39)|swing_damage(25,cut)|thrust_damage(30,pierce),imodbits_sword_high],
-["trench_knife","Trench_Knife",[("trench_knife",0)],itp_type_one_handed_wpn|itp_primary|itp_secondary|itp_no_parry,itc_dagger,
+["trench_knife","Trench_Knife",[("trench_knife",0)],itp_type_one_handed_wpn|itp_primary|itp_secondary|itp_no_parry,itc_dagger|itp_merchandise,
   150,weight(0.75)|spd_rtng(110)|weapon_length(35)|swing_damage(25,blunt)|thrust_damage(25,pierce),imodbits_sword_high],
 ["cleaver","Cleaver",[("tc_cleaver",0)],itp_type_one_handed_wpn|itp_primary|itp_secondary|itp_no_parry|itp_wooden_parry|itp_merchandise,itc_cleaver|itcf_carry_sword_left_hip,
   100,weight(1)|spd_rtng(99)|weapon_length(32)|swing_damage(30,cut),imodbits_sword_high],
@@ -8882,9 +8904,9 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
   150,weight(2.5)|spd_rtng(99)|weapon_length(52)|swing_damage(25,cut)|thrust_damage(30,pierce),imodbits_sword],
 
 # Special
-["shortened_military_scythe","Scythe",[("two_handed_battle_scythe_a",0)],itp_type_two_handed_wpn|itp_two_handed|itp_primary,itc_nodachi|itcf_carry_sword_back,
+["shortened_military_scythe","Scythe",[("two_handed_battle_scythe_a",0)],itp_type_two_handed_wpn|itp_two_handed|itp_primary,itc_nodachi|itcf_carry_sword_back|itp_merchandise,
   264,weight(3.5)|difficulty(10)|spd_rtng(90)|weapon_length(112)|swing_damage(45,cut),imodbits_sword],
-["staff_1","Staff",[("staff_1",0)],itp_type_two_handed_wpn|itp_offset_lance|itp_primary,itc_staff|itcf_carry_sword_back,
+["staff_1","Staff",[("staff_1",0)],itp_type_two_handed_wpn|itp_offset_lance|itp_primary,itc_staff|itcf_carry_sword_back|itp_merchandise,
   100,weight(2.5)|spd_rtng(95)|weapon_length(122)|swing_damage(25,blunt)|thrust_damage(25,blunt),imodbits_mace],
 
 
@@ -8894,6 +8916,9 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
 ##Entenaii Empire
 ["ironclub", "Bar Mace", [("Faradon_IronClub",0)], itp_primary|itp_crush_through|itp_type_two_handed_wpn|itp_two_handed|itp_unbalanced|itp_can_knock_down, itc_nodachi, 
   1000, weight(5)|spd_rtng(77)|weapon_length(96)|swing_damage(44,blunt), imodbits_none], 
+["blackblade","Black_Blade",[("blackblade",0)],itp_type_one_handed_wpn|itp_primary|itp_secondary,itc_dagger,
+  1150,weight(1)|spd_rtng(120)|weapon_length(40)|swing_damage(32,blunt)|thrust_damage(40,pierce),imodbits_sword_high],
+
 
 ##Entenaii Dominion
 ["largeclub", "Warclub", [("Faradon_LargeClub",0)], itp_primary|itp_crush_through|itp_type_two_handed_wpn|itp_two_handed|itp_wooden_attack|itp_wooden_parry|itp_unbalanced|itp_can_knock_down, itc_nodachi, 
@@ -8931,7 +8956,7 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
   weight(4)|spd_rtng(90)|weapon_length(90)|swing_damage(40,pierce)|thrust_damage(36,pierce), imodbits_none], 
 ["shashka", "Shashka", [("shashka",0)], itp_type_one_handed_wpn|itp_primary|itp_merchandise,itc_longsword|itcf_carry_sword_left_hip,
   300,weight(1.5)|spd_rtng(101)|weapon_length(100)|swing_damage(33,cut)|thrust_damage(22,pierce),imodbits_sword_high ],
-["sovnya","Sovnya", [("sovnya",0)], itp_type_polearm|itp_offset_lance| itp_primary|itp_two_handed|itp_wooden_parry, itc_staff|itcf_carry_spear,
+["sovnya","Sovnya", [("sovnya",0)], itp_type_polearm|itp_offset_lance| itp_primary|itp_two_handed|itp_wooden_parry|itp_merchandise, itc_staff|itcf_carry_spear,
   450 , weight(4.5)|difficulty(0)|spd_rtng(88) | weapon_length(137)|swing_damage(34 , cut) | thrust_damage(22 ,  cut),imodbits_polearm ],
 ["sovnya_1","Brotherhood_Sovnya", [("sovnya_1",0)], itp_type_polearm|itp_offset_lance| itp_primary|itp_two_handed|itp_wooden_parry, itc_staff|itcf_carry_spear,
   650 , weight(4.5)|difficulty(0)|spd_rtng(92) | weapon_length(137)|swing_damage(38 , cut) | thrust_damage(22 ,  cut),imodbits_polearm ],
@@ -8947,16 +8972,16 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
   180 , weight(3.5)|difficulty(0)|spd_rtng(80) | weapon_length(150)|swing_damage(35 ,  pierce) | thrust_damage(35 ,  pierce),imodbits_polearm ], 
 
 ##Trezzo Republic
-["cheap_rapier_1","Rapier", [("cheapsword1",0),("cheapsword1_scabbard",ixmesh_carry)], itp_type_one_handed_wpn|itp_primary, itc_longsword|itcf_carry_sword_left_hip|itcf_show_holster_when_drawn, 
+["cheap_rapier_1","Rapier", [("cheapsword1",0),("cheapsword1_scabbard",ixmesh_carry)], itp_type_one_handed_wpn|itp_primary|itp_merchandise, itc_longsword|itcf_carry_sword_left_hip|itcf_show_holster_when_drawn, 
   310 , weight(2.0)|difficulty(0)|spd_rtng(96) | weapon_length(90)|swing_damage(24 , cut) | thrust_damage(28 ,  pierce),imodbits_sword_high ],
-["cheap_rapier_2","Rapier", [("cheapsword2",0),("cheapsword2_scabbard",ixmesh_carry)], itp_type_one_handed_wpn|itp_primary, itc_longsword|itcf_carry_sword_left_hip|itcf_show_holster_when_drawn, 
+["cheap_rapier_2","Rapier", [("cheapsword2",0),("cheapsword2_scabbard",ixmesh_carry)], itp_type_one_handed_wpn|itp_primary|itp_merchandise, itc_longsword|itcf_carry_sword_left_hip|itcf_show_holster_when_drawn, 
   325 , weight(2.0)|difficulty(0)|spd_rtng(97) | weapon_length(90)|swing_damage(25 , cut) | thrust_damage(29 ,  pierce),imodbits_sword_high ],
-["cheap_rapier_3","Rapier", [("cheapsword3",0),("cheapsword3_scabbard",ixmesh_carry)], itp_type_one_handed_wpn|itp_primary, itc_longsword|itcf_carry_sword_left_hip|itcf_show_holster_when_drawn, 
+["cheap_rapier_3","Rapier", [("cheapsword3",0),("cheapsword3_scabbard",ixmesh_carry)], itp_type_one_handed_wpn|itp_primary|itp_merchandise, itc_longsword|itcf_carry_sword_left_hip|itcf_show_holster_when_drawn, 
   340 , weight(2.0)|difficulty(0)|spd_rtng(98) | weapon_length(90)|swing_damage(26 , cut) | thrust_damage(30 ,  pierce),imodbits_sword_high ],
-["cheap_rapier_4","Rapier", [("pappen1",0),("cheapsword3_scabbard",ixmesh_carry)], itp_type_one_handed_wpn|itp_primary, itc_longsword|itcf_carry_sword_left_hip|itcf_show_holster_when_drawn, 
+["cheap_rapier_4","Rapier", [("pappen1",0),("cheapsword3_scabbard",ixmesh_carry)], itp_type_one_handed_wpn|itp_primary|itp_merchandise, itc_longsword|itcf_carry_sword_left_hip|itcf_show_holster_when_drawn, 
   360 , weight(2.0)|difficulty(0)|spd_rtng(99) | weapon_length(90)|swing_damage(27 , cut) | thrust_damage(31 ,  pierce),imodbits_sword_high ],
 
-["broadsword_1","Broad Sword", [("goodsword1",0),("goodsword1_scabbard",ixmesh_carry)], itp_type_one_handed_wpn|itp_primary, itc_longsword|itcf_carry_sword_left_hip|itcf_show_holster_when_drawn, 
+["broadsword_1","Broad Sword", [("goodsword1",0),("goodsword1_scabbard",ixmesh_carry)], itp_type_one_handed_wpn|itp_primary|itp_merchandise, itc_longsword|itcf_carry_sword_left_hip|itcf_show_holster_when_drawn, 
   850 , weight(3.0)|difficulty(0)|spd_rtng(96) | weapon_length(100)|swing_damage(30 , cut) | thrust_damage(26 ,  pierce),imodbits_sword_high ],
 ["broadsword_2","Broad Sword", [("goodsword2",0),("goodsword2_scabbard",ixmesh_carry)], itp_type_one_handed_wpn|itp_primary, itc_longsword|itcf_carry_sword_left_hip|itcf_show_holster_when_drawn, 
   875 , weight(3.0)|difficulty(0)|spd_rtng(97) | weapon_length(100)|swing_damage(31 , cut) | thrust_damage(24 ,  pierce),imodbits_sword_high ],
@@ -8974,7 +8999,7 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
 ["estoc_alt_mode", "Estoc alt mode", [("estoc",0)], itp_primary|itp_type_polearm, itc_spear|itcf_carry_sword_left_hip, 0, 
   weight(3)|spd_rtng(99)|weapon_length(114)|swing_damage(32,cut)|thrust_damage(46,pierce), imodbits_sword_high], 
 #
-["dueling_dagger_1","Ring and Quillion Dagger", [("antiquedagger",0)], itp_type_one_handed_wpn|itp_primary|itp_secondary, itc_dagger|itcf_carry_dagger_front_left,
+["dueling_dagger_1","Ring and Quillion Dagger", [("antiquedagger",0)], itp_type_one_handed_wpn|itp_primary|itp_secondary|itp_merchandise, itc_dagger|itcf_carry_dagger_front_left,
   125 , weight(0.5)|difficulty(0)|spd_rtng(110) | weapon_length(40)|swing_damage(21 , cut) | thrust_damage(19,pierce),imodbits_sword ],
 ["dueling_dagger_2","Ivory Hilt Dagger", [("ivoryhiltdagger",0)], itp_type_one_handed_wpn|itp_primary|itp_secondary, itc_dagger|itcf_carry_dagger_front_left,
   125 , weight(0.5)|difficulty(0)|spd_rtng(110) | weapon_length(40)|swing_damage(21 , cut) | thrust_damage(19,pierce),imodbits_sword ],
@@ -8992,7 +9017,7 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
 #
 
 ##Itami Castedom
-["boloknife", "Boloknife", [("boloknife",0)], itp_type_one_handed_wpn|itp_merchandise|itp_primary|itp_secondary|itp_no_parry, itc_dagger|itcf_carry_dagger_front_right|itcf_show_holster_when_drawn, 
+["boloknife", "Boloknife", [("boloknife",0)], itp_type_one_handed_wpn|itp_merchandise|itp_primary|itp_secondary|itp_no_parry, itc_dagger|itcf_carry_dagger_front_right, 
   280,weight(1)|difficulty(0)|spd_rtng(93)|weapon_length(62)|swing_damage(18,cut)|thrust_damage(16,pierce),imodbits_sword,],
 
 ["toai", "Toai", [("toai",0),("toai_scabbard", ixmesh_carry)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip|itcf_show_holster_when_drawn, 
@@ -9030,7 +9055,7 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
 ["backsword", "Backsword", [("backsword",0)], itp_type_one_handed_wpn|itp_merchandise|itp_primary|itp_secondary|itp_no_parry, itc_dagger|itcf_carry_dagger_front_right|itcf_show_holster_when_drawn, 
   300,weight(1)|difficulty(0)|spd_rtng(95)|weapon_length(57)|swing_damage(21,cut)|thrust_damage(12,pierce),imodbits_sword,],
 
-["shovel_military","Military_Shovel",[("bsl110",0)],itp_type_two_handed_wpn|itp_wooden_parry|itp_two_handed|itp_primary,itcf_carry_axe_back|itc_bastardsword,
+["shovel_military","Military_Shovel",[("bsl110",0)],itp_type_two_handed_wpn|itp_wooden_parry|itp_two_handed|itp_primary|itp_merchandise,itcf_carry_axe_back|itc_bastardsword,
   150,weight(2.5)|difficulty(8)|spd_rtng(80)|weapon_length(66)|thrust_damage(20,cut)|swing_damage(25,blunt),imodbits_mace,[],[]],
 
 ["sharpened_stick","Sharpened_Stick",[("sharpened_stick",0)],itp_type_two_handed_wpn|itp_offset_lance|itp_primary|itp_penalty_with_shield|itp_wooden_parry|itp_merchandise,itc_spear|itcf_carry_axe_back,
@@ -9062,64 +9087,64 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
   250, weight(2.5)|spd_rtng(92)|weapon_length(92)|swing_damage(35,pierce), imodbits_none],
 
 #trench clubs
-["trench_club_1", "Trench Club", [("faradon_iberianmace",0)],itp_type_one_handed_wpn|itp_primary, itc_scimitar|itcf_carry_sword_left_hip, 
+["trench_club_1", "Trench Club", [("faradon_iberianmace",0)],itp_type_one_handed_wpn|itp_primary|itp_merchandise, itc_scimitar|itcf_carry_sword_left_hip, 
   100, weight(2)|spd_rtng(86)|weapon_length(53)|swing_damage(20,blunt), imodbits_none], 
-["trench_club_2", "Trench Club", [("cogwheelclub",0)],itp_type_one_handed_wpn|itp_primary, itc_scimitar|itcf_carry_sword_left_hip,
+["trench_club_2", "Trench Club", [("cogwheelclub",0)],itp_type_one_handed_wpn|itp_primary|itp_merchandise, itc_scimitar|itcf_carry_sword_left_hip,
   110, weight(2)|spd_rtng(87)|weapon_length(51)|swing_damage(21,blunt), imodbits_none],
-["trench_club_3","Trench Club", [("club3",0)], itp_type_one_handed_wpn|itp_primary, itc_scimitar|itcf_carry_sword_left_hip, 
+["trench_club_3","Trench Club", [("club3",0)], itp_type_one_handed_wpn|itp_primary|itp_merchandise, itc_scimitar|itcf_carry_sword_left_hip, 
   120 , weight(2.5)|spd_rtng(86) | weapon_length(70)|swing_damage(22 , blunt) ,imodbits_sword_high ],
-["trench_club_4","Trench Club", [("kolben",0)], itp_type_one_handed_wpn|itp_primary, itc_scimitar|itcf_carry_sword_left_hip, 
+["trench_club_4","Trench Club", [("kolben",0)], itp_type_one_handed_wpn|itp_primary|itp_merchandise, itc_scimitar|itcf_carry_sword_left_hip, 
   130 , weight(2.0)|spd_rtng(92) | weapon_length(73)|swing_damage(23 , blunt),imodbits_sword_high ],
-["trench_club_5","Trench Club", [("ball_mace_no1",0)], itp_type_one_handed_wpn|itp_primary, itc_scimitar|itcf_carry_sword_left_hip, 
+["trench_club_5","Trench Club", [("ball_mace_no1",0)], itp_type_one_handed_wpn|itp_primary|itp_merchandise, itc_scimitar|itcf_carry_sword_left_hip, 
   140 , weight(2.0)|spd_rtng(88) | weapon_length(74)|swing_damage(24 , blunt),imodbits_sword_high ],
-["trench_club_6","Trench Club", [("ball_mace_no2",0)], itp_type_one_handed_wpn|itp_primary, itc_scimitar|itcf_carry_sword_left_hip, 
+["trench_club_6","Trench Club", [("ball_mace_no2",0)], itp_type_one_handed_wpn|itp_primary|itp_merchandise, itc_scimitar|itcf_carry_sword_left_hip, 
   150 , weight(2.0)|spd_rtng(90) | weapon_length(73)|swing_damage(25 , blunt),imodbits_sword_high ],
-["trench_club_7","Trench Club", [("luc_studded_club",0)], itp_type_one_handed_wpn|itp_primary, itc_scimitar|itcf_carry_sword_left_hip, 
+["trench_club_7","Trench Club", [("luc_studded_club",0)], itp_type_one_handed_wpn|itp_primary|itp_merchandise, itc_scimitar|itcf_carry_sword_left_hip, 
   160 , weight(2.0)|spd_rtng(96) | weapon_length(69)|swing_damage(26 , blunt),imodbits_sword_high ],
-["trench_club_8","Trench Club", [("mace_trails_no1",0)], itp_type_one_handed_wpn|itp_primary, itc_scimitar|itcf_carry_sword_left_hip, 
+["trench_club_8","Trench Club", [("mace_trails_no1",0)], itp_type_one_handed_wpn|itp_primary|itp_merchandise, itc_scimitar|itcf_carry_sword_left_hip, 
   170 , weight(2.5)|spd_rtng(91) | weapon_length(70)|swing_damage(27 , blunt),imodbits_sword_high ],
-["trench_club_9","Trench Club", [("romeyan_mace_1",0)], itp_type_one_handed_wpn|itp_primary, itc_scimitar|itcf_carry_sword_left_hip, 
+["trench_club_9","Trench Club", [("romeyan_mace_1",0)], itp_type_one_handed_wpn|itp_primary|itp_merchandise, itc_scimitar|itcf_carry_sword_left_hip, 
   180 , weight(2.0)|spd_rtng(92) | weapon_length(67)|swing_damage(28 , blunt),imodbits_sword_high ],
-["trench_club_10","Trench Club", [("romeyan_mace_2",0)], itp_type_one_handed_wpn|itp_primary, itc_scimitar|itcf_carry_sword_left_hip, 
+["trench_club_10","Trench Club", [("romeyan_mace_2",0)], itp_type_one_handed_wpn|itp_primary|itp_merchandise, itc_scimitar|itcf_carry_sword_left_hip, 
   190 , weight(2.0)|spd_rtng(97) | weapon_length(67)|swing_damage(29 , blunt),imodbits_sword_high ],
-["trench_club_11","Trench Club", [("serbian_knobbed_mace_a",0)], itp_type_one_handed_wpn|itp_primary, itc_scimitar|itcf_carry_sword_left_hip, 
+["trench_club_11","Trench Club", [("serbian_knobbed_mace_a",0)], itp_type_one_handed_wpn|itp_primary|itp_merchandise, itc_scimitar|itcf_carry_sword_left_hip, 
   200 , weight(2.0)|spd_rtng(98) | weapon_length(68)|swing_damage(30 , blunt),imodbits_sword_high ],
-["trench_club_12","Trench Club", [("serbian_knobbed_mace_b",0)], itp_type_one_handed_wpn|itp_primary, itc_scimitar|itcf_carry_sword_left_hip, 
+["trench_club_12","Trench Club", [("serbian_knobbed_mace_b",0)], itp_type_one_handed_wpn|itp_primary|itp_merchandise, itc_scimitar|itcf_carry_sword_left_hip, 
   210 , weight(2.0)|spd_rtng(97) | weapon_length(68)|swing_damage(31 , blunt),imodbits_sword_high ],
-["trench_club_13","Trench Club", [("serbian_knobbed_mace_c",0)], itp_type_one_handed_wpn|itp_primary, itc_scimitar|itcf_carry_sword_left_hip, 
+["trench_club_13","Trench Club", [("serbian_knobbed_mace_c",0)], itp_type_one_handed_wpn|itp_primary|itp_merchandise, itc_scimitar|itcf_carry_sword_left_hip, 
   220 , weight(2.0)|spd_rtng(92) | weapon_length(66)|swing_damage(32 , blunt),imodbits_sword_high ],
-["trench_club_14","Trench Club", [("trenchclub",0)], itp_type_one_handed_wpn|itp_primary, itc_scimitar|itcf_carry_sword_left_hip, 
+["trench_club_14","Trench Club", [("trenchclub",0)], itp_type_one_handed_wpn|itp_primary|itp_merchandise, itc_scimitar|itcf_carry_sword_left_hip, 
   230 , weight(2.0)|spd_rtng(97) | weapon_length(41)|swing_damage(33 , blunt),imodbits_sword_high ],
 
-["militia_hammer","Militia_Hammer", [("militia_hammer",0)], itp_type_one_handed_wpn|itp_primary, itc_scimitar|itcf_carry_sword_left_hip, 
+["militia_hammer","Militia_Hammer", [("militia_hammer",0)], itp_type_one_handed_wpn|itp_primary|itp_merchandise, itc_scimitar|itcf_carry_sword_left_hip, 
   100 , weight(4.5)|spd_rtng(89) | weapon_length(62)|swing_damage(22 , blunt),imodbits_sword_high ],
 
-["long_trench_club_1","Trench Club", [("club1",0)], itp_type_two_handed_wpn|itp_primary, itc_morningstar|itcf_carry_sword_left_hip, 
+["long_trench_club_1","Trench Club", [("club1",0)], itp_type_two_handed_wpn|itp_primary|itp_merchandise, itc_nodachi|itcf_carry_sword_back, 
   210 , weight(2.0)|difficulty(0)|spd_rtng(88) | weapon_length(126)|swing_damage(24 , blunt),imodbits_sword_high ],
-["long_trench_club_2","Trench Club", [("club2",0)], itp_type_two_handed_wpn|itp_primary, itc_morningstar|itcf_carry_sword_left_hip, 
+["long_trench_club_2","Trench Club", [("club2",0)], itp_type_two_handed_wpn|itp_primary|itp_merchandise, itc_nodachi|itcf_carry_sword_back, 
   200 , weight(3.0)|difficulty(0)|spd_rtng(89) | weapon_length(123)|swing_damage(22 , blunt),imodbits_sword_high ],
 
-["bayonet_1","Bayonet",[("bayonet_1",0)],itp_type_one_handed_wpn|itp_primary|itp_secondary|itp_no_parry,itc_dagger,
+["bayonet_1","Bayonet",[("bayonet_1",0)],itp_type_one_handed_wpn|itp_primary|itp_secondary|itp_no_parry|itp_merchandise,itc_dagger,
   150,weight(0.75)|spd_rtng(106)|weapon_length(40)|swing_damage(22,cut)|thrust_damage(33,pierce),imodbits_sword_high],
-["bayonet_2","Bayonet",[("bayonet_2",0)],itp_type_one_handed_wpn|itp_primary|itp_secondary|itp_no_parry,itc_dagger,
+["bayonet_2","Bayonet",[("bayonet_2",0)],itp_type_one_handed_wpn|itp_primary|itp_secondary|itp_no_parry|itp_merchandise,itc_dagger,
   110,weight(0.75)|spd_rtng(102)|weapon_length(32)|swing_damage(26,cut)|thrust_damage(26,pierce),imodbits_sword_high],
-["bayonet_3","Bayonet",[("bayonet_3",0)],itp_type_one_handed_wpn|itp_primary|itp_secondary|itp_no_parry,itc_dagger,
+["bayonet_3","Bayonet",[("bayonet_3",0)],itp_type_one_handed_wpn|itp_primary|itp_secondary|itp_no_parry|itp_merchandise,itc_dagger,
   80,weight(0.5)|spd_rtng(104)|weapon_length(28)|swing_damage(20,cut)|thrust_damage(22,pierce),imodbits_sword_high],
-["bayonet_4","Bayonet",[("bayonet_4",0)],itp_type_one_handed_wpn|itp_primary|itp_secondary|itp_no_parry,itc_dagger,
+["bayonet_4","Bayonet",[("bayonet_4",0)],itp_type_one_handed_wpn|itp_primary|itp_secondary|itp_no_parry|itp_merchandise,itc_dagger,
   120,weight(0.5)|spd_rtng(111)|weapon_length(57)|swing_damage(12,cut)|thrust_damage(35,pierce),imodbits_sword_high],
-["bayonet_5","Bayonet",[("bayonet_5",0)],itp_type_one_handed_wpn|itp_primary|itp_secondary|itp_no_parry,itc_dagger,
+["bayonet_5","Bayonet",[("bayonet_5",0)],itp_type_one_handed_wpn|itp_primary|itp_secondary|itp_no_parry|itp_merchandise,itc_dagger,
   130,weight(0.5)|spd_rtng(109)|weapon_length(31)|swing_damage(24,cut)|thrust_damage(30,pierce),imodbits_sword_high],
-["bayonet_6","Bayonet",[("bayonet_6",0)],itp_type_one_handed_wpn|itp_primary|itp_secondary|itp_no_parry,itc_dagger,
+["bayonet_6","Bayonet",[("bayonet_6",0)],itp_type_one_handed_wpn|itp_primary|itp_secondary|itp_no_parry|itp_merchandise,itc_dagger,
   130,weight(0.5)|spd_rtng(109)|weapon_length(31)|swing_damage(24,cut)|thrust_damage(30,pierce),imodbits_sword_high],
-["bayonet_7","Bayonet",[("carcano_bayonet",0)],itp_type_one_handed_wpn|itp_primary|itp_secondary|itp_no_parry,itc_dagger,
+["bayonet_7","Bayonet",[("carcano_bayonet",0)],itp_type_one_handed_wpn|itp_primary|itp_secondary|itp_no_parry|itp_merchandise,itc_dagger,
   130,weight(0.5)|spd_rtng(109)|weapon_length(31)|swing_damage(24,cut)|thrust_damage(30,pierce),imodbits_sword_high],
 
-["trench_knife_1","Trench_Knife",[("trench_knife_1",0)],itp_type_one_handed_wpn|itp_primary|itp_secondary|itp_no_parry,itc_dagger,
+["trench_knife_1","Trench_Knife",[("trench_knife_1",0)],itp_type_one_handed_wpn|itp_primary|itp_secondary|itp_no_parry|itp_merchandise,itc_dagger,
   165,weight(0.75)|spd_rtng(108)|weapon_length(32)|swing_damage(22,cut)|thrust_damage(26,pierce),imodbits_sword_high],
 
-["carcanoknife","Fighting_Knife",[("carcanoknife",0),("carcanoknife_scab", ixmesh_carry)],itp_type_one_handed_wpn|itp_primary|itp_secondary|itp_no_parry,itc_dagger|itcf_carry_dagger_front_right,
+["carcanoknife","Fighting_Knife",[("carcanoknife",0),("carcanoknife_scab", ixmesh_carry)],itp_type_one_handed_wpn|itp_primary|itp_secondary|itp_no_parry|itp_merchandise,itc_dagger|itcf_carry_dagger_front_right,
   165,weight(0.65)|spd_rtng(111)|weapon_length(22)|swing_damage(25,cut)|thrust_damage(29,pierce),imodbits_sword_high],
-["fighting_knife_1","Fighting_Knife",[("nr40",0)],itp_type_one_handed_wpn|itp_primary|itp_secondary|itp_no_parry,itc_dagger|itcf_carry_dagger_front_right,
+["fighting_knife_1","Fighting_Knife",[("nr40",0)],itp_type_one_handed_wpn|itp_primary|itp_secondary|itp_no_parry|itp_merchandise,itc_dagger|itcf_carry_dagger_front_right,
   13,weight(0.5)|spd_rtng(112)|weapon_length(20)|swing_damage(25,cut)|thrust_damage(29,pierce),imodbits_sword_high],
 
 ["entrenching_tool","Entrenching_Tool",[("entrenching_tool",0)],itp_type_one_handed_wpn|itp_primary|itp_wooden_parry|itp_merchandise,itc_longsword|itcf_carry_axe_left_hip,
@@ -9143,29 +9168,51 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
 
 
 ##
-["austrian_hussar_sabre", "Sabre", [("austrian_hussar_sabre",0),("austrian_hussar_sabre_scabbard", ixmesh_carry)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip|itcf_show_holster_when_drawn, 236, weight(1.5)|abundance(100)|difficulty(0)|spd_rtng(95) | weapon_length(114)|swing_damage(33,cut)| thrust_damage(18,pierce),imodbits_sword_high ],
-["british_infantry_sword", "Infantry_Sword", [("british_infantry_sword",0),("british_infantry_sword_scabbard", ixmesh_carry)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip|itcf_show_holster_when_drawn, 164, weight(1.25)|abundance(100)|difficulty(0)|spd_rtng(99) | weapon_length(84)|swing_damage(25,cut)| thrust_damage(25,pierce),imodbits_sword_high ],
-["british_cavalry_sword", "Cavalry_Sword", [("british_cavalry_sword",0)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip, 250, weight(2.00)|abundance(100)|difficulty(0)|spd_rtng(97) | weapon_length(101)|swing_damage(27,cut)| thrust_damage(24,pierce),imodbits_sword_high ],
-["spanish_broadsword", "Broadsword", [("spanish_broadsword",0)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip, 246, weight(2.00)|abundance(100)|difficulty(0)|spd_rtng(96) | weapon_length(109)|swing_damage(27,cut)| thrust_damage(27,pierce),imodbits_sword_high ],
-["hungarian_sabre", "Cavalry_Sabre", [("hungarian_sabre",0),("hungarian_sabre_scabbard", ixmesh_carry)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip|itcf_show_holster_when_drawn, 267, weight(2.00)|abundance(100)|difficulty(0)|spd_rtng(97) | weapon_length(106)|swing_damage(30,cut)| thrust_damage(23,pierce),imodbits_sword_high ],
-["infantry_hanger", "Infantry_Hanger", [("infantry_hanger",0)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip, 110, weight(1.25)|abundance(100)|difficulty(0)|spd_rtng(102) | weapon_length(78)|swing_damage(26,cut)| thrust_damage(22,pierce),imodbits_sword_high ],
-["officer_smallsword", "Officer's Small Sword", [("officer_smallsword",0)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip, 315, weight(1.25)|abundance(100)|difficulty(0)|spd_rtng(104) | weapon_length(95)|swing_damage(18,cut)| thrust_damage(28,pierce),imodbits_sword_high ],
-["polish_sabre", "Cavalry_Sabre", [("polish_sabre",0)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip, 212, weight(2.00)|abundance(100)|difficulty(0)|spd_rtng(96) | weapon_length(107)|swing_damage(31,cut)| thrust_damage(18,pierce),imodbits_sword_high ],
-["german_dragoon_sword", "Dragoon_Sword", [("german_dragoon_sword",0)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip, 223, weight(2.00)|abundance(100)|difficulty(0)|spd_rtng(96) | weapon_length(109)|swing_damage(26,cut)| thrust_damage(24,pierce),imodbits_sword_high ],
-["french_grenadier_hanger", "Grenadier_Hanger", [("french_grenadier_hanger",0)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip, 200, weight(1.00)|abundance(100)|difficulty(0)|spd_rtng(101) | weapon_length(81)|swing_damage(28,cut)| thrust_damage(20,pierce),imodbits_sword_high ],
-["infantry_sword", "Infantry_Sword", [("infantry_sword",0),("infantry_sword_scabbard", ixmesh_carry)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip|itcf_show_holster_when_drawn, 132, weight(1.75)|abundance(100)|difficulty(0)|spd_rtng(100) | weapon_length(90)|swing_damage(25,cut)| thrust_damage(23,pierce),imodbits_sword_high ],
-["infantry_sword_2", "Infantry_Sword", [("infantry_sword_2",0),("infantry_sword_scabbard", ixmesh_carry)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip|itcf_show_holster_when_drawn, 132, weight(1.75)|abundance(100)|difficulty(0)|spd_rtng(100) | weapon_length(90)|swing_damage(25,cut)| thrust_damage(23,pierce),imodbits_sword_high ],
+["austrian_hussar_sabre", "Sabre", [("austrian_hussar_sabre",0),("austrian_hussar_sabre_scabbard", ixmesh_carry)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip|itcf_show_holster_when_drawn, 
+  236, weight(1.5)|abundance(100)|difficulty(0)|spd_rtng(95) | weapon_length(114)|swing_damage(33,cut)| thrust_damage(18,pierce),imodbits_sword_high ],
+["british_infantry_sword", "Infantry_Sword", [("british_infantry_sword",0),("british_infantry_sword_scabbard", ixmesh_carry)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip|itcf_show_holster_when_drawn, 
+  164, weight(1.25)|abundance(100)|difficulty(0)|spd_rtng(99) | weapon_length(84)|swing_damage(25,cut)| thrust_damage(25,pierce),imodbits_sword_high ],
+["british_cavalry_sword", "Cavalry_Sword", [("british_cavalry_sword",0)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip, 
+  250, weight(2.00)|abundance(100)|difficulty(0)|spd_rtng(97) | weapon_length(101)|swing_damage(27,cut)| thrust_damage(24,pierce),imodbits_sword_high ],
+["spanish_broadsword", "Broadsword", [("spanish_broadsword",0)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip, 
+  246, weight(2.00)|abundance(100)|difficulty(0)|spd_rtng(96) | weapon_length(109)|swing_damage(27,cut)| thrust_damage(27,pierce),imodbits_sword_high ],
+["hungarian_sabre", "Cavalry_Sabre", [("hungarian_sabre",0),("hungarian_sabre_scabbard", ixmesh_carry)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip|itcf_show_holster_when_drawn, 
+  267, weight(2.00)|abundance(100)|difficulty(0)|spd_rtng(97) | weapon_length(106)|swing_damage(30,cut)| thrust_damage(23,pierce),imodbits_sword_high ],
+["infantry_hanger", "Infantry_Hanger", [("infantry_hanger",0)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip, 
+  110, weight(1.25)|abundance(100)|difficulty(0)|spd_rtng(102) | weapon_length(78)|swing_damage(26,cut)| thrust_damage(22,pierce),imodbits_sword_high ],
+["officer_smallsword", "Officer's Small Sword", [("officer_smallsword",0)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip, 
+  315, weight(1.25)|abundance(100)|difficulty(0)|spd_rtng(104) | weapon_length(95)|swing_damage(18,cut)| thrust_damage(28,pierce),imodbits_sword_high ],
+["polish_sabre", "Cavalry_Sabre", [("polish_sabre",0)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip, 
+  212, weight(2.00)|abundance(100)|difficulty(0)|spd_rtng(96) | weapon_length(107)|swing_damage(31,cut)| thrust_damage(18,pierce),imodbits_sword_high ],
+["german_dragoon_sword", "Dragoon_Sword", [("german_dragoon_sword",0)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip, 
+  223, weight(2.00)|abundance(100)|difficulty(0)|spd_rtng(96) | weapon_length(109)|swing_damage(26,cut)| thrust_damage(24,pierce),imodbits_sword_high ],
+["french_grenadier_hanger", "Grenadier_Hanger", [("french_grenadier_hanger",0)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip, 
+  200, weight(1.00)|abundance(100)|difficulty(0)|spd_rtng(101) | weapon_length(81)|swing_damage(28,cut)| thrust_damage(20,pierce),imodbits_sword_high ],
+["infantry_sword", "Infantry_Sword", [("infantry_sword",0),("infantry_sword_scabbard", ixmesh_carry)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip|itcf_show_holster_when_drawn, 
+  132, weight(1.75)|abundance(100)|difficulty(0)|spd_rtng(100) | weapon_length(90)|swing_damage(25,cut)| thrust_damage(23,pierce),imodbits_sword_high ],
+["infantry_sword_2", "Infantry_Sword", [("infantry_sword_2",0),("infantry_sword_scabbard", ixmesh_carry)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip|itcf_show_holster_when_drawn, 
+  132, weight(1.75)|abundance(100)|difficulty(0)|spd_rtng(100) | weapon_length(90)|swing_damage(25,cut)| thrust_damage(23,pierce),imodbits_sword_high ],
 
-["spanish_cavalry_sword", "Cavalry_Sword", [("spanish_cavalry_sword",0)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip, 245, weight(2.00)|abundance(100)|difficulty(0)|spd_rtng(96) | weapon_length(98)|swing_damage(29,cut)| thrust_damage(21,pierce),imodbits_sword_high ],
-["dragoon_officer_sword", "Dragoon_Officer_Sword", [("spanish_dragoon_sword",0),("spanish_dragoon_sword_scabbard", ixmesh_carry)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip, 284, weight(2.00)|abundance(100)|difficulty(0)|spd_rtng(98) | weapon_length(105)|swing_damage(29,cut)| thrust_damage(26,pierce),imodbits_sword_high ],
-["scottish_broadsword", "Broadsword", [("scottish_broadsword",0),("scottish_broadsword_scabbard", ixmesh_carry)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip|itcf_show_holster_when_drawn, 278, weight(1.75)|abundance(100)|difficulty(0)|spd_rtng(98) | weapon_length(96)|swing_damage(28,cut)| thrust_damage(25,pierce),imodbits_sword_high ],
-["spanish_cavalry_broadsword", "Cavalry_Broadsword", [("spanish_cavalry_broadsword",0),("spanish_cavalry_broadsword_scabbard", ixmesh_carry)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip|itcf_show_holster_when_drawn, 235, weight(1.75)|abundance(100)|difficulty(0)|spd_rtng(95) | weapon_length(107)|swing_damage(29,cut)| thrust_damage(24,pierce),imodbits_sword_high ],
-["hungarian_grenadier_sword", "Grenadier_Sword", [("hungarian_grenadier_sword",0)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip, 190, weight(1.50)|abundance(100)|difficulty(0)|spd_rtng(103) | weapon_length(73)|swing_damage(28,cut)| thrust_damage(23,pierce),imodbits_sword_high ],
-["russian_shashka", "Shashka", [("russian_shashka",0)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip, 180, weight(1.75)|abundance(100)|difficulty(0)|spd_rtng(98) | weapon_length(93)|swing_damage(28,cut)| thrust_damage(25,pierce),imodbits_sword_high ],
-["artillery_sword", "Artilleryman's_Sword", [("artillery_sword",0)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip, 100, weight(1.50)|abundance(100)|difficulty(0)|spd_rtng(102) | weapon_length(60)|swing_damage(25,cut)| thrust_damage(25,pierce),imodbits_sword_high ],
-["epee_du_soldat", "Epee_du_Soldat", [("epee_du_soldat",0),("epee_du_soldat_scabbard", ixmesh_carry)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip|itcf_show_holster_when_drawn, 132, weight(1.50)|abundance(100)|difficulty(0)|spd_rtng(98) | weapon_length(95)|swing_damage(24,cut)| thrust_damage(27,pierce),imodbits_sword_high ],
-["spanish_dragoon_sword", "Dragoon_Sword", [("spanish_dragoon_sword",0),("spanish_dragoon_sword_scabbard", ixmesh_carry)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip|itcf_show_holster_when_drawn, 284, weight(2.00)|abundance(100)|difficulty(0)|spd_rtng(96) | weapon_length(105)|swing_damage(29,cut)| thrust_damage(25,pierce),imodbits_sword_high ],
-["old_schianova", "Schiavona", [("schianova",0)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip, 250, weight(1.50)|abundance(100)|difficulty(0)|spd_rtng(90) | weapon_length(95)|swing_damage(28,cut)| thrust_damage(23,pierce),imodbits_sword_high ],
+["spanish_cavalry_sword", "Cavalry_Sword", [("spanish_cavalry_sword",0)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip, 
+  245, weight(2.00)|abundance(100)|difficulty(0)|spd_rtng(96) | weapon_length(98)|swing_damage(29,cut)| thrust_damage(21,pierce),imodbits_sword_high ],
+["dragoon_officer_sword", "Dragoon_Officer_Sword", [("spanish_dragoon_sword",0),("spanish_dragoon_sword_scabbard", ixmesh_carry)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip, 
+  284, weight(2.00)|abundance(100)|difficulty(0)|spd_rtng(98) | weapon_length(105)|swing_damage(29,cut)| thrust_damage(26,pierce),imodbits_sword_high ],
+["scottish_broadsword", "Broadsword", [("scottish_broadsword",0),("scottish_broadsword_scabbard", ixmesh_carry)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip|itcf_show_holster_when_drawn, 
+  278, weight(1.75)|abundance(100)|difficulty(0)|spd_rtng(98) | weapon_length(96)|swing_damage(28,cut)| thrust_damage(25,pierce),imodbits_sword_high ],
+["spanish_cavalry_broadsword", "Cavalry_Broadsword", [("spanish_cavalry_broadsword",0),("spanish_cavalry_broadsword_scabbard", ixmesh_carry)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip|itcf_show_holster_when_drawn, 
+  235, weight(1.75)|abundance(100)|difficulty(0)|spd_rtng(95) | weapon_length(107)|swing_damage(29,cut)| thrust_damage(24,pierce),imodbits_sword_high ],
+["hungarian_grenadier_sword", "Grenadier_Sword", [("hungarian_grenadier_sword",0)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip, 
+  190, weight(1.50)|abundance(100)|difficulty(0)|spd_rtng(103) | weapon_length(73)|swing_damage(28,cut)| thrust_damage(23,pierce),imodbits_sword_high ],
+["russian_shashka", "Shashka", [("russian_shashka",0)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip, 
+  180, weight(1.75)|abundance(100)|difficulty(0)|spd_rtng(98) | weapon_length(93)|swing_damage(28,cut)| thrust_damage(25,pierce),imodbits_sword_high ],
+["artillery_sword", "Artilleryman's_Sword", [("artillery_sword",0)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip, 
+  100, weight(1.50)|abundance(100)|difficulty(0)|spd_rtng(102) | weapon_length(60)|swing_damage(25,cut)| thrust_damage(25,pierce),imodbits_sword_high ],
+["epee_du_soldat", "Epee_du_Soldat", [("epee_du_soldat",0),("epee_du_soldat_scabbard", ixmesh_carry)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip|itcf_show_holster_when_drawn, 
+  132, weight(1.50)|abundance(100)|difficulty(0)|spd_rtng(98) | weapon_length(95)|swing_damage(24,cut)| thrust_damage(27,pierce),imodbits_sword_high ],
+["spanish_dragoon_sword", "Dragoon_Sword", [("spanish_dragoon_sword",0),("spanish_dragoon_sword_scabbard", ixmesh_carry)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip|itcf_show_holster_when_drawn, 
+  284, weight(2.00)|abundance(100)|difficulty(0)|spd_rtng(96) | weapon_length(105)|swing_damage(29,cut)| thrust_damage(25,pierce),imodbits_sword_high ],
+["old_schianova", "Schiavona", [("schianova",0)], itp_type_one_handed_wpn|itp_merchandise|itp_primary, itc_scimitar|itcf_carry_sword_left_hip, 
+  250, weight(1.50)|abundance(100)|difficulty(0)|spd_rtng(90) | weapon_length(95)|swing_damage(28,cut)| thrust_damage(23,pierce),imodbits_sword_high ],
 #
 
 #
@@ -9187,7 +9234,7 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
 #
 
 #
-["lance_plain","Lance", [("lance_plain",0)], itp_couchable|itp_type_polearm|itp_offset_lance| itp_primary|itp_penalty_with_shield|itp_wooden_parry, itc_cutting_spear,
+["lance_plain","Lance", [("lance_plain",0)], itp_couchable|itp_type_polearm|itp_offset_lance| itp_primary|itp_penalty_with_shield|itp_wooden_parry|itp_merchandise, itc_cutting_spear,
   300 , weight(2.5)|difficulty(0)|spd_rtng(100) | weapon_length(210)|swing_damage(16 , blunt) | thrust_damage(35 ,  pierce),imodbits_polearm ],
 
 ["lance_entenaii","Entenaii_Lance", [("lance_entenaii",0)], itp_couchable|itp_type_polearm|itp_offset_lance| itp_primary|itp_penalty_with_shield|itp_wooden_parry, itc_cutting_spear,
@@ -9211,7 +9258,7 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
 ["lance_throd","Throd_Lance", [("lance_throd",0)], itp_couchable|itp_type_polearm|itp_offset_lance| itp_primary|itp_penalty_with_shield|itp_wooden_parry, itc_cutting_spear,
   340 , weight(2.5)|difficulty(0)|spd_rtng(100) | weapon_length(210)|swing_damage(16 , pierce) | thrust_damage(35 ,  pierce),imodbits_polearm ],
 
-["lunge_mine","Lunge_Mine",[("lunge_mine",0)],itp_type_two_handed_wpn|itp_offset_lance|itp_primary|itp_wooden_attack|itp_penalty_with_shield|itp_merchandise,itcf_thrust_polearm|itcf_carry_sword_back,
+["lunge_mine","Lunge_Mine",[("lunge_mine",0)],itp_type_two_handed_wpn|itp_offset_lance|itp_primary|itp_wooden_attack|itp_penalty_with_shield,itcf_thrust_polearm|itcf_carry_sword_back,
   5040,weight(4)|spd_rtng(110)|weapon_length(200)|thrust_damage(100,blunt),imodbits_none, [ranged_weapon_triggers,
     (ti_on_weapon_attack , [
     
@@ -9268,13 +9315,13 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
   8,weight(1.5)|spd_rtng(100)|weapon_length(22)|swing_damage(10,cut)|thrust_damage(15,pierce),imodbits_sword],
 ["cannibal_spear","Primitive_Spear",[("cannibal_spear",0)],itp_type_two_handed_wpn|itp_offset_lance|itp_primary|itp_penalty_with_shield|itp_wooden_parry|itp_merchandise,itc_spear|itcf_carry_axe_back,
   30,weight(4.5)|spd_rtng(82)|weapon_length(132)|thrust_damage(22,pierce),imodbits_mace],
-["butcher","Butcher",[("butcher",0),("butcher_scab",ixmesh_carry)],itp_type_two_handed_wpn|itp_merchandise|itp_primary,itc_morningstar|itcf_carry_sword_back,
+["butcher","Butcher",[("butcher",0),("butcher_scab",ixmesh_carry)],itp_type_two_handed_wpn|itp_primary,itc_morningstar|itcf_carry_sword_back,
   2000,weight(9.5)|difficulty(14)|spd_rtng(94)|weapon_length(93)|swing_damage(64,cut),imodbits_polearm],
 ["mackie_billhook","Billhook",[("mackie_billhook",0)],itp_type_one_handed_wpn|itp_merchandise|itp_primary|itp_secondary|itp_no_parry,itc_cleaver,
   100,weight(0.5)|difficulty(0)|spd_rtng(200)|weapon_length(42)|swing_damage(30,cut),imodbits_sword],
-["meatsplitter_1","Meat_Splitter",[("mackie_beefsplitter01",0)],itp_type_two_handed_wpn|itp_merchandise|itp_primary|itp_secondary|itp_no_parry,itc_morningstar,
+["meatsplitter_1","Meat_Splitter",[("mackie_beefsplitter01",0)],itp_type_two_handed_wpn|itp_primary|itp_secondary|itp_no_parry,itc_morningstar,
   1500,weight(0.5)|difficulty(0)|spd_rtng(87)|weapon_length(80)|swing_damage(55,cut),imodbits_polearm],
-["meatsplitter_2","Meat_Splitter",[("mackie_beefsplitter02",0)],itp_type_two_handed_wpn|itp_merchandise|itp_primary|itp_secondary|itp_no_parry,itc_morningstar,
+["meatsplitter_2","Meat_Splitter",[("mackie_beefsplitter02",0)],itp_type_two_handed_wpn|itp_primary|itp_secondary|itp_no_parry,itc_morningstar,
   1600,weight(0.5)|difficulty(0)|spd_rtng(85)|weapon_length(83)|swing_damage(50,cut),imodbits_polearm],
 
 #
@@ -9348,14 +9395,14 @@ itp_type_musket|itp_two_handed|itp_primary|itp_cant_use_on_horseback|itp_merchan
 375,weight(4)|hit_points(150)|body_armor(15)|spd_rtng(84)|shield_width(50),imodbits_shield],
 
 ["riot_shield","Riot_Shield",[("riot_shield",0)],itp_type_shield|itp_cant_use_on_horseback,itcf_carry_board_shield,
-200,weight(4)|hit_points(260)|body_armor(8)|spd_rtng(85)|shield_width(43)|shield_height(100),imodbits_shield],
+340,weight(4)|hit_points(260)|body_armor(8)|spd_rtng(85)|shield_width(43)|shield_height(100),imodbits_shield],
 
 ["bal_shield_1","Trench_Shield",[("trench_tower_shield",0)],itp_type_shield|itp_cant_use_on_horseback,itcf_carry_board_shield,
-350,weight(5)|hit_points(550)|body_armor(14)|spd_rtng(78)|shield_width(43)|shield_height(100),imodbits_shield],
+550,weight(5)|hit_points(550)|body_armor(14)|spd_rtng(78)|shield_width(43)|shield_height(100),imodbits_shield],
 ["bal_shield_2","Trench_Shield",[("trench_tower_shield_2",0)],itp_type_shield|itp_cant_use_on_horseback,itcf_carry_board_shield,
-350,weight(5)|hit_points(550)|body_armor(14)|spd_rtng(78)|shield_width(43)|shield_height(100),imodbits_shield],
+550,weight(5)|hit_points(550)|body_armor(14)|spd_rtng(78)|shield_width(43)|shield_height(100),imodbits_shield],
 ["bal_shield_3","Trench_Shield",[("trench_tower_shield_3",0)],itp_type_shield|itp_cant_use_on_horseback,itcf_carry_board_shield,
-350,weight(5)|hit_points(550)|body_armor(14)|spd_rtng(78)|shield_width(43)|shield_height(100),imodbits_shield],
+550,weight(5)|hit_points(550)|body_armor(14)|spd_rtng(78)|shield_width(43)|shield_height(100),imodbits_shield],
 
 ["tc_shield_1","Pavise_Shield",[("wooden_pavise",0)],itp_type_shield|itp_cant_use_on_horseback,itcf_carry_board_shield,
 150,weight(4.5)|hit_points(430)|body_armor(10)|spd_rtng(81)|shield_width(43)|shield_height(100),imodbits_shield],
@@ -9486,10 +9533,10 @@ itc_greatlance|itcf_carry_axe_left_hip, 1, weight(1)|spd_rtng(95)|weapon_length(
 0, weight(1)|head_armor(20)|body_armor(25)|leg_armor(20), imodbits_none, []],
 
 #skeleton 
-["skeleton_1","Skeleton", [("body_skeleton_01", 0)], itp_type_body_armor|itp_civilian|itp_unique, 0,
+["skeleton_1","Skeleton", [("skeleton_1", 0)], itp_type_body_armor|itp_covers_head|itp_covers_legs|itp_civilian|itp_unique, 0,
 0, weight(1)|head_armor(20)|body_armor(25)|leg_armor(20), imodbits_none, []],
-["skeleton_2","Skeleton", [("body_skeleton_01", 0)], itp_type_body_armor|itp_civilian|itp_unique, 0,
-0, weight(1)|head_armor(30)|body_armor(35)|leg_armor(30), imodbits_none, []],
+["skeleton_2","Skeleton", [("skeleton_1", 0)], itp_type_body_armor|itp_covers_head|itp_covers_legs|itp_civilian|itp_unique, 0,
+0, weight(3)|head_armor(35)|body_armor(40)|leg_armor(35), imodbits_none, []],
 
 ["infected_attack","infected_attack", [("dummy_mesh", 0)], itp_type_one_handed_wpn|itp_unique|itp_primary|itp_no_pick_up_from_ground, itcf_carry_sword_left_hip|itc_slasher,
 0, weight(1)|spd_rtng(50)|weapon_length(25)|thrust_damage(30, pierce)|swing_damage(20, cut), imodbits_sword, [
@@ -9502,11 +9549,11 @@ itc_greatlance|itcf_carry_axe_left_hip, 1, weight(1)|spd_rtng(95)|weapon_length(
 ["ghoul_body","Ghoul_Body", [("ghoul_adjusted", 0)], itp_type_body_armor|itp_covers_legs|itp_doesnt_cover_hair|itp_civilian|itp_unique, 0,
 0, weight(1)|head_armor(10)|body_armor(8)|leg_armor(5), imodbits_none, []],
 ["ghoul_body_2","Ghoul_Body", [("ghoul_zombie_2", 0)], itp_type_body_armor|itp_covers_legs|itp_doesnt_cover_hair|itp_civilian|itp_unique, 0,
-0, weight(1)|head_armor(10)|body_armor(13)|leg_armor(10), imodbits_none, []],
+0, weight(1)|head_armor(12)|body_armor(13)|leg_armor(10), imodbits_none, []],
 ["ghoul_body_3","Ghoul_Body", [("ghoul_zombie_aggressive", 0)], itp_type_body_armor|itp_covers_legs|itp_doesnt_cover_hair|itp_civilian|itp_unique, 0,
-0, weight(1)|head_armor(10)|body_armor(18)|leg_armor(15), imodbits_none, []],
+0, weight(1)|head_armor(13)|body_armor(18)|leg_armor(15), imodbits_none, []],
 ["ghoul_body_4","Ghoul_Body", [("ghoul_zombie_2_aggressive", 0)], itp_type_body_armor|itp_covers_legs|itp_doesnt_cover_hair|itp_civilian|itp_unique, 0,
-0, weight(1)|head_armor(10)|body_armor(18)|leg_armor(15), imodbits_none, []],
+0, weight(1)|head_armor(15)|body_armor(20)|leg_armor(18), imodbits_none, []],
 
 ["ghoul_1","Miasma-Slayer", [("ghoul_1", 0)], itp_type_body_armor|itp_covers_legs|itp_doesnt_cover_hair|itp_civilian|itp_unique, 0,
 0, weight(10)|head_armor(70)|body_armor(70)|leg_armor(70), imodbits_none, []],
@@ -9515,7 +9562,9 @@ itc_greatlance|itcf_carry_axe_left_hip, 1, weight(1)|spd_rtng(95)|weapon_length(
 
 #beastling
 ["beastling_1","Feral Beastling", [("beastling_1_body", 0)], itp_type_body_armor|itp_covers_legs|itp_civilian|itp_unique, 0,
-0, weight(1)|head_armor(10)|body_armor(13)|leg_armor(10), imodbits_none, []],
+0, weight(1)|head_armor(20)|body_armor(20)|leg_armor(20), imodbits_none, []],
+["beastling_head","Beastling_Head", [("beastling_1_head", 0)], itp_type_head_armor|itp_covers_head|itp_civilian|itp_unique, 0,
+  0, weight(1)|head_armor(20), imodbits_none, []],
 
 #cannibal
 ["cannibal_body","Cannibal", [("cannibal_body", 0)], itp_type_body_armor|itp_covers_legs|itp_civilian|itp_unique, 0,
@@ -9567,9 +9616,9 @@ itc_greatlance|itcf_carry_axe_left_hip, 1, weight(1)|spd_rtng(95)|weapon_length(
 
 #tank
 ["mutant_wolfclaw","Wolfclaw", [("mutant_wolfclaw", 0)], itp_type_body_armor|itp_covers_legs|itp_doesnt_cover_hair|itp_covers_head|itp_unique, 0,
-  0, weight(1)|head_armor(20)|body_armor(25)|leg_armor(20), imodbits_none, []],
-["mutant_wolfclaw_2","Huge Wolfclaw", [("mutant_wolfclaw_2", 0)], itp_type_body_armor|itp_covers_legs|itp_doesnt_cover_hair|itp_covers_head|itp_unique, 0,
   0, weight(1)|head_armor(30)|body_armor(35)|leg_armor(30), imodbits_none, []],
+["mutant_wolfclaw_2","Huge Wolfclaw", [("mutant_wolfclaw_2", 0)], itp_type_body_armor|itp_covers_legs|itp_doesnt_cover_hair|itp_covers_head|itp_unique, 0,
+  0, weight(1)|head_armor(40)|body_armor(45)|leg_armor(40), imodbits_none, []],
 
 #Horseeater
 ["rancor_body_a","Horseeater Body", [("swy_rancor",0)], itp_unique|itp_type_body_armor |itp_covers_head|itp_covers_legs |itp_civilian  ,0,
@@ -9592,7 +9641,7 @@ itc_greatlance|itcf_carry_axe_left_hip, 1, weight(1)|spd_rtng(95)|weapon_length(
 #dummy vehicles
 ["car","Automobile", [("dummy_mesh", 0),("dummy_mesh", ixmesh_inventory)], itp_type_horse|itp_disable_agent_sounds, 0,
   0, weight(0)|body_armor(10)|difficulty(1)|hit_points(200)|horse_maneuver(25)|horse_speed(40)|weapon_length(85)|horse_charge(50), imodbits_horse_basic, []],
-["heli","Zeppelin", [("zeppelin", 0),("zeppelin", ixmesh_inventory)], itp_type_horse|itp_disable_agent_sounds, 0,
+["heli","Zeppelin", [("dummy_mesh", 0),("dummy_mesh", ixmesh_inventory)], itp_type_horse|itp_disable_agent_sounds, 0,
 0, weight(0)|body_armor(945)|difficulty(10)|hit_points(9500)|horse_scale(300)|horse_maneuver(45)|horse_speed(60)|weapon_length(0)|horse_charge(0), imodbits_horse_basic, []],	#make unhittable as added collision to shoot - krag
 ["bus","Automobile_Big", [("dummy_mesh", 0),("dummy_mesh", ixmesh_inventory)], itp_type_horse|itp_disable_agent_sounds, 0,
   0, weight(0)|body_armor(30)|difficulty(1)|hit_points(500)|horse_maneuver(25)|horse_speed(20)|weapon_length(100)|horse_charge(9), imodbits_horse_basic, []],
@@ -9620,19 +9669,19 @@ itc_greatlance|itcf_carry_axe_left_hip, 1, weight(1)|spd_rtng(95)|weapon_length(
   0 , weight(1.5)|spd_rtng(89) | weapon_length(89)|swing_damage(54 , cut) | thrust_damage(44 ,  pierce),imodbits_none ],
 
 #mechs
-["mech_walker_1_body","Tyrant-class Walker Mk1 Body", [("mech_walker_1",0)], itp_unique|itp_type_body_armor|itp_covers_legs|itp_civilian|itp_covers_head,0,
-  100000, weight(100)|abundance(0)|head_armor(75)|body_armor(75)|leg_armor(75) ,imodbits_none ],
-["mech_walker_2_body","Tyrant-class Walker Mk2 Body", [("mech_walker_2",0)], itp_unique|itp_type_body_armor|itp_covers_legs|itp_civilian|itp_covers_head,0,
- 500000, weight(150)|abundance(0)|head_armor(100)|body_armor(100)|leg_armor(100) ,imodbits_none ],
+["mech_walker_1_body","Entenaii_Dominion_Strider-Class_Walker", [("mech_walker_1",0)], itp_unique|itp_type_body_armor|itp_covers_legs|itp_civilian|itp_covers_head,0,
+  100000, weight(100)|abundance(0)|head_armor(100)|body_armor(100)|leg_armor(75) ,imodbits_none ],
+["mech_walker_2_body","Entenaii_Overton-Class_Heavy_Walker", [("mech_walker_2",0)], itp_unique|itp_type_body_armor|itp_covers_legs|itp_civilian|itp_covers_head,0,
+ 300000, weight(150)|abundance(0)|head_armor(120)|body_armor(120)|leg_armor(100) ,imodbits_none ],
 ["mech_walker_3_body","Tyrant-class Walker Mk3 Body", [("mech_walker_3",0)], itp_unique|itp_type_body_armor|itp_covers_legs|itp_civilian|itp_covers_head,0,
- 500000, weight(150)|abundance(0)|head_armor(125)|body_armor(125)|leg_armor(125) ,imodbits_none ],
+ 500000, weight(150)|abundance(0)|head_armor(135)|body_armor(135)|leg_armor(125) ,imodbits_none ],
 ["mech_walker_4_body","Tyrant-class Walker Mk4 Body", [("mech_walker_4",0)], itp_unique|itp_type_body_armor|itp_covers_legs|itp_civilian|itp_covers_head,0,
- 500000, weight(150)|abundance(0)|head_armor(150)|body_armor(150)|leg_armor(150) ,imodbits_none ],
+ 700000, weight(150)|abundance(0)|head_armor(150)|body_armor(150)|leg_armor(140) ,imodbits_none ],
 ["mech_walker_whiteling_body","Tyrant-class Walker Mk3-Whiteling Body", [("mech_whiteling",0)], itp_unique|itp_type_body_armor|itp_covers_legs|itp_civilian|itp_covers_head,0,
- 500000, weight(150)|abundance(0)|head_armor(175)|body_armor(175)|leg_armor(175) ,imodbits_none ],
+ 800000, weight(150)|abundance(0)|head_armor(175)|body_armor(175)|leg_armor(165) ,imodbits_none ],
 
-["mech_walker_imperial_body","Imperial_Escort_Walker_Body", [("mech_walker_imperial",0)], itp_unique|itp_type_body_armor|itp_covers_legs|itp_civilian|itp_covers_head,0,
- 500000, weight(165)|head_armor(165)|body_armor(165)|leg_armor(165) ,imodbits_none ],
+["mech_walker_imperial_body","Entenaii_Sovern-class_Knight_Walker", [("mech_walker_imperial",0)], itp_unique|itp_type_body_armor|itp_covers_legs|itp_civilian|itp_covers_head,0,
+ 950000, weight(165)|head_armor(165)|body_armor(165)|leg_armor(155) ,imodbits_none ],
 
 ["b2series_attack","Tyrant-class Walker Attack", [("dummy_mesh",0)], itp_unique|itp_type_one_handed_wpn|itp_primary|itp_secondary|itp_crush_through|itp_unbalanced, itc_dagger,
   500, weight(1)|abundance(0)|spd_rtng(55) | weapon_length(280)|swing_damage(50, blunt) | thrust_damage(30, blunt),imodbits_none ],

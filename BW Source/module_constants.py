@@ -992,6 +992,7 @@ slot_troop_is_animal              = 173
 slot_troop_is_garage              = 174
 slot_troop_party_morale           = 175
 slot_troop_trade_ledger           = 176
+slot_troop_manual_family          = 177
 
 ########################################################
 ##  PLAYER SLOTS           #############################
@@ -1447,7 +1448,7 @@ companions_begin = "trp_npc1"
 companions_end = kings_begin
 
 active_npcs_begin = "trp_npc1"
-active_npcs_end = kingdom_ladies_begin
+active_npcs_end = kingdom_ladies_end
 #"active_npcs_begin replaces kingdom_heroes_begin to allow for companions to become lords. Includes anyone who may at some point lead their own party: the original faction heroes, companions who may become faction heroes, and pretenders. (slto_kingdom_hero as an occupation means that you lead a party on the map. Pretenders have the occupation "slto_inactive_pretender", even if they are part of a player's party, until they have their own independent party)
 #If you're a modder and you don't want to go through and switch every kingdom_heroes to active_npcs, simply define a constant: kingdom_heroes_begin = active_npcs_begin., and kingdom_heroes_end = active_npcs_end. I haven't tested for that, but I think it should work.
 
@@ -2544,7 +2545,10 @@ cb2_weak = 2
 cb3_genius = 0
 cb3_shrewd = 1
 cb3_normal = 2
-cb3_dull = 3# modmerger_start version=201 type=1
+cb3_dull = 3
+
+
+# modmerger_start version=201 type=1
 try:
     from util_common import logger
     from modmerger_options import mods_active

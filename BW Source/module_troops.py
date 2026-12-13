@@ -209,7 +209,6 @@ smg_1 = [
 smg_2 = [
   itm_smg_mp40,
   itm_smg_1,
-  itm_smg_tommygun,
   ]
 
 #drum_mags
@@ -784,14 +783,14 @@ troops = [
   itm_darts,
   itm_crook_revolver_1,
 
-  itm_mace_1,
-  itm_trench_club_1,
-  itm_trench_club_2,
-  itm_trench_club_3,
-  itm_long_trench_club_1,
-  itm_long_trench_club_2,
+  itm_bayonet_1,
+  itm_bayonet_2,
+  itm_bayonet_3,
+  itm_bayonet_4,
+  itm_bayonet_5,
+  itm_bayonet_6,
   itm_staff,
-  itm_trench_club_2,
+  itm_trench_club_1,
   itm_bowie_knife,
   itm_knife,
   itm_kukri_rusty,
@@ -801,10 +800,7 @@ troops = [
   itm_leather_gloves,
   itm_black_gloves,
 
-  itm_poor_shirt_1,
-  itm_mercenary_coat_1,
   itm_swamp_bandit_1,
-  itm_civilian_outfit_4,
 
   itm_strawhat_1,
   itm_strawhat_2,  
@@ -827,8 +823,9 @@ troops = [
   itm_pistol_ammo_2,
   itm_pistol_ammo_3,
 
-  itm_knife,
-  itm_trench_club_2,
+  itm_trench_club_3,
+  itm_trench_club_4,
+  itm_trench_club_5,
   itm_kukri_rusty,
   itm_mace_1,
   itm_staff,
@@ -836,7 +833,10 @@ troops = [
   itm_big_club,
   itm_hatchet,
 
-  itm_mercenary_coat_3,
+  itm_light_bandit_armour_2,
+  
+  itm_simple_helmet,
+  itm_simple_helmet_face_cover,
 
   itm_leather_gloves,
   itm_black_gloves,
@@ -849,25 +849,26 @@ troops = [
   itm_pistol_ammo_3,
   itm_pistol_ammo_5,
 
-  itm_trench_club_2,
+  itm_trench_club_6,
+  itm_trench_club_7,
+  itm_trench_club_8,
   itm_kukri_rusty,
   itm_metal_blade,
   itm_hand_axe,
-  itm_staff,
+  itm_epee_du_soldat,
+  itm_officer_smallsword,
 
   itm_wood_shield,
   itm_round_shield_leather,
 
-  itm_mercenary_cuirass,
-
-  itm_gas_mask,
-  itm_gas_mask_ww,
-  itm_gas_mask_ca_90,
+  itm_medium_bandit_cuirass_4,
   
   itm_pot_helmet,
   itm_pot_helmet_face_cover,
-  itm_simple_helmet,
-  itm_simple_helmet_face_cover,
+  itm_metal_combat_helmet,
+  itm_metal_combat_helmet_black,
+  itm_brodie,
+  itm_brodie_face_cover,
 
   itm_leather_gloves,
   itm_black_gloves,
@@ -877,18 +878,16 @@ troops = [
   tf_has_body|tf_guarantee_ranged|tf_guarantee_helmet,no_scene,reserved,fac_commoners,[
   itm_slug_ammo,
 
-  itm_trench_club_2,
-  itm_bayonet_2,
-  itm_bayonet_1,
-  itm_hatchet_tactical,
+  itm_trench_club_9,
+  itm_trench_club_10,
+  itm_trench_club_11,
+  itm_british_infantry_sword,
+  itm_spanish_broadsword,
+  itm_infantry_sword,
+  itm_infantry_hanger,
 
-  itm_bandit_scale_armour_1,
+  itm_bandit_plate_cuirass_1,
 
-  itm_pot_helmet,
-  itm_pot_helmet_face_cover,
-
-  itm_simple_helmet,
-  itm_simple_helmet_face_cover,
   itm_steel_helmet_1,
   itm_steel_helmet_1b,
   itm_steel_helmet_1_face_cover,
@@ -896,13 +895,8 @@ troops = [
   itm_steel_helmet_2, 
   itm_steel_helmet_3,
   itm_steel_helmet_1_gas,
-  itm_steel_helmet_1b_gas,
-  itm_brodie,
-  itm_brodie_face_cover,
-  itm_gas_mask,
-  
-  itm_gas_mask_ww,
-  itm_gas_mask_ca_90,
+  itm_steel_helmet_1b_gas, 
+  itm_brodie_gasmask,
   
   itm_leather_gloves,
   itm_black_gloves,
@@ -920,19 +914,15 @@ troops = [
 
   itm_bandit_plate_cuirass_5,
 
-  itm_steel_helmet_1,
-  itm_steel_helmet_1b,
   itm_steel_helmet_1_face_cover,
   itm_steel_helmet_1b_face_cover, 
-  itm_steel_helmet_2, 
-  itm_steel_helmet_3,
+  itm_trench_warrior_helmet_2_rusty, 
+  itm_trench_warrior_helmet_1_rusty,
   itm_steel_helmet_1_gas,
   itm_steel_helmet_1b_gas,
   itm_steel_helmet_2_face_cover,
   itm_steel_helmet_3_face_cover,
   itm_steel_helmet_3_gas,
-  itm_brodie,
-  itm_brodie_face_cover,
   itm_brodie_gasmask,
 
   itm_leather_gloves_metal,
@@ -949,12 +939,12 @@ troops = [
   itm_bayonet_1,
   itm_big_spiked_club,
   itm_hatchet_tactical,
+  
+  itm_bandit_scale_armour_1,
 
   itm_trench_warrior_helmet_1,
-  itm_trench_warrior_helmet_1_rusty,
   itm_trench_warrior_helmet_1_burnt,
   itm_trench_warrior_helmet_2,
-  itm_trench_warrior_helmet_2_rusty,
   itm_trench_warrior_helmet_2_burnt,
 
   itm_leather_gloves_metal,
@@ -1585,7 +1575,7 @@ troops = [
   itm_trench_steed_1,
   ]+carbines,
   attr_lvl_45,wp_7_m,knows_battle_7,mercenary_face_1, mercenary_face_2],
-["knight","Knight","Knights",tf_guarantee_all_w_horse,no_scene,reserved,fac_commoners,[
+["knight","Freeblade","Freeblades",tf_guarantee_all_w_horse,no_scene,reserved,fac_commoners,[
   itm_rifle_ammo_pw, itm_rifle_ammo_empty,
   itm_rifle_ammo_pw,
 
@@ -1723,7 +1713,7 @@ troops = [
   itm_trench_steed_1,
   ]+carbines,
   attr_lvl_45,wp_7_m,knows_battle_7,mercenary_face_1, mercenary_face_2],
-["knight_dark","Dark_Knight","Dark_Knights",tf_ghoul_human|tf_guarantee_all_w_horse,no_scene,reserved,fac_commoners,[
+["knight_dark","Dark_Blade","Dark_Blades",tf_ghoul_human|tf_guarantee_all_w_horse,no_scene,reserved,fac_commoners,[
   itm_rifle_ammo_pw, itm_rifle_ammo_empty,
   itm_rifle_ammo_pw,
 
@@ -2106,8 +2096,6 @@ troops = [
 
   itm_bastard_club_1,
 
-  itm_bal_shield_2,
-
   itm_renegade_uniform_guard_1,
   
   itm_lobster,
@@ -2125,8 +2113,6 @@ troops = [
   itm_trench_club_10,
 
   itm_bastard_club_1,
-  
-  itm_bal_shield_3,
 
   itm_trench_knight_plate_1,
   
@@ -2146,8 +2132,6 @@ troops = [
   itm_empire_revolver,
 
   itm_baton_2,
-  
-  itm_bal_shield_1,
 
   itm_military_police_uniform_1,
 
@@ -2161,8 +2145,6 @@ troops = [
   itm_smg_sten,
 
   itm_baton_1,
-
-  itm_bal_shield_2,
 
   itm_military_police_uniform_2,
 
@@ -4278,9 +4260,7 @@ troops = [
   (itm_leather_gloves_metal,imod_ragged),
   (itm_black_gloves_metal,imod_ragged),
   
-  itm_wild_horse_1,
-  itm_wild_horse_2,
-  itm_wild_horse_3,
+  itm_wolf_mount,
   ]+carbines,
   attr_lvl_30,wp_5_m,knows_battle_5,bandit_face1, bandit_face2],
 ["wolf_chieftain","Wolf_Chieftain","Wolf_Chieftains",tf_has_body|tf_guarantee_all,0,0,fac_outlaws,
@@ -4914,7 +4894,6 @@ troops = [
   itm_crook_revolver_1,
   itm_crook_revolver_1,
   itm_pistol_snubnosed_revolver,
-  itm_smg_tommygun,
   
   itm_trench_knife,
 
@@ -4977,7 +4956,30 @@ troops = [
 ["steppe_bandit","Skinwalker","Skinwalkers",
   tf_infected|tf_allways_fall_dead|tf_no_capture_alive|tf_guarantee_all,0,0,fac_outlaws,
   [
+  itm_throwing_spears,
+  itm_throwing_spears,
   itm_bamboo_shortspear,
+  itm_bamboo_spear,
+  
+  itm_poor_shirt_1,
+  itm_poor_shirt_2,
+  itm_poor_shirt_3,
+  itm_poor_shirt_4,
+  itm_poor_shirt_5,
+  itm_poor_shirt_6,
+  
+  itm_skinwalker_hood,
+  itm_skinwalker_mask,
+  
+  itm_bandit_straw_cloak,
+  ],
+  attr_lvl_30,wp_5_m,knows_battle_5,bandit_face1, bandit_face2],
+["steppe_bandit_2","Skinwalker_Rider","Skinwalker_Riders",
+  tf_infected|tf_allways_fall_dead|tf_no_capture_alive|tf_guarantee_all,0,0,fac_outlaws,
+  [
+  itm_throwing_metal_spears,
+  itm_throwing_metal_spears,
+  itm_bamboo_pike,
   itm_bamboo_spear,
   
   itm_poor_shirt_1,
@@ -4992,10 +4994,17 @@ troops = [
   itm_skinwalker_mask,
   
   itm_bandit_straw_cloak,
+  
+  #itm_zombie_elephant_1,
+  itm_wild_horse_1,
+  itm_wild_horse_2,
+  itm_wild_horse_3,
   ],
-  attr_lvl_30,wp_5_m,knows_battle_5,bandit_face1, bandit_face2],
+  attr_lvl_35,wp_6_m,knows_battle_6,bandit_face1, bandit_face2],
+
+
 ["taiga_bandit","Ashmaker","Ashmakers",
-  tf_has_body|tf_guarantee_ranged|tf_has_head,0,0,fac_outlaws,
+  tf_guarantee_ranged|tf_guarantee_all,0,0,fac_outlaws,
   [
   itm_grenade_molotov_ashmaker,
   
@@ -5006,7 +5015,11 @@ troops = [
   
   itm_ashmaker_robe,
   
+  itm_ashmaker_gas_mask,
+  
   itm_white_gloves,
+  
+  itm_flamethrower_backpack_ashmaker,
   ],
   attr_lvl_30,wp_5_m,knows_battle_5,bandit_face1, bandit_face2],
 ["desert_bandit","Empty_One","Empty_Ones",
@@ -5052,6 +5065,7 @@ troops = [
   itm_palfrey_1,
   itm_palfrey_2,
   ],attr_lvl_30,wp_5_m,knows_battle_5,bandit_face1, bandit_face2],
+
 ["mountain_bandit","Munition_Bandit","Munition_Bandits",
   tf_has_body|tf_guarantee_ranged|tf_has_head|tf_guarantee_helmet,0,0,fac_outlaws,
   [
@@ -5063,8 +5077,7 @@ troops = [
   itm_grenade_stick,
   itm_grenade_stick_2,
   
-  itm_rocket_ammo,
-  itm_rocketlauncher,
+  itm_pistol_ammo_5,
   
   itm_grenade_club_1,
   
@@ -5072,9 +5085,25 @@ troops = [
 
   itm_munition_bandit_helmet,
 
-  itm_black_gloves,
-  ],
+  itm_neutral_mail_mittens,
+  ]+smg_2,
   attr_lvl_30,wp_5_m,knows_battle_5,bandit_face1, bandit_face2],
+["mountain_bandit_2","Munition_Bandit_Rocketeer","Munition_Bandit_Rocketeers",
+  tf_has_body|tf_guarantee_ranged|tf_has_head|tf_guarantee_helmet,0,0,fac_outlaws,
+  [
+  itm_rocket_ammo,
+  itm_rocket_ammo,
+  itm_rocketlauncher,
+  
+  (itm_grenade_club_1, imod_balanced),
+  
+  (itm_munition_bandit_armour, imod_thick),
+
+  (itm_munition_bandit_helmet, imod_thick),
+
+  itm_neutral_gauntlets,
+  ],
+  attr_lvl_35,wp_6_m,knows_battle_6,bandit_face1, bandit_face2],
 
 ["blades_warrior","Ghoulman_Gangster","Ghoulman_Gangsters",
   tf_ghoul_human|tf_has_body|tf_guarantee_ranged,0,0,fac_outlaws,
@@ -5377,7 +5406,6 @@ troops = [
   
   itm_skeleton_2,
   
-  itm_ravga_gauntlets,
   ]+rifles,
   attr_lvl_30,wp_4_m,knows_battle_4,x_face, x_face],
 
@@ -5671,8 +5699,29 @@ troops = [
 
   itm_entenaii_uniform_levy,
   ],
-  attr_lvl_5,wp_start,knows_battle_1,man_face_younger_1, man_face_middle_2],
-["f1_tier_1","Entenaii Revolverman","Entenaii Revolvermen",
+  attr_lvl_5,wp_start,knows_battle_1,man_face_younger_1, man_face_young_1],
+["f1_tier_1","Entenaii Light Infantry","Entenaii Light Infantry",
+  tf_has_body|tf_guarantee_ranged,0,0,fac_kingdom_1,
+  [
+  itm_rifle_ammo, itm_rifle_ammo_empty,
+  itm_rifle_ammo,
+  itm_empire_bolt_action_carbine,
+
+  itm_bowie_knife,
+  itm_bayonet_2,
+  itm_entrenching_tool,
+  itm_entrenching_tool_2,
+
+  itm_entenaii_uniform_private,
+
+  itm_entenaii_helmet,
+  itm_entenaii_helmet_gas,
+  itm_entenaii_gasmask,
+
+  itm_entenaii_gloves,
+  ],
+  attr_lvl_15,wp_2_m,knows_battle_2,man_face_younger_1, man_face_middle_1],
+["f1_revolverman","Entenaii Revolverman","Entenaii Revolvermen",
   tf_has_body|tf_guarantee_ranged,0,0,fac_kingdom_1,
   [
   itm_pistol_ammo, itm_pistol_ammo_empty,
@@ -5693,8 +5742,8 @@ troops = [
 
   itm_entenaii_gloves,
   ],
-  attr_lvl_15,wp_2_m,knows_battle_2,man_face_younger_1, man_face_middle_2],
-["f1_tier_2","Entenaii Light Infantry","Entenaii Light Infantry",
+  attr_lvl_15,wp_2_m,knows_battle_2,man_face_younger_1, man_face_middle_1],
+["f1_tier_2","Entenaii Line Infantry","Entenaii Line Infantry",
   tf_has_body|tf_guarantee_ranged|tf_guarantee_helmet,0,0,fac_kingdom_1,
   [
   itm_rifle_ammo, itm_rifle_ammo_empty,
@@ -5715,8 +5764,8 @@ troops = [
   
   itm_rucksack_entenaii,
   ],
-  attr_lvl_20,wp_3_m,knows_battle_3,man_face_young_1, man_face_old_2],
-["f1_tier_3","Entenaii Infantry","Entenaii Infantry",
+  attr_lvl_20,wp_3_m,knows_battle_3,man_face_young_1, man_face_old_1],
+["f1_tier_3","Entenaii Veteran Line Infantry","Entenaii Veteran Line Infantry",
   tf_has_body|tf_guarantee_ranged|tf_guarantee_helmet|tf_guarantee_gloves,0,0,fac_kingdom_1,
   [
   itm_rifle_ammo, itm_rifle_ammo_empty,
@@ -5744,8 +5793,8 @@ troops = [
   itm_rucksack_entenaii,
   ],
   attr_lvl_25,wp_4_m,knows_battle_4,man_face_young_1, man_face_old_2],
-["f1_tier_4","Entenaii Imperial Infantry","Entenaii Imperial Infantry",
-  tf_has_body|tf_guarantee_ranged|tf_guarantee_helmet|tf_guarantee_gloves,0,0,fac_kingdom_1,
+["f1_tier_4","Entenaii Heavy Infantry","Entenaii Heavy Infantry",
+  tf_has_body|tf_guarantee_ranged|tf_guarantee_helmet|tf_guarantee_gloves|tf_guarantee_boots,0,0,fac_kingdom_1,
   [
   itm_rifle_ammo_pw, itm_rifle_ammo_empty,
   itm_rifle_ammo,
@@ -5765,67 +5814,53 @@ troops = [
 
   itm_entenaii_gloves,
   
-  itm_rucksack_entenaii,
-  ],
-  attr_lvl_30,wp_5_r,knows_battle_5,man_face_middle_1, man_face_old_2],
-["f1_tier_5","Entenaii Submachinegunner","Entenaii Submachinegunners",
-  tf_has_body|tf_guarantee_ranged|tf_guarantee_helmet|tf_guarantee_gloves,0,0,fac_kingdom_1,
-  [
-  itm_pistol_ammo_pw, itm_pistol_ammo_empty,
-  itm_pistol_ammo_pw,
-  itm_smg_sten,
-
-  itm_trench_club_8,
-  itm_trench_club_9,
-  itm_trench_club_10,
-
-  itm_bowie_knife,
-  itm_bayonet_2,
-  itm_trooper_sword,
-  itm_officer_smallsword,
-
-  itm_entenaii_uniform_sergeant,
-
-  itm_entenaii_helmet_3_full,
-  itm_entenaii_helmet_3_gas,
-
-  itm_entenaii_gloves,
-  
   itm_extra_armour_entenaii,
   ],
-  attr_lvl_35,wp_6_r,knows_battle_6,man_face_middle_1, man_face_older_2],
-["f1_flamer","Entenaii Flamer","Entenaii Flamers",
-  tf_has_body|tf_guarantee_ranged|tf_guarantee_helmet|tf_guarantee_gloves|tf_guarantee_boots,0,0,fac_kingdom_1,
-  [
-  itm_flameammo,
-  itm_flameammo,
-  itm_flamethrower,
-
-  itm_ironclub,
-
-  itm_entenaii_uniform_sergeant,
-  
-  itm_entenaii_helmet_5,
-  itm_entenaii_gasmask,
-
-  itm_entenaii_gauntlets,
-  
-  itm_flamethrower_backpack,
-  ],
-  attr_lvl_35,wp_6_m,knows_battle_6,man_face_middle_1, man_face_older_2],
-["f1_tier_6","Entenaii Imperial Knight","Entenaii Imperial Knights",
+  attr_lvl_30,wp_5_r,knows_battle_5,man_face_middle_1, man_face_old_2],
+["f1_tier_5","Entenaii Assault Infantry","Entenaii Assault Infantries",
   tf_has_body|tf_guarantee_ranged|tf_guarantee_helmet|tf_guarantee_gloves,0,0,fac_kingdom_1,
   [
   itm_rifle_ammo_pw, itm_rifle_ammo_empty,
   itm_rifle_ammo_pw,
   itm_entenaii_assault_rifle,
-
-  itm_trooper_sword,
-  itm_warhammer,
   
-  itm_bal_shield_1,
-  itm_bal_shield_2,
-  itm_bal_shield_3,
+  itm_trooper_sword,
+
+  itm_entenaii_uniform_sergeant,
+
+  itm_entenaii_helmet_5,
+  
+  itm_entenaii_gauntlets,
+  
+  itm_extra_armour_entenaii,
+  ],
+  attr_lvl_35,wp_6_r,knows_battle_6,man_face_middle_1, man_face_older_2],
+["f1_grenadier","Entenaii Grenadier","Entenaii Grenadiers",
+  tf_has_body|tf_guarantee_ranged|tf_guarantee_helmet|tf_guarantee_gloves|tf_guarantee_boots,0,0,fac_kingdom_1,
+  [
+  itm_rifle_ammo_pw, itm_rifle_ammo_empty,
+  itm_rifle_ammo,
+  itm_empire_bolt_action_rifle_bayonet,
+
+  itm_grenade_frag,
+  itm_grenade_frag,
+
+  itm_entenaii_uniform_raider,
+
+  itm_entenaii_helmet_3,
+  itm_entenaii_helmet_3_gas,
+
+  itm_entenaii_gloves,
+  ],
+  attr_lvl_35,wp_6_m,knows_battle_6,man_face_middle_1, man_face_older_2],
+["f1_tier_6","Entenaii Hastman","Entenaii Hastmen",
+  tf_has_body|tf_guarantee_ranged|tf_guarantee_helmet|tf_guarantee_gloves,0,0,fac_kingdom_1,
+  [
+  itm_mg_ammo_pw,
+  itm_mg_ammo_pw,
+  itm_entenaii_empire_lmg,
+
+  itm_blackblade,
 
   itm_entenaii_sun_armour,
 
@@ -5836,34 +5871,53 @@ troops = [
   itm_ammo_belt_3,
   ],
   attr_lvl_40,wp_6_r,knows_battle_6,man_face_middle_1, man_face_older_2],
-["f1_gunner","Entenaii Light Machinegunner","Entenaii Light Machinegunners",
-  tf_has_body|tf_guarantee_ranged|tf_guarantee_helmet|tf_guarantee_gloves,0,0,fac_kingdom_1,
+["f1_flamer","Entenaii Flamer","Entenaii Flamers",
+  tf_has_body|tf_guarantee_ranged|tf_guarantee_helmet|tf_guarantee_gloves|tf_guarantee_boots,0,0,fac_kingdom_1,
   [
-  itm_mg_ammo,
-  itm_mg_ammo,
-  itm_entenaii_empire_lmg,
+  itm_flameammo,
+  itm_flameammo,
+  itm_flamethrower,
 
-  itm_trooper_sword,
+  itm_ironclub,
 
-  itm_entenaii_uniform_sergeant,
-
-  itm_entenaii_helmet_5,
+  itm_entenaii_uniform_guard,
   
+  itm_entenaii_helmet_5,
+  itm_entenaii_gasmask,
+
   itm_entenaii_gauntlets,
   
-  itm_ammo_belt_3,
-  itm_extra_armour_entenaii,
-  itm_rucksack_entenaii,
+  itm_flamethrower_backpack,
   ],
-  attr_lvl_45,wp_6_r,knows_battle_6,man_face_middle_1, man_face_older_2],
+  attr_lvl_40,wp_6_r,knows_battle_6,man_face_middle_1, man_face_older_2],
 
 #Cavalry
+["f1_tier_2_cavalry","Entenaii Yeoman","Entenaii Yeomen",
+  tf_has_body|tf_guarantee_ranged|tf_guarantee_helmet|tf_guarantee_gloves|tf_guarantee_horse|tf_mounted,0,0,fac_kingdom_1,
+  [
+  itm_pistol_ammo, itm_pistol_ammo_empty,
+  itm_pistol_ammo,
+  itm_empire_revolver,
+  
+  itm_light_cav_sword,
+  itm_british_cavalry_sword,
+  
+  itm_entenaii_uniform_cavalry,
+
+  itm_entenaii_helmet_2,
+
+  itm_entenaii_gloves,
+
+  itm_entenaii_horse_1,
+  itm_entenaii_horse_2,
+  ],
+  attr_lvl_20,wp_2_m,knows_battle_2,man_face_young_1, man_face_middle_2],
 ["f1_tier_4_cavalry","Entenaii Cuirassier","Entenaii Cuirassiers",
   tf_has_body|tf_guarantee_ranged|tf_guarantee_helmet|tf_guarantee_gloves|tf_guarantee_horse|tf_mounted,0,0,fac_kingdom_1,
   [
   itm_pistol_ammo_pw, itm_pistol_ammo_empty,
   itm_pistol_ammo_pw,
-  itm_empire_revolver,
+  itm_smg_sten,
   
   itm_light_cav_sword,
   itm_british_cavalry_sword,
@@ -5882,9 +5936,8 @@ troops = [
 ["f1_tier_5_cavalry","Entenaii Lancer","Entenaii Lancers",
   tf_has_body|tf_guarantee_ranged|tf_guarantee_helmet|tf_guarantee_gloves|tf_guarantee_horse|tf_mounted,0,0,fac_kingdom_1,
   [
-  itm_rifle_ammo_pw, itm_rifle_ammo_empty,
-  itm_rifle_ammo_pw,
-  itm_empire_bolt_action_carbine,
+  itm_pistol_ammo_4_pw, itm_pistol_ammo_empty,
+  itm_smg_tommygun,
 
   itm_saber1,
   itm_british_cavalry_sword,
@@ -5950,7 +6003,7 @@ troops = [
   ],
   attr_lvl_30,wp_5_r,knows_battle_5,man_face_middle_1, man_face_old_2],
 ["f1_hall_guard","Entenaii Imperial Guard","Entenaii Imperial Guards",
-  tf_has_body|tf_guarantee_ranged|tf_guarantee_helmet|tf_guarantee_gloves,0,0,fac_kingdom_1,
+  tf_has_body|tf_guarantee_ranged|tf_guarantee_helmet|tf_guarantee_gloves|tf_guarantee_boots,0,0,fac_kingdom_1,
   [
   itm_pistol_ammo, itm_pistol_ammo_empty,
   itm_pistol_ammo_2,
@@ -6197,7 +6250,7 @@ troops = [
   attr_lvl_25,wp_2_r,knows_battle_2,man_face_young_1, man_face_old_2],
 
 #Mech
-["f1_mech","Entenaii_Tyrant-Class_Walker","Entenaii_Tyrant-Class_Walkers",
+["f1_mech","Entenaii_Overton-Class_Heavy_Walker","Entenaii_Overton-Class_Heavy_Walkers",
   tf_man_high|tf_guarantee_all|tf_allways_fall_dead|tf_no_capture_alive,no_scene,0,fac_kingdom_1,
   [
   itm_tech_parts,
@@ -6207,13 +6260,13 @@ troops = [
   itm_invisi_head,
   itm_invisi_gloves,
   itm_invisi_boots,
-  itm_mech_walker_1_body,
+  itm_mech_walker_2_body,
   
   itm_cannon_tyrant,
   itm_artillery_ammo,
   ],
   attr_tank_low, wp_5_m, knows_battle_5,x_face, x_face],
-["f1_mech_emperor","Entenaii_Imperial_Escort_Walker","Entenaii_Imperial_Escort_Walkers",
+["f1_mech_emperor","Entenaii_Sovern-class_Knight_Walker","Entenaii_Sovern-class_Knight_Walkers",
   tf_man_high|tf_guarantee_all|tf_allways_fall_dead|tf_no_capture_alive,no_scene,0,fac_kingdom_1,
   [
   itm_tech_parts,
@@ -6370,8 +6423,8 @@ troops = [
   itm_rucksack_dominion,
   itm_extra_armour_dominion,
   ],
-  attr_lvl_30,wp_5_m,knows_battle_5,man_face_middle_1, man_face_old_2],
-["f2_tier_5","Entenaii Dominion Devotee Machinegunner","Entenaii Dominion Machinegunners",
+  attr_lvl_30,wp_4_m,knows_battle_4,man_face_middle_1, man_face_old_2],
+["f2_tier_5","Entenaii Dominion Devotee Assault Trooper","Entenaii Dominion Assault Troopers",
   tf_has_body|tf_guarantee_ranged|tf_guarantee_helmet|tf_guarantee_gloves,0,0,fac_kingdom_2,
   [
   itm_rifle_ammo_pw, itm_rifle_ammo_empty,
@@ -6401,28 +6454,17 @@ troops = [
   
   itm_ammo_belt_2,
   ],
-  attr_lvl_35,wp_6_m,knows_battle_6,man_face_middle_1, man_face_older_2],
-["f2_tier_6","Entenaii Dominion Devotee Footknight","Entenaii Dominion Devotee Footknight",
+  attr_lvl_35,wp_5_m,knows_battle_5,man_face_middle_1, man_face_older_2],
+["f2_tier_6","Entenaii Dominion Devotee Machinegunner","Entenaii Dominion Devotee Machinegunners",
   tf_has_body|tf_guarantee_ranged|tf_guarantee_helmet|tf_guarantee_gloves,0,0,fac_kingdom_2,
   [
-  itm_mg_ammo,
-  itm_mg_ammo,
+  itm_mg_ammo_pw,
   itm_entenaii_dominion_lmg,
 
-  itm_trooper_sword,
-  itm_hand_axe,
-  itm_hammer_big,
-  itm_sledgehammer_small,
   itm_sledgehammer,
   itm_trench_club_10,
   itm_trench_club_11,
   itm_trench_club_12,
-
-
-  itm_long_trench_club_1,
-  itm_long_trench_club_2,
-  itm_entrenching_tool,
-  itm_entrenching_tool_2,
 
   itm_dominion_armour,
 
@@ -6435,7 +6477,7 @@ troops = [
   
   itm_ammo_belt_2,
   ],
-  attr_lvl_40,wp_6_m,knows_battle_6,man_face_middle_1, man_face_older_2],
+  attr_lvl_40,wp_5_m,knows_battle_5,man_face_middle_1, man_face_older_2],
 
 #Cavalry
 ["f2_rider","Entenaii Dominion Initiate Wayfinder","Entenaii Dominion Initiate Wayfinders",
@@ -6459,7 +6501,7 @@ troops = [
   itm_entenaii_horse_2, itm_entenaii_horse_2_gas,
   itm_entenaii_horse_3, itm_entenaii_horse_3_gas,
   ],
-  attr_lvl_30,wp_5_m,knows_battle_5,man_face_middle_1, man_face_old_2],
+  attr_lvl_30,wp_4_m,knows_battle_4,man_face_middle_1, man_face_old_2],
 ["f2_rider_2","Entenaii Dominion Wayfinder","Entenaii Dominion Wayfinders",
   tf_mounted|tf_guarantee_all_w_horse,0,0,fac_kingdom_2,
   [
@@ -6483,8 +6525,7 @@ troops = [
   itm_entenaii_horse_2_gas,
   itm_entenaii_horse_3_gas,
   ],
-  attr_lvl_35,wp_6_m,knows_battle_6,man_face_middle_1, man_face_old_2],
-
+  attr_lvl_35,wp_5_m,knows_battle_5,man_face_middle_1, man_face_old_2],
 
 #Guards
 ["f2_guard","Entenaii Dominion Prison Guard","Entenaii Dominion Prison Guards",
@@ -6612,13 +6653,12 @@ troops = [
   
   itm_flamethrower_backpack,
   ],
-  attr_lvl_45,wp_7_r,knows_battle_7,man_face_middle_1, man_face_old_2],
+  attr_lvl_45,wp_6_r,knows_battle_6,man_face_middle_1, man_face_old_2],
 
 #Terror
 ["f2_terror","Entenaii Dominion Condemned","Entenaii Dominion Condemned",
   tf_allways_fall_dead|tf_no_capture_alive|tf_infected|tf_has_body|tf_guarantee_ranged|tf_guarantee_helmet|tf_guarantee_gloves,0,0,fac_kingdom_2,
   [
-  itm_throwing_chains,
   itm_throwing_chains,
   itm_throwing_chains,
   
@@ -6632,7 +6672,6 @@ troops = [
 ["f2_terror_elite","Entenaii Dominion Flayer Condemned","Entenaii Dominion Flayer Condemned",
   tf_allways_fall_dead|tf_no_capture_alive|tf_infected|tf_has_body|tf_guarantee_ranged|tf_guarantee_helmet|tf_guarantee_gloves,0,0,fac_kingdom_2,
   [
-  itm_throwing_chains,
   itm_throwing_chains,
   itm_throwing_chains,
   
@@ -6715,10 +6754,7 @@ troops = [
   itm_invisi_head,
   itm_invisi_gloves,
   itm_invisi_boots,
-  itm_mech_walker_3_body,
-  
-  itm_cannon_tyrant,
-  itm_artillery_ammo,
+  itm_mech_walker_1_body,
   ],
   attr_tank_low, wp_5_m, knows_battle_5,x_face, x_face],
 #
@@ -6851,14 +6887,13 @@ troops = [
   itm_rifle_ammo, itm_rifle_ammo_empty,
   itm_rifle_ammo,
   itm_galvae_bolt_action_rifle_bayonet,
-  itm_galvae_assault_rifle,
-
+  
   itm_ornate_seax,
   itm_bastard_club_1,
   itm_scottish_broadsword,
   itm_bayonet_2,
 
-  itm_galvae_uniform_officer,
+  itm_galvae_uniform_raider,
   
   itm_galvae_mask_metal,
   itm_galvae_masked_metal_hood_1,
@@ -6876,8 +6911,28 @@ troops = [
 ["f3_tier_5","Galvae_Fear-deon","Galvae_Fear-deons",
   tf_guarantee_ranged|tf_has_body|tf_guarantee_helmet|tf_guarantee_gloves|tf_guarantee_boots,0,0,fac_kingdom_3,	#why had tf_mounted|?
   [
-  itm_mg_ammo,
-  itm_mg_ammo,
+  itm_rifle_ammo, itm_rifle_ammo_empty,
+  itm_rifle_ammo,
+  itm_galvae_assault_rifle,
+  
+  itm_ornate_seax,
+  itm_scottish_broadsword,
+  itm_bastard_club_1,
+  itm_spanish_broadsword,
+
+  itm_galvae_uniform_officer,
+
+  itm_galvae_battle_helmet,
+
+  itm_galvae_gauntlets,
+  
+  itm_extra_armour_galvae,
+  ],
+  attr_lvl_35,wp_6_m,knows_battle_6,galvae_face_middle_1, galvae_face_old_1],
+["f3_tier_6","Galvae_Hirnerach","Galvae_Hirnerachs",
+  tf_guarantee_ranged|tf_has_body|tf_guarantee_helmet|tf_guarantee_gloves|tf_guarantee_boots,0,0,fac_kingdom_3,	#why had tf_mounted|?
+  [
+  itm_mg_ammo_pw,
   itm_galvae_lmg,
   
   itm_ornate_seax,
@@ -6893,22 +6948,12 @@ troops = [
   
   itm_ammo_belt_4,
   ],
-  attr_lvl_35,wp_6_m,knows_battle_6,galvae_face_middle_1, galvae_face_old_1],
+  attr_lvl_40,wp_6_m,knows_battle_6,galvae_face_middle_1, galvae_face_old_1],
+
 ["f3_infantry","Galvae_Ruraidh","Galvae_Ruraidhs",
   tf_has_body|tf_guarantee_helmet|tf_guarantee_gloves|tf_guarantee_boots|tf_guarantee_shield|tf_guarantee_ranged,0,0,fac_kingdom_3,
   [
-  itm_ornate_seax,
   itm_scottish_claymore,
-
-  itm_galvae_shield_1,
-  itm_galvae_shield_2,
-  itm_galvae_shield_3,
-  itm_galvae_shield_4,
-  itm_galvae_shield_5,
-  itm_galvae_shield_6,
-  itm_galvae_shield_7,
-  itm_galvae_shield_8,
-  itm_galvae_shield_9,
 
   itm_galvae_armour,
 
@@ -6993,17 +7038,10 @@ troops = [
 
   itm_bastard_club_1,
   itm_scottish_broadsword,
-  itm_bayonet_2,
   
-  itm_galvae_shield_1,
-  itm_galvae_shield_2,
-  itm_galvae_shield_3,
   itm_galvae_shield_4,
   itm_galvae_shield_5,
   itm_galvae_shield_6,
-  itm_galvae_shield_7,
-  itm_galvae_shield_8,
-  itm_galvae_shield_9,
 
   itm_galvae_uniform_guard,
 
@@ -7029,14 +7067,7 @@ troops = [
 
   itm_bastard_club_1,
   itm_scottish_broadsword,
-  itm_bayonet_2,
   
-  itm_galvae_shield_1,
-  itm_galvae_shield_2,
-  itm_galvae_shield_3,
-  itm_galvae_shield_4,
-  itm_galvae_shield_5,
-  itm_galvae_shield_6,
   itm_galvae_shield_7,
   itm_galvae_shield_8,
   itm_galvae_shield_9,
@@ -7071,7 +7102,6 @@ troops = [
 
   itm_bastard_club_1,
   itm_scottish_broadsword,
-  itm_bayonet_2,
   
   itm_galvae_shield_10,
 
@@ -7095,8 +7125,6 @@ troops = [
   itm_galvae_bolt_action_rifle_bayonet,
 
   itm_falx_1,
-  
-  itm_galvae_shield_10,
 
   itm_galvae_armour_officer,
 
@@ -7113,8 +7141,6 @@ troops = [
   itm_galvae_smg,
 
   itm_falx_2,
-  
-  itm_galvae_shield_10,
 
   itm_galvae_aux_armour,
 
@@ -7131,8 +7157,6 @@ troops = [
   itm_galvae_assault_rifle,
 
   itm_falx_3,
-  
-  itm_galvae_shield_10,
 
   itm_galvae_aux_armour_2,
 
@@ -7365,7 +7389,6 @@ troops = [
   tf_has_body|tf_guarantee_helmet|tf_guarantee_gloves|tf_guarantee_ranged,0,0,fac_kingdom_4,
   [
   itm_mg_ammo,
-  itm_mg_ammo,
   itm_molvat_lmg,
 
   itm_shashka,
@@ -7526,6 +7549,8 @@ troops = [
   itm_bayonet_3,
   
   itm_union_uniform_marine,
+  
+  itm_union_helmet_sergeant,
 
   itm_union_gloves,
   ],
@@ -7542,6 +7567,8 @@ troops = [
   itm_bayonet_3,
 
   itm_union_uniform_marine_cuirass,
+  
+  itm_union_helmet_officer,
 
   itm_union_gauntlets,
   ],
@@ -7792,7 +7819,6 @@ troops = [
   itm_flamethrower_vitzland,
   itm_flamethrower_vitzland_pistol,
 
-  itm_butchering_knife,
   itm_bayonet_4,
   itm_metal_blade,
   itm_long_spiked_club,
@@ -7803,10 +7829,7 @@ troops = [
 
   itm_vitzland_armour,
   
-  itm_gas_mask_ca_90,
-  itm_vitzland_helmet_gasmask,
-  itm_vitzland_salet_1_gasmask,
-  itm_vitzland_salet_3_gasmask,
+  itm_vitzland_helm_engineer,
 
   itm_vitzland_gauntlets,
   
@@ -8053,9 +8076,6 @@ troops = [
   itm_rifle_ammo_pw, itm_rifle_ammo_empty,
   itm_rifle_ammo_pw,
   itm_vitzland_assault_rifle,
-  
-  itm_mg_ammo,
-  itm_vitzland_lmg,
 
   itm_sledgehammer,
   itm_blucher,
@@ -8103,10 +8123,8 @@ troops = [
   itm_throwing_knives,
   itm_darts,
 
-  itm_cheap_rapier_1,
-  itm_cheap_rapier_2,
-  itm_cheap_rapier_3,
-  itm_cheap_rapier_4,
+  itm_dueling_dagger_1,
+  itm_dueling_dagger_2,
   itm_trench_club_2,
   itm_trench_club_3,
   itm_trench_club_4,
@@ -8160,8 +8178,6 @@ troops = [
   itm_cheap_rapier_2,
   itm_cheap_rapier_3,
   itm_cheap_rapier_4,
-  itm_dueling_dagger_1,
-  itm_dueling_dagger_2,
 
   itm_republican_uniform_sergeant,
   
@@ -8178,14 +8194,13 @@ troops = [
   itm_rifle_ammo, itm_rifle_ammo_empty,
   itm_rifle_ammo,
   itm_trezzo_bolt_action_rifle_2,
-  itm_trezzo_assault_rifle,
+  itm_trezzo_bolt_action_rifle_bayonet_2,
   
   itm_cheap_rapier_1,
   itm_cheap_rapier_2,
   itm_cheap_rapier_3,
   itm_cheap_rapier_4,
-  itm_dueling_dagger_1,
-  itm_dueling_dagger_2,
+  
 
   itm_republican_uniform_raider,
   
@@ -8197,16 +8212,15 @@ troops = [
 ["f6_tier_5","Republican Servente","Republican Serventes",
   tf_has_body|tf_guarantee_ranged|tf_guarantee_helmet|tf_guarantee_gloves,0,0,fac_kingdom_6,
   [
-  itm_rifle_ammo, itm_rifle_ammo_empty,
-  itm_rifle_ammo,
-  itm_trezzo_bolt_action_rifle_bayonet_2,
+  itm_rifle_ammo_pw, itm_rifle_ammo_empty,
+  itm_rifle_ammo_pw,
   itm_trezzo_assault_rifle_bayonet,
+  itm_trezzo_assault_rifle,
 
   itm_cheap_rapier_1,
   itm_cheap_rapier_2,
   itm_cheap_rapier_3,
   itm_cheap_rapier_4,
-  itm_epee_du_soldat,
 
   itm_round_shield,
 
@@ -8243,8 +8257,7 @@ troops = [
 ["f6_tier_6","Republican Servente-senur","Republican Servente-senurs",
   tf_has_body|tf_guarantee_ranged|tf_guarantee_helmet|tf_guarantee_gloves,0,0,fac_kingdom_6,
   [ 
-  itm_mg_ammo,
-  itm_mg_ammo,
+  itm_mg_ammo_pw,
   itm_trezzo_lmg,
 
   itm_estoc,
@@ -8575,7 +8588,7 @@ troops = [
 
   itm_round_shield,
 
-  itm_itami_uniform_officer_cuirass,
+  itm_itami_uniform_officer,
   
   itm_itami_raider_helmet,
 
@@ -8595,7 +8608,7 @@ troops = [
   itm_entrenching_tool_2,
   itm_shovel_military,
   
-  itm_itami_uniform_officer_cuirass,
+  itm_itami_uniform_officer,
   
   itm_gas_mask_ww,
 
@@ -8946,7 +8959,7 @@ troops = [
   itm_flamethrower_backpack,
   ],
   attr_lvl_35,wp_6_r,knows_battle_6,man_face_middle_1, man_face_older_2],
-["f8_tier_6","Bashide Senior Tani","Bashide Senior Tanis",
+["f8_tier_6","Bashide Veteran Tani","Bashide Veteran Tanis",
   tf_has_body|tf_guarantee_helmet|tf_guarantee_gloves|tf_guarantee_ranged,0,0,fac_kingdom_8,
   [
   itm_mg_ammo,
@@ -8965,7 +8978,7 @@ troops = [
 
 #Cavalry
 ["f8_rider","Bashide Anbati","Bashide Anbatis",
-  tf_guarantee_ranged|tf_has_body|tf_has_hand|tf_has_head|tf_guarantee_horse|tf_guarantee_helmet,0,0,fac_kingdom_8,
+  tf_guarantee_ranged|tf_has_body|tf_has_hand|tf_guarantee_horse|tf_guarantee_helmet,0,0,fac_kingdom_8,
   [
   itm_rifle_ammo, itm_rifle_ammo_empty,
   itm_rifle_ammo,
@@ -8974,7 +8987,6 @@ troops = [
   itm_turk_broadsword_a,
 
   itm_bashide_uniform_cavalry,
-  itm_bashide_uniform_cavalry_cuirass,
   
   itm_bashide_anbati_helmet,
 
@@ -8983,10 +8995,27 @@ troops = [
   itm_bashide_horse_1,
   itm_bashide_horse_2,
   itm_bashide_horse_3,
+  ],
+  attr_lvl_30,wp_5_m,knows_battle_5,man_face_middle_1, man_face_old_2],
+["f8_rider_elite","Bashide Veteran Anbati","Bashide Veteran Anbatis",
+  tf_guarantee_ranged|tf_has_body|tf_has_hand|tf_guarantee_horse|tf_guarantee_helmet,0,0,fac_kingdom_8,
+  [
+  itm_pistol_ammo_pw, itm_pistol_ammo_empty,
+  itm_pistol_ammo_pw,
+  itm_bashide_smg_2,
+
+  itm_turk_broadsword_a,
+
+  itm_bashide_uniform_cavalry_cuirass,
+  
+  itm_bashide_anbati_helmet,
+
+  itm_bashide_gauntlets,
+  
   itm_bashide_horse_4,
   itm_bashide_horse_5,
   ],
-  attr_lvl_30,wp_5_m,knows_battle_5,man_face_middle_1, man_face_old_2],
+  attr_lvl_35,wp_6_m,knows_battle_6,man_face_middle_1, man_face_old_2],
 
 #Vehicles
 
@@ -9106,7 +9135,7 @@ troops = [
 
 #Terror
 ["f8_terror","Bashide Ifrit", "Bashide Ifriti",
-  tf_mutant|tf_allways_fall_dead|tf_no_capture_alive|tf_mounted|tf_has_body|tf_guarantee_helmet|tf_guarantee_gloves|tf_guarantee_ranged|tf_guarantee_horse,0,0,fac_kingdom_8,
+  tf_mutant|tf_allways_fall_dead|tf_no_capture_alive|tf_has_body|tf_guarantee_helmet|tf_guarantee_gloves|tf_guarantee_ranged,0,0,fac_kingdom_8,
   [
   itm_grenade_molotov,
   itm_grenade_molotov,
@@ -9126,7 +9155,7 @@ troops = [
   ],
   attr_terror, wp_6_r, knows_battle_6,x_face, x_face],
 ["f8_terror_elite","Bashide Daeva", "Bashide Daeva",
-  tf_mutant|tf_allways_fall_dead|tf_no_capture_alive|tf_mounted|tf_has_body|tf_guarantee_helmet|tf_guarantee_gloves|tf_guarantee_ranged|tf_guarantee_horse,0,0,fac_kingdom_8,
+  tf_mutant|tf_allways_fall_dead|tf_no_capture_alive|tf_has_body|tf_guarantee_helmet|tf_guarantee_gloves|tf_guarantee_ranged,0,0,fac_kingdom_8,
   [
   itm_grenade_molotov,
   itm_grenade_molotov,
@@ -9138,7 +9167,7 @@ troops = [
   
   itm_turk_broadsword_a,
   
-  itm_bashide_ifrit,
+  itm_bashide_daeva,
   
   itm_bashide_ifrit_helmet_2,
   
@@ -9466,8 +9495,8 @@ troops = [
   itm_grenade_dyna,
   itm_grenade_molotov,
 
-  itm_rifle_ammo, itm_rifle_ammo_empty,
-  itm_renegade_bolt_action_rifle_bayonet,
+  itm_pistol_ammo_pw, itm_pistol_ammo_empty,
+  itm_renegade_smg_2,
 
   itm_trooper_sword,
   itm_hand_axe,
@@ -9493,11 +9522,10 @@ troops = [
   [
   itm_grenade_dyna,
   itm_grenade_molotov,
-  itm_grenade_stick,
   itm_grenade_stick_2,
   
-  itm_rifle_ammo, itm_rifle_ammo_empty,
-  itm_renegade_bolt_action_rifle_bayonet,
+  itm_pistol_ammo_pw, itm_pistol_ammo_empty,
+  itm_renegade_smg_2,
 
   itm_trooper_sword,
   itm_hand_axe,
@@ -9524,22 +9552,18 @@ troops = [
   itm_grenade_dyna,
   itm_grenade_frag,
   itm_grenade_molotov,
-  itm_grenade_stick,
   itm_grenade_stick_2,
   
-  itm_rifle_ammo, itm_rifle_ammo_empty,
-  itm_renegade_bolt_action_rifle_bayonet,
+  itm_pistol_ammo_pw, itm_pistol_ammo_empty,
+  itm_renegade_smg_2,
 
-  itm_trooper_sword,
-  itm_sledgehammer_small,
-  itm_battleaxe1,
-  itm_battleaxe2,
+  itm_lowlander_sword,
   
   itm_renegade_uniform_guerilla_3,
   
-  itm_renegade_raider_helmet,
+  itm_renegade_officer_helmet,
 
-  itm_renegade_gloves,
+  itm_renegade_gauntlets,
   ],
   attr_lvl_45,wp_7_r,knows_battle_7,man_face_middle_1, man_face_old_2],
 
@@ -12032,7 +12056,7 @@ troops = [
 ["knight_1_3", "Volonel Byron Wheeler", "Byron", tf_hero, 0, reserved,  fac_kingdom_1,
   []+entenaii_lord_gear,
   lord_attrib,wp_m(360),lord_skills, 0x0000000cb700210214ce89db276aa2f400000000001d36730000000000000000, swadian_face_young_2],
-["knight_1_4", "Volonel Dominic Casey", "Dominic", tf_hero, 0, reserved,  fac_kingdom_1,
+["knight_1_4", "Volonel Lomany", "Lomany", tf_hero, 0, reserved,  fac_kingdom_1,
   []+entenaii_lord_gear,
   lord_attrib,wp_m(280),lord_skills, 0x0000000c370c1194546469ca6c4e450e00000000001ebac40000000000000000, swadian_face_older_2],
 ["knight_1_5", "Volonel Edmond Powlett", "Edmond", tf_hero, 0, reserved,  fac_kingdom_1,
@@ -12118,7 +12142,7 @@ troops = [
   itm_dominion_assault_rifle_special,
   ]+dominion_lord_gear,
   lord_attrib,wp_m(260),lord_skills, 0x0000000c2a0015d249b68b46a98e176400000000001d95a40000000000000000, vaegir_face_old_2],
-["knight_2_3", "Psu-volonel Lomany", "Lomany", tf_hero, 0, reserved,  fac_kingdom_2,
+["knight_2_3", "Psu-volonel Henrid Malthony", "Henrid", tf_hero, 0, reserved,  fac_kingdom_2,
   []+dominion_lord_gear,
   lord_attrib,wp_m(290),lord_skills, 0x0000000c131031c546a38a2765b4c86000000000001e58d30000000000000000, vaegir_face_older_2],
 ["knight_2_4", "Psu-volonel Myer Bodkin", "Myer", tf_hero, 0, reserved,  fac_kingdom_2,
@@ -12821,12 +12845,12 @@ def_attrib|level(2),wp(50),knows_common|knows_riding_2, 0x000000055910200107632d
   [
   itm_entenaii_uniform_noble,
   ],         attr_lvl_10,wp_1_m,knows_battle_1|knows_riding_2, 0x000000054f08100232636aa90d6e194b00000000001e43130000000000000000],
-["knight_1_lady_3","Empress-Kin Henriette Parasor","Henriette",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_1,
+["kingdom_1_lady_3","Empress-Kin Henriette Parasor","Henriette",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_1,
   [
   itm_dress_3,
   ],     attr_lvl_10,wp_1_m,knows_battle_1|knows_riding_2, 0x000000018f0410064854c742db74b52200000000001d448b0000000000000000],
 #
-["knight_1_lady_4","Neliss Zetta Foy","Zetta",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_1,
+["kingdom_1_lady_4","Neliss Zetta Foy","Zetta",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_1,
   [
   itm_dress_2,
 
@@ -12835,6 +12859,7 @@ def_attrib|level(2),wp(50),knows_common|knows_riding_2, 0x000000055910200107632d
   [
   itm_dress_1,
   ],        attr_lvl_10,wp_1_m,knows_battle_1|knows_riding_2, swadian_woman_face_1, swadian_woman_face_2],
+#
 ["kingdom_1_lady_6","Neliss Ethyl Ocallaghan","Ethyl",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_1,
   [
 
@@ -12925,7 +12950,7 @@ def_attrib|level(2),wp(50),knows_common|knows_riding_2, 0x000000055910200107632d
   itm_dominion_dress_2,
   ],attr_lvl_10,wp_1_m,knows_battle_1|knows_riding_2, 0x00000008c00c20032aa5ae36b4259b9300000000001da6a50000000000000000],
 #
-["kingdom_2_lady_3","Psu-Neliss Margery","Margery",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_2,
+["kingdom_2_lady_3","Heir-Governeress Margery","Margery",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_2,
   [
   itm_dominion_dress_3,
   ],attr_lvl_10,wp_1_m,knows_battle_1|knows_riding_2, 0x0000000007080004782a6cc4ecae4d1e00000000001eb6e30000000000000000],
@@ -12937,6 +12962,7 @@ def_attrib|level(2),wp(50),knows_common|knows_riding_2, 0x000000055910200107632d
   [
   itm_dominion_dress_2,
   ],attr_lvl_10,wp_1_m,knows_battle_1|knows_riding_2, 0x00000007c0101002588caf17142ab93d00000000001ddfa40000000000000000],
+#
 ["kingdom_2_lady_6","Psu-Neliss Nerissa Turner","Nerissa",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_2,
   [
   itm_dominion_dress_3,
@@ -13035,6 +13061,7 @@ def_attrib|level(2),wp(50),knows_common|knows_riding_2, 0x000000055910200107632d
 
   itm_galve_veil_metal,
   ],attr_lvl_10,wp_1_m,knows_battle_1|knows_riding_2, 0x000000056e082002471c91c8aa2a130b00000000001d48a40000000000000000],
+#
 ["kingdom_3_lady_6","Taly Peigin Nic Cuinn","Peigin",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_3,
   [
   itm_tartan_dress_6,
@@ -13151,6 +13178,7 @@ def_attrib|level(2),wp(50),knows_common|knows_riding_2, 0x000000055910200107632d
   [
   itm_wool_dress_5,
   ],attr_lvl_10,wp_1_m,knows_battle_1|knows_riding_2, 0x000000054b100003274d65d2d239eb1300000000001d49080000000000000000],
+#
 ["kingdom_4_lady_6","Kovess Ivana Vasic","Ivana",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_4,
   [
   itm_wool_dress_1,
@@ -13159,7 +13187,7 @@ def_attrib|level(2),wp(50),knows_common|knows_riding_2, 0x000000055910200107632d
   [
   itm_union_uniform_officer,
   ],     attr_lvl_10,wp_1_m,knows_battle_1|knows_riding_2, 0x00000000000c000469a4d5cda4b1349c00000000001cd6600000000000000000],
-["knight_4_2b_daughter_1","Kovess Slavica Evic","Slavica",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_4,
+["kingdom_4_lady_8","Kovess Slavica Evic","Slavica",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_4,
   [
   itm_wool_dress_3,
   ],     attr_lvl_10,wp_1_m,knows_battle_1|knows_riding_2, 0x00000000000000021564d196e2aa279400000000001dc4ed0000000000000000],
@@ -13167,7 +13195,7 @@ def_attrib|level(2),wp(50),knows_common|knows_riding_2, 0x000000055910200107632d
   [
   itm_wool_dress_4,
   ],        attr_lvl_10,wp_1_m,knows_battle_1|knows_riding_2, 0x000000054b100003274d65d2d239eb1300000000001d49080000000000000000],
-["knight_4_2c_wife_1","Kovess Nina Stefanovic","Nina",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_4,
+["kingdom_4_lady_10","Kovess Nina Stefanovic","Nina",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_4,
   [
   itm_wool_dress_5,
   ],def_attrib|level(2),wp(50),knows_common|knows_riding_2, 0x000000058610000664d3693664f0c54b00000000001d332d0000000000000000],
@@ -13175,11 +13203,11 @@ def_attrib|level(2),wp(50),knows_common|knows_riding_2, 0x000000055910200107632d
   [
   itm_wool_dress_1,
   ],def_attrib|level(2),wp(50),knows_common|knows_riding_2, 0x00000000000c000469a4d5cda4b1349c00000000001cd6600000000000000000],
-["knight_4_2c_daughter","Kovess Darija Vladic","Darija",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_4,
+["kingdom_4_lady_12","Kovess Darija Vladic","Darija",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_4,
   [
   itm_wool_dress_2,
   ],def_attrib|level(2),wp(50),knows_common|knows_riding_2, 0x00000000000000021564d196e2aa279400000000001dc4ed0000000000000000],
-["knight_4_1b_wife","Kovess Zeljana Savicevic","Zeljana",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_4,
+["kingdom_4_lady_13","Kovess Zeljana Savicevic","Zeljana",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_4,
   [
   itm_wool_dress_3,
   itm_union_armour_officer,
@@ -13188,11 +13216,11 @@ def_attrib|level(2),wp(50),knows_common|knows_riding_2, 0x000000055910200107632d
   [
   itm_wool_dress_4,
   ],def_attrib|level(2),wp(50),knows_common|knows_riding_2, 0x000000058610000664d3693664f0c54b00000000001d332d0000000000000000],
-["knight_4_1b_daughter","Kovess SlaDana Rajkovic","SlaDana",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_4,
+["kingdom_4_lady_15","Kovess SlaDana Rajkovic","SlaDana",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_4,
   [
   itm_wool_dress_5,
   ],def_attrib|level(2),wp(50),knows_common|knows_riding_2, 0x00000000000c000469a4d5cda4b1349c00000000001cd6600000000000000000],
-["knight_4_2b_daughter_2","Kovess Blagica Ristovski","Blagica",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_4,
+["kingdom_4_lady_16","Kovess Blagica Ristovski","Blagica",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_4,
   [
   itm_union_uniform_officer,
   ],def_attrib|level(2),wp(50),knows_common|knows_riding_2, 0x00000000000000021564d196e2aa279400000000001dc4ed0000000000000000],
@@ -13200,11 +13228,11 @@ def_attrib|level(2),wp(50),knows_common|knows_riding_2, 0x000000055910200107632d
   [
   itm_wool_dress_2,
   ],def_attrib|level(2),wp(50),knows_common|knows_riding_2, 0x000000054b100003274d65d2d239eb1300000000001d49080000000000000000],
-["knight_4_2c_wife_2","Kovess Jovana Golubovic","Jovana",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_4,
+["kingdom_4_lady_18","Kovess Jovana Golubovic","Jovana",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_4,
   [
   itm_wool_dress_3,
   ],def_attrib|level(2),wp(50),knows_common|knows_riding_2, 0x000000058610000664d3693664f0c54b00000000001d332d0000000000000000],
-["knight_4_1c_daughter","Kovess Sava Obradovic","Sava",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_4,
+["kingdom_4_lady_19","Kovess Sava Obradovic","Sava",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_4,
   [
   itm_wool_dress_4,
   ],def_attrib|level(2),wp(50),knows_common|knows_riding_2, 0x00000000000c000469a4d5cda4b1349c00000000001cd6600000000000000000],
@@ -13231,11 +13259,12 @@ def_attrib|level(2),wp(50),knows_common|knows_riding_2, 0x000000055910200107632d
   [
   itm_vitzland_noble_dress_4,
   ],attr_lvl_10,wp_1_m,knows_battle_1|knows_riding_2, 0x000000057a0000014123dae69e8e48e200000000001e08db0000000000000000],
-["kingdom_5_5_wife","Ubersta Metteken von Lorch","Metteken",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_5,
+["kingdom_5_lady_5","Ubersta Metteken von Lorch","Metteken",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_5,
   [
   itm_vitzland_noble_dress_5,
   ],attr_lvl_10,wp_1_m,knows_battle_1|knows_riding_2, swadian_woman_face_1],
-["kingdom_5_2b_wife_1","Ubersta Ermel Nefen","Ermel",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_5,
+#
+["kingdom_5_lady_6","Ubersta Ermel Nefen","Ermel",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_5,
   [
   itm_pistol_ammo, itm_pistol_ammo_empty,
   itm_pistol_ammo_2, itm_pistol_ammo_empty,
@@ -13243,45 +13272,45 @@ def_attrib|level(2),wp(50),knows_common|knows_riding_2, 0x000000055910200107632d
   itm_vitzland_pistol,
   itm_vitzland_uniform_officer,
   ],attr_lvl_10,wp_1_m,knows_battle_1|knows_riding_2, 0x00000000bf0400035913aa236b4d975a00000000001eb69c0000000000000000],
-["kingdom_5_1c_daughter_1","Ubersta Madalen Zslerin","Madalen",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_5,
+["kingdom_5_lady_7","Ubersta Madalen Zslerin","Madalen",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_5,
   [
   itm_vitzland_noble_dress_1,
   ],attr_lvl_10,wp_1_m,knows_battle_1|knows_riding_2, 0x00000001b9002002364dd8aa5475d76400000000001db8d30000000000000000],
-["kingdom_5_2c_daughter_1","Ubersta Else Spiessmacherin","Else",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_5,
+["kingdom_5_lady_8","Ubersta Else Spiessmacherin","Else",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_5,
   [
   itm_vitzland_noble_dress_2,
   ],attr_lvl_10,wp_1_m,knows_battle_1|knows_riding_2, 0x000000057a0000014123dae69e8e48e200000000001e08db0000000000000000],
-["kingdom_5_1c_wife_1","Ubersta Eue Krantz","Eue",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_5,
+["kingdom_5_lady_9","Ubersta Eue Krantz","Eue",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_5,
   [
   itm_vitzland_noble_dress_3,
   ],attr_lvl_10,wp_1_m,knows_battle_1|knows_riding_2, 0x00000007e900200416ed96e88b8d595a00000000001cb8ac0000000000000000],
-["kingdom_5_2c_wife_1","Ubersta Geken Dietschen","Geken",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_5,
+["kingdom_5_lady_10","Ubersta Geken Dietschen","Geken",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_5,
   [
   itm_vitzland_noble_dress_4,
   ],def_attrib|level(2),wp(50),knows_common|knows_riding_2, 0x000000057008200222d432cf6d4a2ae300000000001d37a10000000000000000],
-["kingdom_5_1c_daughter_2","Ubersta Dorothen von Lindenberg","Dorothen",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_5,
+["kingdom_5_lady_11","Ubersta Dorothen von Lindenberg","Dorothen",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_5,
   [
   itm_vitzland_helmet_gasmask,
   itm_vitzland_uniform_cavalry,
   ],
   def_attrib|level(2),wp(50),knows_common|knows_riding_2, 0x00000001b9002002364dd8aa5475d76400000000001db8d30000000000000000],
-["kingdom_5_2c_daughter_2","Ubersta Kunneke Talhain","Kunneke",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_5,
+["kingdom_5_lady_12","Ubersta Kunneke Talhain","Kunneke",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_5,
   [
   itm_vitzland_armour_officer,
   itm_dress_1,
   ],
   def_attrib|level(2),wp(50),knows_common|knows_riding_2, 0x000000057a0000014123dae69e8e48e200000000001e08db0000000000000000],
-["kingdom_5_1b_wife","Ubersta Birgitta Bletzen","Birgitta",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_5,
+["kingdom_5_lady_13","Ubersta Birgitta Bletzen","Birgitta",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_5,
   [
   itm_vitzland_noble_dress_5,
   ],def_attrib|level(2),wp(50),knows_common|knows_riding_2, 0x00000007e900200416ed96e88b8d595a00000000001cb8ac0000000000000000],
-["kingdom_5_2b_wife_2","Ubersta Reuss Truchtingen","Reuss",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_5,
+["kingdom_5_lady_14","Ubersta Reuss Truchtingen","Reuss",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_5,
   [
   itm_vitzland_armour_officer,
   itm_vitzland_uniform_officer,
   ],
   def_attrib|level(2),wp(50),knows_common|knows_riding_2, 0x000000057008200222d432cf6d4a2ae300000000001d37a10000000000000000],
-["kingdom_5_1c_daughter_3","Ubersta Liepmayt von Undingen","Liepmayt",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_5,
+["kingdom_5_lady_15","Ubersta Liepmayt von Undingen","Liepmayt",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_5,
   [
   itm_vitzland_noble_dress_1,
   ],def_attrib|level(2),wp(50),knows_common|knows_riding_2, 0x00000001b9002002364dd8aa5475d76400000000001db8d30000000000000000],
@@ -13290,15 +13319,15 @@ def_attrib|level(2),wp(50),knows_common|knows_riding_2, 0x000000055910200107632d
   itm_vitzland_uniform_cavalry,
   ],
   def_attrib|level(2),wp(50),knows_common|knows_riding_2, 0x000000057a0000014123dae69e8e48e200000000001e08db0000000000000000],
-["kingdom_5_1c_wife_2","Ubersta Margaret Brendlins","Margaret",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_5,
+["kingdom_5_lady_17","Ubersta Margaret Brendlins","Margaret",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_5,
   [
   itm_vitzland_noble_dress_2,
   ],def_attrib|level(2),wp(50),knows_common|knows_riding_2, 0x00000007e900200416ed96e88b8d595a00000000001cb8ac0000000000000000],
-["kingdom_5_2c_wife_2","Ubersta Elen Nerers","Elen",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_5,
+["kingdom_5_lady_18","Ubersta Elen Nerers","Elen",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_5,
   [
   itm_vitzland_noble_dress_3,
   ],def_attrib|level(2),wp(50),knows_common|knows_riding_2, 0x000000057008200222d432cf6d4a2ae300000000001d37a10000000000000000],
-["kingdom_5_1c_daughter_4","Ubersta Magdelenen Eberlin","Magdelenen",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_5,
+["kingdom_5_lady_19","Ubersta Magdelenen Eberlin","Magdelenen",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_5,
   [
   itm_vitzland_noble_dress_4,
   ],def_attrib|level(2),wp(50),knows_common|knows_riding_2, 0x00000001b9002002364dd8aa5475d76400000000001db8d30000000000000000],
@@ -13334,6 +13363,7 @@ def_attrib|level(2),wp(50),knows_common|knows_riding_2, 0x000000055910200107632d
   [
   itm_republican_consort_dress_1,
   ],attr_lvl_10,wp_1_m,knows_battle_1|knows_riding_2, swadian_woman_face_1, swadian_woman_face_2],
+#
 ["kingdom_6_lady_6","Cauncili-consort Manuela De Leo","Manuela",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_6,
   [
   itm_republican_uniform_officer,
@@ -13418,6 +13448,7 @@ def_attrib|level(2),wp(50),knows_common|knows_riding_2, 0x000000055910200107632d
   [
   itm_republican_consort_dress_1,
   ],attr_lvl_10,wp_1_m,knows_battle_1|knows_riding_2, swadian_woman_face_1, swadian_woman_face_2],
+#
 ["kingdom_7_lady_6","Yasar Zou Cai","Zou",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_7,
   [
   itm_republican_uniform_officer,
@@ -13462,6 +13493,7 @@ def_attrib|level(2),wp(50),knows_common|knows_riding_2, 0x000000055910200107632d
   [
   itm_republican_consort_dress_1,
   ],attr_lvl_10,wp_1_m,knows_battle_1|knows_riding_2, swadian_woman_face_1, swadian_woman_face_2],
+#
 ["kingdom_8_lady_6","Diira Urbau","Urbau",tf_hero|tf_woman|tf_unmoveable_in_party_window,0,reserved,fac_kingdom_8,
   [
   itm_republican_uniform_officer,
@@ -15942,6 +15974,7 @@ def_attrib|level(2),wp(50),knows_common|knows_riding_2, 0x000000055910200107632d
   attr_lvl_15,wp_2_r,knows_battle_2,mercenary_face_1, mercenary_face_2],
 
 ["cannon_array","{!}cannon_array","{!}cannon_array",tf_hero|tf_inactive, 0,reserved,  fac_neutral,[],def_attrib|level(18),wp(60),knows_inventory_management_10, 0],
+["empty_troop","{!}empty_troop","{!}empty_troop",tf_hero|tf_inactive, 0,reserved,  fac_neutral,[],def_attrib|level(18),wp(60),knows_inventory_management_10, 0],
 
 
 ]
@@ -16021,13 +16054,16 @@ upgrade(troops,"nomad_drifter","nomad_wanderer")
 ####Factions####
 ################
 ## Entenaii Empire ##
-upgrade(troops,"f1_levy","f1_tier_1")
+upgrade2(troops,"f1_levy","f1_tier_1","f1_revolverman")
 upgrade(troops,"f1_tier_1","f1_tier_2")
-upgrade2(troops,"f1_tier_2","f1_tier_3","f1_tier_4_cavalry")
-upgrade(troops,"f1_tier_3","f1_tier_4")
-upgrade2(troops,"f1_tier_4","f1_tier_5","f1_flamer")
+upgrade(troops,"f1_tier_2","f1_tier_3")
+upgrade2(troops,"f1_tier_3","f1_tier_4","f1_grenadier")
+upgrade(troops,"f1_grenadier","f1_flamer")
+upgrade(troops,"f1_tier_4","f1_tier_5")
+upgrade(troops,"f1_revolverman","f1_tier_2_cavalry")
+upgrade(troops,"f1_tier_2_cavalry","f1_tier_4_cavalry")
 upgrade(troops,"f1_tier_4_cavalry","f1_tier_5_cavalry")
-upgrade2(troops,"f1_tier_5","f1_tier_6","f1_gunner")
+upgrade(troops,"f1_tier_5","f1_tier_6")
 #guards
 upgrade(troops,"f1_guard","f1_castle_guard")
 upgrade(troops,"f1_castle_guard","f1_hall_guard")
@@ -16067,6 +16103,8 @@ upgrade2(troops,"f3_tier_2","f3_tier_3","f3_rider")
 upgrade2(troops,"f3_tier_3","f3_tier_4","f3_infantry")
 upgrade(troops,"f3_rider","f3_vet_rider")
 upgrade(troops,"f3_tier_4","f3_tier_5")
+upgrade(troops,"f3_tier_5","f3_tier_6")
+
 #guards
 upgrade(troops,"f3_guard","f3_castle_guard")
 upgrade(troops,"f3_castle_guard","f3_hall_guard")
@@ -16152,6 +16190,7 @@ upgrade2(troops,"f8_tier_2","f8_tier_3","f8_rider")
 upgrade(troops,"f8_tier_3","f8_tier_4")
 upgrade2(troops,"f8_tier_4","f8_tier_5","f8_tier_5_engineer")
 upgrade(troops,"f8_tier_5","f8_tier_6")
+upgrade(troops,"f8_rider","f8_rider_elite")
 #guards
 upgrade(troops,"f8_guard","f8_castle_guard")
 upgrade(troops,"f8_castle_guard","f8_hall_guard")
@@ -16214,6 +16253,9 @@ upgrade(troops,"cannibal_butcher","cannibal_legend")
 #cultists
 upgrade(troops,"cultist","fanatic")
 upgrade(troops,"fanatic","zealot")
+
+#gangs
+upgrade(troops,"mountain_bandit","mountain_bandit_2")
 
 #feral_infected
 upgrade2(troops,"infected_1","infected_2","infected_6")

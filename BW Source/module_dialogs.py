@@ -2864,8 +2864,8 @@ Unfortunately, this is not on my way.", "close_window",[
  #"Provided you have the necessary skills and tools, you'll have the opportunity to refine weapons and armor or craft things from the scratch. To upgrade an existing weapon/armor, make sure you have it currently equipped.^^What do you want to do?^^{s2}", "wb_smith_requested", []],
  "{s2}^^^ One tools resource item is used up for each repairing action or scope/laser addition/removal.^^Building a melee item needs one or more tools, plus wood and/or iron.", "wb_smith_requested", []],	#^^NOTE: this feature is unfinished, not all options are available.
 
-[anyone|plyr,"wb_smith_requested", [],
-  "Add/remove a laser sight.", "workbench_lasersight_0",[]],
+#[anyone|plyr,"wb_smith_requested", [],
+#  "Add/remove a laser sight.", "workbench_lasersight_0",[]],
 [anyone|plyr,"wb_smith_requested", [],
   "Add/remove a scope.", "workbench_scope_0",[]],
 [anyone|plyr,"wb_smith_requested", [],

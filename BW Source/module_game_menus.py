@@ -293,8 +293,8 @@ game_menus = [
             # (troop_join, "trp_test_3"),
 
             # (party_add_members, "p_main_party", "trp_ghoul", 5),
-            (party_add_members, "p_main_party", "trp_ghoul_walker", 5),
-            (party_add_members, "p_main_party", "trp_f1_tier_5", 25),
+            #(party_add_members, "p_main_party", "trp_ghoul_walker", 5),
+            #(party_add_members, "p_main_party", "trp_f1_tier_5", 25),
             # (party_add_members, "p_main_party", "trp_bus_mechanic", 5),
             # (party_add_members, "p_main_party", "trp_landcraft_mechanic", 5),
             # (party_add_members, "p_main_party", "trp_f1_landcraft_mechanic", 5),
